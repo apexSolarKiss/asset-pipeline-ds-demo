@@ -50,15 +50,21 @@ def wrap(name, data, stage):
     html = data.decode('utf-8')
     viewer = '<div class="shell">' in html
     repo = OLD_REPO if stage == 'preview' else NEW_REPO
-    label = 'Visit the current project' if stage == 'release' else 'Preview pipeline'
-    if viewer and stage == 'release':
-        label = 'Visit pipeline'
+    if stage == 'release':
+        caption = (
+            '<span>frozen snapshot // <time datetime="2026-12-12">2026-12-12</time> '
+            f'// view live project <span style="white-space: nowrap">&gt;&gt; <a href="{CURRENT}">pipeline</a></span></span>'
+        )
+    else:
+        caption = (
+            '<span><span class="edition-caption">Frozen edition · </span>'
+            '<time datetime="2026-12-12">12 Dec 2026</time></span>'
+            f'<a href="{CURRENT}">Preview pipeline</a>'
+        )
     note = (
         '<aside class="edition-note" aria-label="Frozen design example">'
         '<span class="surface-badge">design demo</span>'
-        '<span><span class="edition-caption">Frozen edition · </span>'
-        '<time datetime="2026-12-12">12 Dec 2026</time></span>'
-        f'<a href="{CURRENT}">{label}</a></aside>'
+        f'{caption}</aside>'
     )
     head, body = html.split('</head>',1)
     route = name.removesuffix('index.html') if name.endswith('/index.html') or name == 'index.html' else name
