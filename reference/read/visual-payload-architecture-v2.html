@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // visual payload architecture v2</title>
+<meta name="description" content="Visual Payload Architecture v2">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/visual-payload-architecture-v2.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // visual payload architecture v2">
+<meta property="og:description" content="Visual Payload Architecture v2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/visual-payload-architecture-v2.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // visual payload architecture v2">
+<meta name="twitter:description" content="Visual Payload Architecture v2">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/visual-payload-architecture-v2.md">
+<meta name="source-sha256" content="eecd7d3b27e0b92e9735f9e0b1c0d577c953384e3566d8deec3f84bd508b56ed">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">visual payload architecture v2</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="visual-payload-architecture-v2" class="doc-title">Visual Payload Architecture v2</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>visual-payload-architecture-v2.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">16914 B &middot;</span> <span class="doc-meta-item">source sha256 eecd7d3b27e0</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/visual-payload-architecture-v2.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../visual-payload-architecture-v2.md">raw .md</a></div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#posture">Posture</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-changed-from-v1-and-why">What changed from v1, and why</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#two-axes-content-and-function-preserved">Two axes: content and function (preserved)</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#the-visual-dimensions-content-axis">The visual dimensions (content axis)</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#lifecycle-roles">Lifecycle roles</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#normative-sources">Normative sources</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#scope-inheritance-and-convergence-the-topology">Scope inheritance and convergence (the topology)</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#the-runtime--lifecycle-chain">The runtime / lifecycle chain</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#normative-force">Normative force</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#language-and-setup">Language and setup</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-the-corpus-evidence-supports--and-does-not">What the corpus evidence supports — and does not</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#earned-and-held">Earned and held</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#boundaries">Boundaries</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#self-superseding-clause">Self-superseding clause</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#anchor-documents">Anchor documents</a>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="posture" class="doc-section-title">Posture</h3>
+<div class="doc-prose">
+<p class="doc-body">This artifact models the content axis of the definition layer: the per-image visual
+dimensions and set-level visual relationships carried by visual outputs, plus the
+lifecycle roles that dimension-specific statements may occupy from intended
+specification through governance. It is the v2 correction of the content-axis model:
+same purpose as v1, corrected ontology and topology.</p>
+<p class="doc-body">It is architecture, not prompting and not schema. It is aesthetic-agnostic: it
+describes the <em>shape</em> of an image-payload system, not any brand's aesthetic. It reads
+against the function-axis companion
+(<a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link"><code class="doc-code">docs/layered-reference-and-discretion-architecture-v1.md</code></a>),
+the normative-force vocabulary
+(<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a>),
+and the foundational premises
+(<a href="foundational-premises-v1.html" class="surface-text-link"><code class="doc-code">docs/foundational-premises-v1.md</code></a>).</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-changed-from-v1-and-why" class="doc-section-title">What changed from v1, and why</h3>
+<div class="doc-prose">
+<p class="doc-body">v1 named fifteen &quot;payload families&quot; as a flat peer list and drew their resolution as
+one linear inheritance lattice. An ontology/topology audit found that the list mixed
+four different kinds of object (realized payload, a cross-image relation, conformance
+relations, and external obligations/constraints), and that the linear lattice
+misdrew a <strong>convergence</strong> problem as a single lineage. v2 corrects this:</p>
+<ul class="read-list">
+<li class="doc-body">the primary model is <strong>visual dimensions × lifecycle roles</strong>, not a flat family list;</li>
+<li class="doc-body"><strong>normative sources</strong> (the inherited scoped statements plus orthogonal resolution
+inputs) sit <em>outside</em> payload as what converges to specify the dimensions, with
+<strong>typed references</strong> as a cross-cutting carrier axis over them;</li>
+<li class="doc-body">resolution is a <strong>convergence at the slot</strong> that <strong>preserves the Axis-B scope
+spine</strong> rather than replacing it;</li>
+<li class="doc-body"><strong>normative force</strong> is a property of a <em>statement about</em> a dimension, not of the
+dimension itself.</li>
+</ul>
+<p class="doc-body">v1 is preserved unchanged as predecessor evidence.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="two-axes-content-and-function-preserved" class="doc-section-title">Two axes: content and function (preserved)</h3>
+<div class="doc-prose">
+<p class="doc-body">The reference-function taxonomy answers <em>what role a reference plays</em>; this artifact
+answers <em>what visual information the image carries</em>. They are orthogonal. <strong>Typed
+references are not a peer source of visual content</strong> — a reference is a carrier that
+<strong>anchors, evidences, or constrains</strong> statements <em>across</em> the sources (it can anchor
+lighting, product truth, composition, a prohibition, continuity). In the resolution
+picture below, references are a cross-cutting function axis, never one independent
+content branch.</p>
+<p class="doc-body"><strong>A reference's governing role is assigned within the production ask; it is not
+intrinsic to the image carrier.</strong> The same image may function as product-truth
+evidence, a directional / scene anchor, a mood reference, a prohibition example, a
+continuity reference, or non-governing inspiration depending on the package's source
+of intent, scope, and carrier role. A reference does not carry its own instructions;
+the production ask states what each carrier governs — and what it does not.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="the-visual-dimensions-content-axis" class="doc-section-title">The visual dimensions (content axis)</h3>
+<div class="doc-prose">
+<p class="doc-body"><strong>Per-image dimensions (12):</strong></p>
+<ol class="read-list">
+<li class="doc-body">subject / product depiction</li>
+<li class="doc-body">casting / pose / gesture</li>
+<li class="doc-body">use-state / action</li>
+<li class="doc-body">lighting</li>
+<li class="doc-body">color / palette / tonal treatment</li>
+<li class="doc-body">composition / framing / negative space</li>
+<li class="doc-body">optics / perspective / depth</li>
+<li class="doc-body">space / environment / background</li>
+<li class="doc-body">styling / props / wardrobe</li>
+<li class="doc-body">material appearance / behavior</li>
+<li class="doc-body">mood / atmosphere</li>
+<li class="doc-body">image finish / rendering character</li>
+</ol>
+<p class="doc-body"><strong>Set-level dimension (1):</strong></p>
+<ol start="13" class="read-list">
+<li class="doc-body">family / sequence relationship — with two structurally different subtypes:
+<strong>family coherence</strong> (an <em>unordered, set-based</em> relation) and <strong>sequence / arc
+progression</strong> (an <em>ordered, possibly temporal</em> relation). Evidence earned for one
+does not transfer to the other.</li>
+</ol>
+<p class="doc-body">Two boundaries are stated explicitly to prevent overlap defects:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>material appearance / behavior</strong> = properties of the <em>depicted world</em> (fabric
+weave, nap, reflectivity, drape, wood grain) vs <strong>image finish / rendering
+character</strong> = properties of the <em>representation as an image</em> (grain, smoothing,
+sharpening, bloom, halation, compositing character). Editing history is provenance,
+not finish.</li>
+<li class="doc-body"><strong>casting / pose / gesture</strong> = <em>who appears and bodily configuration</em> vs
+<strong>use-state / action</strong> = <em>what is happening and the subject/product/action
+relationship</em>. Coupled in realization; different architectural jobs.</li>
+</ul>
+<p class="doc-body">The dimensions are <strong>separately articulable and governable, though coupled in
+realization</strong> — lighting moves material appearance, mood, and color; optics moves
+composition and space; image finish moves texture and tonal response. They are not
+causally independent.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="lifecycle-roles" class="doc-section-title">Lifecycle roles</h3>
+<div class="doc-prose">
+<p class="doc-body">A dimension is not one thing across the pipeline. Dimension-specific statements <strong>may
+occupy</strong> several roles:</p>
+<pre class="doc-pre">intended specification
+realized candidate state
+conformance observation
+selection judgment
+governed record</pre>
+<p class="doc-body">This is the load-bearing move: fidelity, aspect-compliance, and set-coherence are not
+separate ontological kinds — they are the <strong>specification</strong> and
+<strong>conformance-observation</strong> roles of ordinary dimensions, evaluated against the
+sources below. Not every dimension occupies every role; governance in particular need
+not carry a statement for each dimension (see the runtime chain).</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="normative-sources" class="doc-section-title">Normative sources</h3>
+<div class="doc-prose">
+<p class="doc-body">These shape the dimensions; they are not carried by the image as content. They divide
+into three groups that combine differently.</p>
+<p class="doc-body"><strong>A. Inherited + local scoped visual statements</strong> — along the Axis-B scope spine
+<code class="doc-code">brand system → category / product-class → mode-specific → packet → slot</code>. The
+brand-scope portion is the <strong>brand image grammar</strong>: the visual normative statements
+carried by the <strong>brand image system</strong>, a visual-domain subsystem housed within the
+brand-system scope (it operationalizes brand-level intent into visual grammar; it is
+<strong>not</strong> an additional inheritance layer). Category conventions, mode/packet intent,
+and slot-local statements occupy the lower scope positions. This is real inheritance
+with local specialization — not parallel branches.</p>
+<p class="doc-body"><strong>B. Orthogonal resolution inputs</strong> — they join the scoped stack <em>at</em> slot resolution,
+not by inheriting from it:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>product truth</strong> — authoritative and <strong>invariant</strong>; it does not vary with context.
+A slot <strong>selectively projects</strong> which truth facets become fidelity obligations
+(profile slot → silhouette + proportion; detail slot → seam + material + joinery;
+hero slot → identity + overall form). Selective projection, not context inheritance.</li>
+<li class="doc-body"><strong>context-profile specialization</strong> — a reusable specialization profile that
+<strong>specializes the inherited scoped visual stack for a production context</strong>. Its IA
+home remains held (whether it refines <code class="doc-code">mode-specific</code> or sits beside it); its
+behavior is specialization.</li>
+<li class="doc-body"><strong>output obligations</strong> — required aspect ratio, copy-safe region, channel use, etc.</li>
+<li class="doc-body"><strong>scoped prohibitions</strong> — constraint predicates over one or more dimensions, scoped
+at brand / category / campaign·packet / slot. Some cross-cutting, some local; not
+one universal brand filter.</li>
+</ul>
+<p class="doc-body"><strong>C. Typed references</strong> — the orthogonal function axis: cross-cutting carrier
+relationships that <strong>anchor, evidence, or constrain</strong> statements <em>across</em> A and B.
+References are not one more source species; the taxonomy is a conceptual cut
+describing what a reference <em>does</em>, above any carrier shape.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="scope-inheritance-and-convergence-the-topology" class="doc-section-title">Scope inheritance and convergence (the topology)</h3>
+<div class="doc-prose">
+<p class="doc-body">Two structures coexist; neither replaces the other.</p>
+<p class="doc-body"><strong>Axis-B scope inheritance (authoritative, unchanged):</strong></p>
+<pre class="doc-pre">brand system → category / product-class → mode-specific → packet → slot</pre>
+<p class="doc-body">This produces an <strong>inherited + locally specialized scoped normative stack</strong> (group A).</p>
+<p class="doc-body"><strong>Convergence at slot resolution</strong> — the scoped stack joins the orthogonal inputs:</p>
+<pre class="doc-pre">A. inherited + local scoped visual statements   [brand → category → mode → packet → slot]
+  + product truth / selected fidelity facets
+  + context-profile specialization
+  + output obligations
+  + scoped prohibitions
+  + typed reference anchors across those statements
+        &gt;&gt;
+  resolved slot visual specification</pre>
+<p class="doc-body">Sources <strong>converge</strong>; the orthogonal inputs do not inherit from one another, and the
+Axis-B spine remains real inheritance rather than one of several parallel branches.</p>
+<p class="doc-body"><strong>Obligations and prohibitions operate twice.</strong> Some compile into the intended
+specification (3:4 aspect; copy-safe region; &quot;no visible logo&quot;). The same predicates
+<strong>also survive as conformance predicates after generation</strong> (&quot;did the candidate
+actually satisfy 3:4?&quot;; &quot;is the copy field usable?&quot;; &quot;did a prohibited logo
+appear?&quot;), because generative execution can violate a correctly resolved
+specification. Their topology is <em>constraint during specification</em> <strong>and</strong>
+<em>conformance predicate during evaluation</em>.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="the-runtime--lifecycle-chain" class="doc-section-title">The runtime / lifecycle chain</h3>
+<div class="doc-prose">
+<pre class="doc-pre">sources + constraints converge
+  &gt;&gt; resolved slot visual specification
+  &gt;&gt; generation / execution
+  &gt;&gt; candidate realized per-image payload + realized set relationships
+  &gt;&gt; dimension-level + set-level conformance evaluations
+  &gt;&gt; selection judgment
+  &gt;&gt; governance record</pre>
+<p class="doc-body"><a class="doc-image-link" href="../diagrams/asset-pipeline-ASK_visual-payload-architecture.png"><img src="../diagrams/asset-pipeline-ASK_visual-payload-architecture.png" alt="Visual Payload Architecture — the convergence flow: a reference carrier qualifies the normative-source field; the field converges into a resolved slot specification; realization (candidate image and set relations) reconverges into conformance; then selection, governance, and a governed asset that may later return as a reference input." /></a></p>
+<p class="doc-body"><em>Visual Payload Architecture // a reference carrier can qualify the source field; source inputs converge into a resolved slot specification; the result is generated, evaluated, selected, governed, and may later return as a reference input. Illustrative — this prose is source truth. Repo-native interactive version (hover/click for definitions): <a href="../diagrams/asset-pipeline-ASK_visual-payload-architecture.html" class="surface-text-link"><code class="doc-code">docs/diagrams/asset-pipeline-ASK_visual-payload-architecture.html</code></a>.</em></p>
+<p class="doc-body"><strong>Evaluation precedes selection; selection adjudicates; artifact governance binds — the record carries the trace.</strong>
+Governance does <strong>not</strong> require one stored record per dimension: a governed asset can
+record the accepted output, the selection judgment, the rationale, and the
+controlling specification / references, while some dimension-level evaluation stays
+implicit inside that judgment. The durable requirement is <strong>accountability across the
+lifecycle</strong>, not dimension-by-dimension storage.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="normative-force" class="doc-section-title">Normative force</h3>
+<div class="doc-prose">
+<p class="doc-body">Force is <strong><code class="doc-code">visual dimension × lifecycle statement × normative force</code></strong> — a three-way
+relation. It attaches to the <em>statement or carrier</em>, never to the dimension itself:</p>
+<pre class="doc-pre">candidate lighting observation = descriptive
+brand lighting rule            = directive
+lighting prohibition           = constraint
+lighting reference             = reference
+selection finding (lighting)   = judgment
+governed acceptance (lighting) = governance</pre>
+<p class="doc-body">The six force kinds are defined in
+<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a>.
+This is a bridge to existing vocabulary, not a new force model.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="language-and-setup" class="doc-section-title">Language and setup</h3>
+<div class="doc-prose">
+<p class="doc-body">Many dimensions can be articulated as a relatively stable upstream grammar plus a
+context-specialized setup — lighting is the clean case (a warm, soft register vs a
+studio key vs an outdoor exposure). A language-versus-setup distinction was observable
+in the two earlier corpus runs. Its ownership and placement in the architecture — that
+the brand owns the upstream grammar and context owns the setup — remain architectural
+claims, not something a blind corpus proves. This is the local form of the
+method-level <code class="doc-code">bounded generativity</code> primitive
+(defined and owned at method-ASK); stated here in AP terms only.</p>
+<p class="doc-body">Language supplies the upstream grammar; setup narrows a context-specific aperture; and
+references and constraints can govern either layer. This is the visual-payload instance
+of a nested aperture — upstream aperture-setting, then a narrower context aperture, then
+nonjudgmental realization within it.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-the-corpus-evidence-supports--and-does-not" class="doc-section-title">What the corpus evidence supports — and does not</h3>
+<div class="doc-prose">
+<p class="doc-body">Two anonymized blind corpus runs predate this revision and tested the v1 flat
+register. They did not produce or validate the ontology/topology correction. A later
+terminology catch exposed the <code class="doc-code">post-processing / retouch</code> category error and prompted
+the audit that produced v2. Their evidence is carried forward only where v2 retains
+the same observable visual dimensions. Stated precisely:</p>
+<p class="doc-body"><strong>Supported:</strong></p>
+<ul class="read-list">
+<li class="doc-body">the observed visual dimensions populate from real imagery, blind;</li>
+<li class="doc-body"><strong>recurring corpus-level visual regularities, consistent with a candidate grammar</strong>;</li>
+<li class="doc-body">the language-vs-setup distinction is observable;</li>
+<li class="doc-body">set-level <strong>coherence / consistency</strong> where sets were present.</li>
+</ul>
+<p class="doc-body"><strong>Not established by the blind runs:</strong></p>
+<ul class="read-list">
+<li class="doc-body">that those regularities are <em>authoritative, brand-owned</em> grammar (that is an
+architectural assignment, not a blind-test result);</li>
+<li class="doc-body">product-fidelity conformance (no product truth was supplied);</li>
+<li class="doc-body">slot-obligation compliance (no obligations were supplied);</li>
+<li class="doc-body">prohibition compliance (not positively tested);</li>
+<li class="doc-body">ordered sequence / campaign-arc progression (only unordered family coherence was
+seen);</li>
+<li class="doc-body">the topology and force model (a population run cannot test relations).</li>
+</ul>
+<p class="doc-body">The prior aggregate totals remain historical results of the v1 instrument; v2 does
+not carry them forward as current scores. A real conformance test needs specification</p>
+<ul class="read-list">
+<li class="doc-body">product truth + candidate images — a <strong>new test class</strong>, not a rerun.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="earned-and-held" class="doc-section-title">Earned and held</h3>
+<div class="doc-prose">
+<p class="doc-body"><strong>Earned by this artifact:</strong></p>
+<ul class="read-list">
+<li class="doc-body">the dimensions × lifecycle-roles ontology;</li>
+<li class="doc-body">normative sources separated from payload, in groups A / B / C;</li>
+<li class="doc-body">the convergence topology that preserves the Axis-B scope spine;</li>
+<li class="doc-body">references as the orthogonal carrier/function axis;</li>
+<li class="doc-body">obligations/prohibitions as both specification constraints and evaluation predicates;</li>
+<li class="doc-body">force as a statement-level (three-way) relation;</li>
+<li class="doc-body">the material-vs-finish and casting-vs-use boundaries; the explicit distinction
+between unordered family coherence and ordered sequence / arc progression.</li>
+</ul>
+<p class="doc-body"><strong>Held, not decided:</strong></p>
+<ul class="read-list">
+<li class="doc-body">the IA home of the context profile (refines <code class="doc-code">mode-specific</code> vs sits beside it);</li>
+<li class="doc-body">completeness of the dimension set beyond two corpora;</li>
+<li class="doc-body">whether family coherence and sequence / arc progression become two separate
+dimensions;</li>
+<li class="doc-body">a conformance test class (specification + product truth + candidates), not yet run.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="boundaries" class="doc-section-title">Boundaries</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body">structure, not schema: no fields, validator, or structured-IA revision proposed;</li>
+<li class="doc-body">aesthetic-agnostic; no real-brand examples;</li>
+<li class="doc-body">references remain the orthogonal function axis, not a peer visual dimension or an
+independent Axis-B source branch;</li>
+<li class="doc-body">the <code class="doc-code">bounded generativity</code> relation is stated in AP terms; no method doctrine is
+restated;</li>
+<li class="doc-body">the normative-force section is a bridge to existing vocabulary, not a new model;</li>
+<li class="doc-body">no runtime or package-consumer implication is asserted;</li>
+<li class="doc-body">no new corpus run is in scope; the two prior runs are bounded as stated above, and
+any specification-based conformance test remains future work.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="self-superseding-clause" class="doc-section-title">Self-superseding clause</h3>
+<div class="doc-prose">
+<p class="doc-body">This is the v2 articulation of the content axis. It supersedes
+<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/visual-payload-architecture-v1.md" class="surface-text-link"><code class="doc-code">docs/visual-payload-architecture-v1.md</code></a>, which
+is preserved unchanged as predecessor evidence. v2 is superseded by any later version
+that revises the dimensions, the lifecycle roles, the normative sources, or the
+convergence topology.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="anchor-documents" class="doc-section-title">Anchor documents</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/visual-payload-architecture-v1.md" class="surface-text-link"><code class="doc-code">docs/visual-payload-architecture-v1.md</code></a> — predecessor (preserved as evidence)</li>
+<li class="doc-body"><a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link"><code class="doc-code">docs/layered-reference-and-discretion-architecture-v1.md</code></a> — the function-axis companion</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a> — the six-kind normative-force vocabulary</li>
+<li class="doc-body"><a href="creative-discretion-doctrine-v1.html" class="surface-text-link"><code class="doc-code">docs/creative-discretion-doctrine-v1.md</code></a> — the bounded-generativity topology / creative-discretion doctrine; AP as a worked instance of the method-level <code class="doc-code">bounded generativity</code> primitive</li>
+<li class="doc-body"><a href="structured-ia-model-v2.html" class="surface-text-link"><code class="doc-code">docs/structured-ia-model-v2.md</code></a> and <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> — the Axis-B scope spine this artifact preserves</li>
+<li class="doc-body"><a href="foundational-premises-v1.html" class="surface-text-link"><code class="doc-code">docs/foundational-premises-v1.md</code></a> — references, product truth, and output are different objects</li>
+<li class="doc-body"><a href="layer-disambiguation-note-v1.html" class="surface-text-link"><code class="doc-code">docs/layer-disambiguation-note-v1.md</code></a> — the project's four uses of &quot;layer&quot;</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-intake-acquisition-and-blind-safety-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-intake-acquisition-and-blind-safety-v1.md</code></a> — the corpus-construction preflight</li>
+</ul>
+</div>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/visual-payload-architecture-v2.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../visual-payload-architecture-v2.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li><a href="architecture.html">architecture</a></li>
+      <li><a href="method.html">method</a></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li><a href="structured-ia-model-v2.html">structured IA model v2</a></li>
+      <li><a href="layered-reference-and-discretion-architecture-v1.html">layered reference and discretion architecture</a></li>
+      <li><a href="brand-system-input-cross-category-synthesis-v1.html">brand-system input: cross-category synthesis</a></li>
+      <li><a href="ia-layered-content-sketch-sku-driven-mode-v1.html">IA layered content sketch: SKU-driven mode</a></li>
+      <li><a href="layer-disambiguation-note-v1.html">layer disambiguation note</a></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li data-surface-nav-current></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/visual-payload-architecture-v2.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../visual-payload-architecture-v2.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // brand-system input: cross-category synthesis</title>
+<meta name="description" content="Brand-System Input // Cross-Category Synthesis v1">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/brand-system-input-cross-category-synthesis-v1.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // brand-system input: cross-category synthesis">
+<meta property="og:description" content="Brand-System Input // Cross-Category Synthesis v1">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/brand-system-input-cross-category-synthesis-v1.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // brand-system input: cross-category synthesis">
+<meta name="twitter:description" content="Brand-System Input // Cross-Category Synthesis v1">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/brand-system-input-cross-category-synthesis-v1.md">
+<meta name="source-sha256" content="642332dd2721d335bfba326a0701741f43f3718eaac09e3dfef899413746d9e1">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">brand-system input: cross-category synthesis</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="brand-system-input--cross-category-synthesis-v1" class="doc-title">Brand-System Input // Cross-Category Synthesis v1</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>brand-system-input-cross-category-synthesis-v1.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">56809 B &middot;</span> <span class="doc-meta-item">source sha256 642332dd2721</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-cross-category-synthesis-v1.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../brand-system-input-cross-category-synthesis-v1.md">raw .md</a></div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#posture">Posture</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-this-artifact-attempts">What This Artifact Attempts</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#six-category-comparison-matrix">Six-Category Comparison Matrix</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#cross-category-relationship-model">Cross-Category Relationship Model</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#relation-vocabulary">Relation vocabulary</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#named-relations-across-the-six-categories">Named relations across the six categories</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#three-integrated-observations-the-relationship-model-surfaces">Three integrated observations the relationship model surfaces</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#extraction-sequence-pressure">Extraction-Sequence Pressure</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#does-evidence-first-still-hold">Does evidence-first still hold?</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#when-does-validation-need-to-move-earlier">When does validation need to move earlier?</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#when-do-past-campaigns-outrank-current-articulation">When do past campaigns outrank current articulation?</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#when-does-application-logic-mediate-between-evidence-and-abstraction">When does application logic mediate between evidence and abstraction?</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#where-does-operator-authored-content-become-unavoidable">Where does operator-authored content become unavoidable?</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#refinement-not-replacement">Refinement, not replacement</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#brand-system-structural-decision-pressure">Brand-System Structural-Decision Pressure</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#zone-1--stable-brand-wide-constants--approved-references">Zone 1 — Stable brand-wide constants + approved references</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#zone-2--prose--operator-mediated-translation-for-abstraction-and-articulated-conventions">Zone 2 — Prose / operator-mediated translation for abstraction and articulated conventions</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#zone-3--per-touchpoint-and-per-mode-constraint-structural-representation">Zone 3 — Per-touchpoint and per-mode constraint structural representation</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#zone-4--governed-output-continuity-reference-elevation">Zone 4 — Governed-output continuity reference elevation</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#zone-5--temporal-state-trace-dimension">Zone 5 — Temporal-state trace dimension</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#zone-6--intake-time-judgment-trace-zone">Zone 6 — Intake-time judgment trace zone</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#what-this-implies-named">What this implies, named</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#four-mode-implications">Four-Mode Implications</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#sku-driven-mode">SKU-driven mode</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#collection--merchandising-mode">Collection / merchandising mode</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#marketing--message-driven-mode">Marketing / message-driven mode</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#brand-campaign--editorial-mode">Brand campaign / editorial mode</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#mode-asymmetry-summary">Mode-asymmetry summary</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#earned-vs-held">Earned vs Held</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#next-pressure-read">Next-Pressure Read</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#self-superseding-clause--anchor-documents">Self-Superseding Clause + Anchor Documents</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#self-superseding-clause">Self-Superseding Clause</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#anchor-documents">Anchor Documents</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="posture" class="doc-section-title">Posture</h3>
+<div class="doc-prose">
+<pre class="doc-pre">synthesis attempt
+conceptual IA
+reads the six completed Phase 2 input-category deepenings together
+not Airtable
+not schema mutation
+not validator / Pydantic / orchestration spec
+not UI / intake-form design
+not prompt engineering
+not milestone
+not front-door absorption
+not structured IA v2
+not brand-system structural-decision resolution (unless the synthesis explicitly earns a bounded implication; carrier decisions remain held)
+not held-candidate adjudication map
+not new architecture-attempt above the six-category stack (this synthesis reads across the existing artifacts)
+self-superseding when operational pressure or a subsequent integration absorbs it</pre>
+<p class="doc-body">This artifact synthesizes the six Phase 2 brand-system input-category deepenings into a single cross-category model. With all six categories now at deepening depth, the architectural question shifts from <em>what does each category contribute?</em> to <em>what happens when all six are present together, partially present, contradictory, stale, or unevenly articulated?</em> That cross-category question is the actual brand-digestion problem the layered intake architecture (PR #241) named.</p>
+<p class="doc-body">The six categories synthesized:</p>
+<ol class="read-list">
+<li class="doc-body">Photography / image style guide (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md</code></a>)</li>
+<li class="doc-body">Asset library (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-asset-library-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-asset-library-to-ia-mapping-v1.md</code></a>)</li>
+<li class="doc-body">Brand platform (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-brand-platform-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-brand-platform-to-ia-mapping-v1.md</code></a>)</li>
+<li class="doc-body">Visual identity system (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md</code></a>)</li>
+<li class="doc-body">Application guidelines (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-application-guidelines-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-application-guidelines-to-ia-mapping-v1.md</code></a>)</li>
+<li class="doc-body">Past campaigns (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md</code></a>)</li>
+</ol>
+<p class="doc-body">The artifact reads above the six deepenings; it does not re-derive per-category content. It integrates with PR #239 (<a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link"><code class="doc-code">docs/layered-reference-and-discretion-architecture-v1.md</code></a>)'s reference-function taxonomy + creative-discretion decomposition and PR #241 (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-layered-intake-architecture-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-digestion-layered-intake-architecture-v1.md</code></a>)'s seven-stage extraction sequence + trace-dimension framing.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-this-artifact-attempts" class="doc-section-title">What This Artifact Attempts</h3>
+<div class="doc-prose">
+<p class="doc-body">The six category columns are now complete. Each deepening answered: <em>what does this input category contribute to the IA, at what layer, with what constraints?</em> The cross-category question is row-shaped rather than column-shaped: which category carries which kind of normative force; which validates or overrides another; which produces structural content; which produces prose-rich interpretive content; where carrier pressure concentrates; where operator judgment remains load-bearing; where the brand-system layer's structural decision is sharper than before.</p>
+<p class="doc-body">The artifact answers four integrated questions:</p>
+<ol class="read-list">
+<li class="doc-body"><strong>What does each of the six categories uniquely contribute, in functional terms, when read across the set?</strong></li>
+<li class="doc-body"><strong>How do the six categories relate to each other — where do they validate, contradict, supersede, operationalize, demonstrate, abstract, constrain, inherit, defer, or fail to answer?</strong></li>
+<li class="doc-body"><strong>What does the integrated set imply about the extraction sequence PR #241 named?</strong></li>
+<li class="doc-body"><strong>What does the integrated set imply for the brand-system layer's structural decision, without resolving it?</strong></li>
+</ol>
+<p class="doc-body">The synthesis is a conceptual integration, not an authorization — and synthesizing source material does not by itself make the reading authoritative: its output is non-authoritative until it preserves source roles and passes post-ingestion validation against the source of intent (or is corrected until it does), at which point it can inherit authority from the source of intent, decision ownership, and explicit binding (per <a href="creative-discretion-doctrine-v1.html" class="surface-text-link"><code class="doc-code">creative-discretion-doctrine-v1.md</code></a>). It clarifies the integrated intake model the six-category set implies; it does not promote schema, modify the structured IA model v1, edit the architecture front door, or authorize any operational test. Per ASK direction and per the workflow rule that synthesis attempts must pressure against concrete examples without becoming planning artifacts, the artifact pressures the model against the four worked-example modes lightly while honoring the uneven evidence depth across them.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="six-category-comparison-matrix" class="doc-section-title">Six-Category Comparison Matrix</h3>
+<div class="doc-prose">
+<p class="doc-body">The six categories compared along six functional dimensions. Cell content is drawn from the six deepenings; this matrix does not re-derive content.</p>
+<div class="read-table-wrap">
+<table class="read-table">
+<thead>
+<tr>
+<th class="doc-label" scope="col">Input category</th>
+<th class="doc-label" scope="col">Primary role</th>
+<th class="doc-label" scope="col">Evidence / articulation / application / validation</th>
+<th class="doc-label" scope="col">Dominant force type (per PR #239)</th>
+<th class="doc-label" scope="col">Strongest IA layers</th>
+<th class="doc-label" scope="col">Current carrier behavior</th>
+<th class="doc-label" scope="col">Main failure mode</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Input category</span><strong>Brand platform</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary role</span>Propositional identity / abstraction layer — what the brand <em>is</em></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence / articulation / application / validation</span>Articulation (purely propositional; no visual evidence component)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Dominant force type (per PR #239)</span>Descriptive (what is true of the brand) + directive (stance / voice / exclusion boundaries)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Strongest IA layers</span>Brand-system (unmodeled) + curation seam (judgment criteria)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier behavior</span>Almost entirely prose-carried downstream; structural void at brand-system layer</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main failure mode</span>Performative / aspirational articulation diverging from operating reality (per brand-platform deepening's &quot;most likely to be ghostwritten or aspirational&quot;)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Input category</span><strong>Visual identity system</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary role</span>Formal visual constants + applied conventions</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence / articulation / application / validation</span>Articulation (with concrete-constants character)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Dominant force type (per PR #239)</span>Descriptive (constants are what they are) + directive (application rules) + constraint (do/don't)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Strongest IA layers</span>Brand-system (constants unmodeled) + slot (per-format adaptations) + curation seam</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier behavior</span>Hybrid — approved reference imagery surfaces structurally via <code class="doc-code">reference_assets</code>; brand-wide constants beyond approved references have no first-class home; applied conventions prose-carried</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main failure mode</span>Cross-document conflict (multiple VIS documents with overlapping scopes); motion and grid components often absent or partial</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Input category</span><strong>Photography / image style guide</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary role</span>Articulated image conventions — how the brand photographs its subject</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence / articulation / application / validation</span>Articulation (visual conventions in prose with reference imagery attached)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Dominant force type (per PR #239)</span>Directive (how to photograph) + constraint (bounded conventions)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Strongest IA layers</span>Packet (<code class="doc-code">bounded_creative_discretion</code>; <code class="doc-code">creative_intent</code>) + slot (<code class="doc-code">slot_prompt</code>) + curation seam (capture criteria)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier behavior</span>Largely prose-carried; reference imagery surfaces via <code class="doc-code">reference_assets</code> when articulated guide includes it</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main failure mode</span>Prose articulation diverges from asset library demonstration (visual-as-fidelity-strategy invoked); sparse articulation when implicit conventions live in library only</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Input category</span><strong>Asset library</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary role</span>Demonstrated visual evidence — the brand's conventions in operation</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence / articulation / application / validation</span>Evidence (visual evidence; metadata)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Dominant force type (per PR #239)</span>Reference (visually anchors interpretation) + descriptive (what the brand has approved) + governance (approval-state metadata when present)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Strongest IA layers</span>Brand-system (collective gestalt) + packet (reference linkage) + slot (lookup chain) + product-truth (per-SKU <code class="doc-code">product_image</code>)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier behavior</span>The input category most directly served by existing structural carriers (<code class="doc-code">reference_assets</code>; lookup chain; <code class="doc-code">asset_attachment</code>)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main failure mode</span>Sparse library limits visual-as-fidelity-strategy (forces prose-only fallback per collection-mode evidence); library divergence under multi-register conditions</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Input category</span><strong>Application guidelines</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary role</span>Operationalization rules — how the brand applies itself across surfaces</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence / articulation / application / validation</span>Application (rules layer; forward-looking and prescriptive)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Dominant force type (per PR #239)</span>Directive (per-touchpoint rules) + constraint (touchpoint-bounded boundaries) + governance (per-touchpoint approval rules)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Strongest IA layers</span>Mode-specific + packet (<code class="doc-code">constraint_rules</code>) + slot (per-role per-touchpoint adaptations) + curation seam (per-touchpoint judgment criteria)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier behavior</span>Prose-carried at packet, slot, and curation seam; aspect-ratio-as-attribute and per-touchpoint approval-rule candidates paper-pressed; cross-channel coherence reasoning operator-continuous</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main failure mode</span>Stated mode-activation diverges from operating reality (past-campaigns evidence reveals this); per-touchpoint constraint origin lost in <code class="doc-code">slot_prompt</code> prose</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Input category</span><strong>Past campaigns</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary role</span>Historical execution validation — backward-looking, demonstrative</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence / articulation / application / validation</span>Validation (with conditional authority — current / historical / superseded)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Dominant force type (per PR #239)</span>Reference (cross-campaign continuity + governed-output continuity) + descriptive (what the brand has done) + judgment (temporal-state classification at intake)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Strongest IA layers</span>Brand-system (cross-campaign continuity) + mode-specific (campaign-mode heaviest) + governed-asset (continuity reference function — distinctively)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier behavior</span>Prose-carried with reference imagery surfacing structurally for elevated past-campaign assets; temporal-state classification entirely operator-continuous</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main failure mode</span>Archive completeness asymmetric (governance trace, negative evidence, outcomes frequently missing); temporal-state classification unmodeled</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="doc-body">Three integrated observations the matrix surfaces:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>The four-bucket classification (evidence / articulation / application / validation) maps cleanly onto the six categories with one bucket each — except that brand platform and photography style guide both occupy &quot;articulation&quot; while serving different functions (propositional identity vs photographic conventions).</strong> The architecture treats them as distinct categories because the content shapes differ; the synthesis surfaces that the four-bucket classification is finer than the six-category enumeration but distinguishes function rather than content shape.</li>
+<li class="doc-body"><strong>Force-type distribution is uneven across the categories.</strong> Reference-force concentrates in asset library + past campaigns (the evidence-shaped categories). Directive-force is broadly distributed (every category except asset library carries directive content somewhere). Constraint-force concentrates in VIS + photography style guide + application guidelines. Governance-force concentrates in asset library metadata + application guidelines per-touchpoint approval rules + past-campaigns governance trace. Judgment-force at intake time concentrates in past-campaigns temporal-state classification + the cross-category conflict-resolution moments. The architecture's force-kind vocabulary (per PR #239's normative-force pass v1) maps to the categories but is not 1:1 with them.</li>
+<li class="doc-body"><strong>Current-carrier behavior shows the architecture is over-served by structural carriers for asset library content and under-served for every other category.</strong> Asset library content flows directly into structural carriers (<code class="doc-code">reference_assets</code>; lookup chain; <code class="doc-code">asset_attachment</code>); the other five categories flow predominantly through prose. The asymmetry is structural, not content-volume — asset library content is no larger than the other categories', but its structural fit is highest. This concretizes the brand-system layer's named decision from a fifth angle (the prior four deepenings each concretized it from a different angle).</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="cross-category-relationship-model" class="doc-section-title">Cross-Category Relationship Model</h3>
+<div class="doc-prose">
+<p class="doc-body">The six categories relate to one another through a vocabulary of nine relations. Each relation names a way one category bears on another in the intake architecture; the relations compose to form the dependency graph downstream operational pressure would test.</p>
+</div>
+<section class="doc-section">
+<h4 id="relation-vocabulary" class="doc-subsection-title">Relation vocabulary</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Validates.</strong> Category A's content cross-checks Category B's content; where they align, B's content is operationally confirmed; where they diverge, the validator surfaces an integrity question (typically resolved per visual-as-fidelity-strategy or per temporal-state classification).</li>
+<li class="doc-body"><strong>Contradicts.</strong> Category A's content disagrees with Category B's content. Resolution depends on the architecture's fallback chain — typically asset library carries against prose articulation; newer carries against older; current carries against superseded.</li>
+<li class="doc-body"><strong>Supersedes.</strong> Category A's content replaces Category B's content as operational authority — the older content retains continuity-reference value but loses operational authority.</li>
+<li class="doc-body"><strong>Operationalizes.</strong> Category A takes Category B's content and converts it into operational rules — Category A is downstream of Category B in the operational chain; without A, B's content lacks per-surface specificity.</li>
+<li class="doc-body"><strong>Demonstrates.</strong> Category A shows what Category B articulates — visual evidence demonstrating articulated convention; historical execution demonstrating stated guideline; library imagery demonstrating brand platform stance.</li>
+<li class="doc-body"><strong>Abstracts.</strong> Category A is the abstraction layer above Category B — Category A names what Category B executes; Category A's content shapes interpretation of B's evidence.</li>
+<li class="doc-body"><strong>Constrains.</strong> Category A bounds Category B's operational space — A names what B's content must respect; B operates within A's boundaries.</li>
+<li class="doc-body"><strong>Inherits.</strong> Category A's content extends Category B's content downstream — A applies B's rules in a more specific context; A's content presumes B's content as upstream baseline.</li>
+<li class="doc-body"><strong>Defers.</strong> Category A does not answer the question Category B addresses — A leaves the territory to B; intake should not look to A for content B is responsible for.</li>
+</ul>
+<p class="doc-body">The vocabulary is descriptive, not prescriptive. Real intake encounters relations in combination — past campaigns simultaneously <em>validate</em> application guidelines, <em>contradict</em> parts of brand platform, and <em>supersede</em> outdated photography style guide rules in one archive.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="named-relations-across-the-six-categories" class="doc-subsection-title">Named relations across the six categories</h4>
+<div class="doc-prose">
+<p class="doc-body">Selected relations the synthesis earns from the deepenings. Not exhaustive; the architecturally load-bearing pairs are named, not the full N×N.</p>
+<p class="doc-body"><strong>Asset library and photography style guide.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Asset library <em>validates</em> photography style guide articulated conventions where execution matches articulation.</li>
+<li class="doc-body">Asset library <em>contradicts</em> photography style guide where execution diverges from articulation; per visual-as-fidelity-strategy, asset library carries (the photography deepening's load-bearing fallback closed by the asset-library deepening).</li>
+<li class="doc-body">Asset library <em>demonstrates</em> photography style guide conventions; photography style guide <em>abstracts</em> asset library demonstration. The pair is bidirectional — each side names what the other carries.</li>
+<li class="doc-body">Photography style guide <em>fails to answer</em> the question of conventions implicit in the library but never articulated. Where the brand operates by sustained pattern without writing it down, asset library carries the convention; photography style guide is silent.</li>
+</ul>
+<p class="doc-body"><strong>Asset library and brand platform.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Asset library <em>demonstrates</em> brand platform stance (visual evidence shows how the brand has operated against its stated values).</li>
+<li class="doc-body">Asset library <em>contradicts</em> brand platform when articulated values diverge from demonstrated behavior; per visual-as-fidelity-strategy, demonstrated behavior carries.</li>
+<li class="doc-body">Brand platform <em>abstracts</em> what asset library demonstrates at the values / voice / stance level — without brand platform articulation, library posture must be inferred interpretively.</li>
+<li class="doc-body">Brand platform <em>fails to answer</em> the operational question of which library segments are current vs historical; the library carries its own temporal context.</li>
+</ul>
+<p class="doc-body"><strong>Asset library and VIS.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Asset library <em>validates</em> VIS constants applied across imagery (color application; typography overlay; logo placement).</li>
+<li class="doc-body">Asset library <em>contradicts</em> VIS where execution bent or extended constants (a one-off color in a campaign; typography hierarchy bent for editorial reasons).</li>
+<li class="doc-body">VIS <em>constrains</em> asset library's downstream interpretation — constants bound the application space the library evidences.</li>
+<li class="doc-body">VIS <em>fails to answer</em> photographic-content questions (subject treatment; environment; styling) — defers to photography style guide.</li>
+</ul>
+<p class="doc-body"><strong>Asset library and application guidelines.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Asset library <em>validates</em> stated mode-activation in application guidelines (library segmentation by touchpoint reveals which modes the brand has actually operated in).</li>
+<li class="doc-body">Asset library <em>contradicts</em> application guidelines when stated touchpoint set excludes touchpoints the library evidences, or vice versa.</li>
+<li class="doc-body">Application guidelines <em>operationalize</em> asset-library evidence into per-touchpoint rules — without application guidelines, library segmentation is descriptive but not operational.</li>
+</ul>
+<p class="doc-body"><strong>Asset library and past campaigns.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Asset library and past campaigns <em>overlap</em> at the imagery layer (per the past-campaigns deepening's nested-clarification): asset library is imagery as population; past campaigns are execution-units of which imagery is one element among campaign-world, arc, channel-propagation, governance, and outcomes.</li>
+<li class="doc-body">Past campaigns <em>contextualize</em> asset-library imagery with the execution-unit envelope (which campaign produced which assets; what role each played).</li>
+<li class="doc-body">Asset library <em>flattens</em> past-campaigns context when the library does not preserve campaign-association metadata.</li>
+</ul>
+<p class="doc-body"><strong>Brand platform and VIS.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Brand platform <em>abstracts</em> what VIS instantiates at the visual-constants level — values inform palette choices; voice informs typography selection; stance informs logo treatment.</li>
+<li class="doc-body">VIS <em>operationalizes</em> brand platform's visual implications — the constants are the visual instantiation of platform abstractions.</li>
+<li class="doc-body">Brand platform <em>fails to answer</em> per-medium specification questions (hex codes; clear-space rules; type scale) — defers to VIS.</li>
+<li class="doc-body">VIS <em>fails to answer</em> values / voice / stance questions — defers to brand platform.</li>
+</ul>
+<p class="doc-body"><strong>Brand platform and photography style guide.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Brand platform <em>abstracts</em> what photography style guide instantiates at the photographic-treatment level — stance toward subject shapes camera distance; voice shapes lighting register.</li>
+<li class="doc-body">Photography style guide <em>operationalizes</em> brand platform's visual implications at the image-production layer.</li>
+<li class="doc-body">Brand platform <em>fails to answer</em> lighting / composition / framing questions — defers to photography style guide.</li>
+</ul>
+<p class="doc-body"><strong>Brand platform and application guidelines.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Brand platform <em>abstracts</em> the authority posture application guidelines articulates per-touchpoint.</li>
+<li class="doc-body">Application guidelines <em>operationalize</em> brand platform authority / decision posture into per-touchpoint approval rules.</li>
+<li class="doc-body">Brand platform <em>fails to answer</em> per-touchpoint application questions — defers to application guidelines.</li>
+</ul>
+<p class="doc-body"><strong>Brand platform and past campaigns.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Past campaigns <em>demonstrate</em> brand platform stance in execution across multiple campaign worlds.</li>
+<li class="doc-body">Past campaigns <em>contradict</em> brand platform when accumulated execution diverges from stated values / voice — typically a sign that brand platform articulation is performative or stale.</li>
+<li class="doc-body">Past campaigns <em>supersede</em> brand platform articulation when articulation is older than recent campaign work and the executed work demonstrates a more current operating posture.</li>
+<li class="doc-body">Brand platform <em>abstracts</em> what past campaigns demonstrate.</li>
+</ul>
+<p class="doc-body"><strong>VIS and photography style guide.</strong></p>
+<ul class="read-list">
+<li class="doc-body">VIS <em>constrains</em> photography style guide content at the visual-constants intersection (typography in image overlay; color treatment of materials; logo placement within imagery).</li>
+<li class="doc-body">Photography style guide <em>operationalizes</em> VIS constants in image-production conventions.</li>
+<li class="doc-body">VIS <em>fails to answer</em> image-production questions outside the constants intersection; <em>defers</em> to photography style guide.</li>
+</ul>
+<p class="doc-body"><strong>VIS and application guidelines.</strong></p>
+<ul class="read-list">
+<li class="doc-body">VIS <em>constrains</em> application guidelines at the per-touchpoint constants application (which color codes per channel; which typography per format).</li>
+<li class="doc-body">Application guidelines <em>operationalize</em> VIS constants per touchpoint.</li>
+<li class="doc-body">VIS <em>fails to answer</em> per-touchpoint operational questions outside the constants — defers to application guidelines.</li>
+</ul>
+<p class="doc-body"><strong>VIS and past campaigns.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Past campaigns <em>demonstrate</em> VIS constants applied at campaign scale.</li>
+<li class="doc-body">Past campaigns <em>contradict</em> VIS when campaigns bent or extended constants (one-off color extensions; typography hierarchy bends for editorial reasons); resolution depends on whether the bend was sanctioned or off-policy.</li>
+<li class="doc-body">Past campaigns <em>validate</em> VIS constants when sustained execution across campaigns matches articulated constants.</li>
+</ul>
+<p class="doc-body"><strong>Photography style guide and application guidelines.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Photography style guide and application guidelines <em>overlap</em> at the per-channel / per-touchpoint image-treatment intersection.</li>
+<li class="doc-body">Application guidelines <em>operationalize</em> photography style guide channel adaptations into per-touchpoint operational rules.</li>
+<li class="doc-body">The two <em>contradict</em> when photography style guide channel adaptations and application guidelines per-channel rules articulate different rules for the same touchpoint; typically application guidelines carries at the touchpoint-constraint layer (aspect ratios; copy-overlay tolerance) while photography style guide carries at the photographic-treatment layer (lighting; composition).</li>
+</ul>
+<p class="doc-body"><strong>Photography style guide and past campaigns.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Past campaigns <em>demonstrate</em> photography style guide conventions at campaign scale.</li>
+<li class="doc-body">Past campaigns <em>contradict</em> photography style guide when campaign-world pressure bent conventions; resolution depends on whether the bend was sanctioned (campaign-world expression) or drift (uncontrolled deviation).</li>
+<li class="doc-body">Past campaigns <em>validate</em> photography style guide when sustained execution across campaigns matches articulated conventions.</li>
+</ul>
+<p class="doc-body"><strong>Application guidelines and past campaigns.</strong></p>
+<ul class="read-list">
+<li class="doc-body">Past campaigns <em>validate</em> stated mode-activation in application guidelines (do past campaigns actually exist for the modes application guidelines name?).</li>
+<li class="doc-body">Past campaigns <em>contradict</em> application guidelines when stated touchpoint set diverges from cross-campaign touchpoint inventory.</li>
+<li class="doc-body">Past campaigns <em>supersede</em> application guidelines when stated rules predate significant operating-reality shifts the campaigns evidence.</li>
+<li class="doc-body">Application guidelines <em>fail to answer</em> historical-pattern questions; defer to past campaigns.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="three-integrated-observations-the-relationship-model-surfaces" class="doc-subsection-title">Three integrated observations the relationship model surfaces</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Asset library and past campaigns are the two evidence-shaped categories; the other four are articulation-shaped or application-shaped.</strong> Every articulation-shaped category (brand platform; VIS; photography style guide) is validated, contradicted, or superseded by one or both evidence categories. Application guidelines occupies a middle position — it is forward-looking and prescriptive (articulation-shaped) but operationalizes the articulation-shaped content into per-surface form, and past-campaigns evidence validates whether its operationalization matches operating reality. The architecture's load-bearing fallback (visual-as-fidelity-strategy) is the asset-library-carries side of this evidence-vs-articulation pattern; past-campaigns content adds a temporal-conditional version (current-execution-carries; superseded-execution becomes continuity reference).</li>
+<li class="doc-body"><strong>Brand platform abstracts and defers; past campaigns demonstrate and supersede.</strong> The two categories sit at opposite ends of the evidence-vs-articulation axis. Every other category sits between them: VIS, photography style guide, asset library, and application guidelines each mediate between brand platform's propositional content and past campaigns' executed evidence. The synthesis surfaces that the six-category set is not flat — it has an evidence-vs-articulation poles structure with three categories along each axis (brand platform → VIS → photography style guide on the articulation axis; asset library → past campaigns → application guidelines as application-evidence-validation triad on the operational axis).</li>
+<li class="doc-body"><strong>The &quot;fails to answer&quot; relation is symmetric between every category pair and is the architecture's clearest signal of category boundaries.</strong> Each category fails to answer questions that fall in another category's territory; intake should not look to a category for content outside its functional role. The negative-shape of the relation model — what each category does <em>not</em> carry — is as architecturally load-bearing as what each does carry.</li>
+</ul>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="extraction-sequence-pressure" class="doc-section-title">Extraction-Sequence Pressure</h3>
+<div class="doc-prose">
+<p class="doc-body">PR #241 proposed a seven-stage extraction sequence: <code class="doc-code">evidence → articulated conventions → abstraction → application → validation → defaults → inference/authorship</code>. Now that all six categories are deepened, the sequence holds at default but pressures in three specific conditions.</p>
+</div>
+<section class="doc-section">
+<h4 id="does-evidence-first-still-hold" class="doc-subsection-title">Does evidence-first still hold?</h4>
+<div class="doc-prose">
+<p class="doc-body">Yes, at default. The architecture's structural-carrier distribution still concentrates at the evidence layer (<code class="doc-code">reference_assets</code>; per-SKU <code class="doc-code">product_image</code>; lookup chain; <code class="doc-code">asset_attachment</code>). Stage 1 // Evidence populates structural carriers most directly; subsequent stages flow into prose carriers with operator-mediated translation. The synthesis confirms PR #241's evidence-first default; it does not propose a wholesale reorder.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="when-does-validation-need-to-move-earlier" class="doc-subsection-title">When does validation need to move earlier?</h4>
+<div class="doc-prose">
+<p class="doc-body">In two named conditions where Stage 5 // Validation (past campaigns) is more operationally credible than Stages 2 // Articulated Conventions and 3 // Abstraction:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Stale-articulation case.</strong> When articulated input categories (brand platform; VIS; photography style guide) predate significant operating-reality shifts that past-campaigns evidence reveals, Stage 5 should be read against Stages 2–3 <em>before</em> downstream stages absorb the stated content. Otherwise the downstream IA absorbs articulation that does not reflect current operating reality. The architecture's existing fallback (current carries over older; visual-as-fidelity-strategy) still applies; the sequence-level adjustment is <em>when</em> validation pressure surfaces, not <em>what</em> resolution rule applies.</li>
+<li class="doc-body"><strong>More-operationally-credible-than-current-docs case.</strong> When the articulated input categories are sparse, outdated, or contradictory and the past-campaigns archive is rich and coherent, Stage 5 becomes the architecture's primary source rather than its validation surface. The operator may use Stage 5 evidence to backfill what Stages 1–4 should articulate. The sequence becomes Stage 5 first, then Stages 1–4 derived against Stage 5 evidence, then Stage 6 // Defaults and Stage 7 // Inference/Authorship.</li>
+</ul>
+<p class="doc-body">In both conditions, the sequence is not strictly linear; Stage 5 functions as a conditional jump-point.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="when-do-past-campaigns-outrank-current-articulation" class="doc-subsection-title">When do past campaigns outrank current articulation?</h4>
+<div class="doc-prose">
+<p class="doc-body">Per the past-campaigns deepening: when temporal-state classification places past campaigns as <em>current operating reality</em> and articulated content as <em>historical / superseded / performative</em>. The visual-as-fidelity-strategy precedent (asset library carries when prose contradicts) generalizes to a temporal-conditional version (current execution carries when older articulation contradicts). The architecture's existing fallback chain accommodates this; the synthesis surfaces that the relation is not just visual-as-fidelity-strategy but a broader execution-as-fidelity-strategy that past-campaigns evidence extends.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="when-does-application-logic-mediate-between-evidence-and-abstraction" class="doc-subsection-title">When does application logic mediate between evidence and abstraction?</h4>
+<div class="doc-prose">
+<p class="doc-body">Per the application-guidelines deepening: application guidelines occupy Stage 4 // Application and translate brand-platform authority posture (Stage 3 abstraction) into per-touchpoint constraints that operate against asset-library evidence (Stage 1) and photography style guide conventions (Stage 2). Application is the operational hinge between abstraction and evidence — without application guidelines, brand-platform authority cannot be operationalized per-surface, and asset-library evidence cannot be evaluated against per-touchpoint constraints. The synthesis surfaces that Stage 4 is not optional in the sequence; it is load-bearing where the brand operates across multiple touchpoints.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="where-does-operator-authored-content-become-unavoidable" class="doc-subsection-title">Where does operator-authored content become unavoidable?</h4>
+<div class="doc-prose">
+<p class="doc-body">PR #241 named operator-authored content as architecturally distinct from inferred-not-stated. The synthesis surfaces that operator-authored content becomes unavoidable in two conditions:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Thin-across-multiple-categories case.</strong> When the brand has thin evidence (sparse asset library; sparse past campaigns) <em>and</em> thin articulation (sparse brand platform; sparse VIS; sparse photography style guide; sparse application guidelines), Stage 7 // Inference/Authorship runs against insufficient input from every prior stage. The operator authors brand-system content from scratch using worked-example defaults plus systemic patterns plus interpretive judgment.</li>
+<li class="doc-body"><strong>New-touchpoint case.</strong> When the brand operates an established system at a touchpoint application guidelines do not name and no past-campaigns evidence covers, intake produces operator-authored content for the new touchpoint even when other intake stages are well-populated. Stage 7 becomes a per-touchpoint back-stop, not only a final-stage fallback.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="refinement-not-replacement" class="doc-subsection-title">Refinement, not replacement</h4>
+<div class="doc-prose">
+<p class="doc-body">The synthesis refines PR #241's sequence rather than replacing it. The sequence's default direction holds; the conditional jump-points (validation-first under stale or operationally-superior past-campaigns evidence) and the back-stop pattern (Stage 7 as per-condition back-stop, not only end-stage fallback) are <em>behaviors within the sequence</em> the deepenings now make explicit. The architecture's intake graph is the seven-stage sequence with conditional ordering and back-feedback edges; PR #241's linear ordering is the default traversal direction within the graph.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="brand-system-structural-decision-pressure" class="doc-section-title">Brand-System Structural-Decision Pressure</h3>
+<div class="doc-prose">
+<p class="doc-body">The brand-system layer's structural decision (named at milestone 9; three live shapes — first-class throughout / terminal operator-mediated / hybrid; hybrid most likely on current evidence per the hybrid carrier decision surface v1) is sharpened by the six-category synthesis. The synthesis does not resolve the decision. It surfaces the contours.</p>
+<p class="doc-body">PR #241 named a three-zone hybrid implication if hybrid is the surviving shape: structural carriers for stable brand-wide constants + approved references; operator-mediated translation for prose-rich directive content; an unresolved third zone of intake-time judgment trace. The synthesis sharpens this to a five-or-six-zone implication, where each zone reflects a distinct carrier pressure the six-category set produces.</p>
+</div>
+<section class="doc-section">
+<h4 id="zone-1--stable-brand-wide-constants--approved-references" class="doc-subsection-title">Zone 1 — Stable brand-wide constants + approved references</h4>
+<div class="doc-prose">
+<p class="doc-body">Strongest structural-carrier candidate zone. Content from VIS (logo references; color codes; typography assignments; grid systems) plus asset library (approved reference imagery) wants structural representation. <code class="doc-code">reference_assets</code> is the existing partial carrier for the approved-references half of this zone; brand-wide constants beyond approved references (color codes; typography assignments; logo files) still have no first-class home. Per the VIS deepening, the constants are concretely defined entities that occupy the same gap brand platform abstractions occupy from a different angle.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="zone-2--prose--operator-mediated-translation-for-abstraction-and-articulated-conventions" class="doc-subsection-title">Zone 2 — Prose / operator-mediated translation for abstraction and articulated conventions</h4>
+<div class="doc-prose">
+<p class="doc-body">Brand platform abstractions (values; voice; stance; audience; promise; authority; narrative themes; exclusion boundaries) plus photography style guide articulated conventions (ten dimensions per the photography deepening) plus VIS applied conventions (the seventh VIS component) flow downstream as operator-interpretive guidance into prose carriers (<code class="doc-code">creative_intent</code>; <code class="doc-code">bounded_creative_discretion</code>; <code class="doc-code">slot_prompt</code>; <code class="doc-code">capture_reason</code>; <code class="doc-code">capture_notes</code>). The synthesis confirms this zone's prose-character; structural carriers for abstraction and articulated conventions are not earned and would risk encoding a representation the architecture has not pressured.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="zone-3--per-touchpoint-and-per-mode-constraint-structural-representation" class="doc-subsection-title">Zone 3 — Per-touchpoint and per-mode constraint structural representation</h4>
+<div class="doc-prose">
+<p class="doc-body">Application guidelines content paper-presses two structural-carrier candidates the synthesis sharpens: <strong>aspect-ratio-as-attribute</strong> on slots (per the marketing- and campaign-mode Phase 1 sketches plus the application-guidelines deepening) and <strong>per-touchpoint approval-rule structural representation</strong> (per the application-guidelines deepening). Held composite-anchor candidates for marketing (<code class="doc-code">messages</code> / <code class="doc-code">briefs</code>; structured slot-message-element fields; <code class="doc-code">selection_axis</code>) and campaign (<code class="doc-code">campaign_concept</code>) sit adjacent to this zone — they would absorb application-guidelines content for marketing and campaign modes if earned. None of these is earned by the synthesis; the zone names where carrier pressure concentrates without authorizing carrier creation.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="zone-4--governed-output-continuity-reference-elevation" class="doc-subsection-title">Zone 4 — Governed-output continuity reference elevation</h4>
+<div class="doc-prose">
+<p class="doc-body">Past-campaigns content uniquely pressures the governed-asset layer (per PR #239's ninth reference function, governed-output continuity reference). The current architecture treats <code class="doc-code">reference_assets</code> as independently linkable, so a past-campaign governed output can be linked as a reference for new work — but the derivative-governance question (what governance applies to the derivative; when reuse is authorized; how the brand's reuse rules from application-guidelines content interact with the past-campaign asset's original approval scope) is held across all four modes per the apex artifact. The synthesis surfaces this as a distinct carrier zone: a governed-output-as-continuity-reference structural elevation beyond the existing flat <code class="doc-code">reference_assets</code> linkage.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="zone-5--temporal-state-trace-dimension" class="doc-subsection-title">Zone 5 — Temporal-state trace dimension</h4>
+<div class="doc-prose">
+<p class="doc-body">Past-campaigns content uniquely pressures temporal-state classification (current / historical / superseded per content piece). The past-campaigns deepening surfaced this as a candidate sixth trace dimension beyond PR #241's five (presence-of-inspection; articulation-state; chain-position; derivation-basis; contradiction-resolution). The synthesis confirms temporal-state trace is distinct from the five and concentrates entirely at the past-campaigns intake site — though the temporal logic generalizes to any input category that evolves over time (which is potentially any category for a long-lived brand). The zone's structural representation remains held.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="zone-6--intake-time-judgment-trace-zone" class="doc-subsection-title">Zone 6 — Intake-time judgment trace zone</h4>
+<div class="doc-prose">
+<p class="doc-body">PR #241's third hybrid zone. Carry-forward; the synthesis does not change this zone's status. Intake-time judgment trace remains uncovered by current carriers; held candidates (<code class="doc-code">articulation_state</code>; <code class="doc-code">derivation_basis</code>; <code class="doc-code">fallback_chain_position</code>; <code class="doc-code">contradiction_log</code>; PR #241's operator-authored fifth derivation-basis value; the past-campaigns-deepening temporal-state trace candidate) are paper-pressed and bound to a scale condition (multi-operator or continuity-breaking intake) untested.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="what-this-implies-named" class="doc-subsection-title">What this implies, named</h4>
+<div class="doc-prose">
+<p class="doc-body">The six-category set sharpens the brand-system layer's structural decision from PR #241's three-zone implication to a five-or-six-zone implication. No single shape (first-class throughout / terminal operator-mediated / hybrid) carries all six zones cleanly. If hybrid is the surviving shape, the synthesis surfaces that the hybrid is itself layered — six zones each pressing toward different carrier behavior. The decision remains held; the synthesis sharpens the surface.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="four-mode-implications" class="doc-section-title">Four-Mode Implications</h3>
+<div class="doc-prose">
+<p class="doc-body">The synthesized model pressures lightly against the four worked-example workflow modes. Evidence depth is uneven (full-flow operational at SKU and collection; bounded full-flow at campaign; structural-proof at marketing); the pressure surfaces what intake stage-load looks like per-mode against the six-category stack.</p>
+</div>
+<section class="doc-section">
+<h4 id="sku-driven-mode" class="doc-subsection-title">SKU-driven mode</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Stage-load concentration.</strong> Stage 1 // Evidence carries heaviest (asset library populates <code class="doc-code">reference_assets</code>; per-SKU <code class="doc-code">product_image</code> is the architecture's primary fidelity strategy). Stages 2 // Articulated Conventions (photography style guide) and 4 // Application (per-product-photography touchpoint constraints) carry moderately. Stages 3 // Abstraction and 5 // Validation carry lightly.</li>
+<li class="doc-body"><strong>Cross-category load.</strong> Asset library + photography style guide + per-SKU product-truth content dominate. Brand platform, VIS, application guidelines, and past campaigns add contextual content without changing the mode's operational shape.</li>
+<li class="doc-body"><strong>Carrier pressure.</strong> Within Zone 1 (stable brand-wide constants + approved references). The mode is the architecture's cleanest operational evidence for the visual-as-fidelity-strategy claim; structural carriers are over-served here relative to other modes.</li>
+<li class="doc-body"><strong>Operational evidence depth.</strong> Full-flow operational at PKT-SKU-007 / 009 / 010.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="collection--merchandising-mode" class="doc-subsection-title">Collection / merchandising mode</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Stage-load concentration.</strong> Stages 1 // Evidence + 2 // Articulated Conventions carry the family-coherence reference content. Stage 4 // Application supplies the collection-axis intake. Stage 5 // Validation is load-bearing when past campaigns include collection-shaped work.</li>
+<li class="doc-body"><strong>Cross-category load.</strong> Asset library + photography style guide + application guidelines + past campaigns load together. Brand platform and VIS load lightly.</li>
+<li class="doc-body"><strong>Carrier pressure.</strong> Zone 1 (asset library content) + Zone 2 (photography style guide articulated conventions). The collection-mode operational deflation showed prose discipline carries cross-slot consistency under operational pressure; structural carriers for collection-mode are not earned.</li>
+<li class="doc-body"><strong>Operational evidence depth.</strong> Full-flow operational at PKT-COLL-001.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="marketing--message-driven-mode" class="doc-subsection-title">Marketing / message-driven mode</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Stage-load concentration.</strong> Stage 4 // Application carries heaviest (marketing mode is touchpoint-shaped at every slot; application guidelines is the dominant content source). Stage 1 // Evidence is partial. Stage 3 // Abstraction and Stage 5 // Validation are load-bearing where the brand has promotional past campaigns.</li>
+<li class="doc-body"><strong>Cross-category load.</strong> Application guidelines + asset library + past campaigns + brand platform load together; photography style guide and VIS load moderately.</li>
+<li class="doc-body"><strong>Carrier pressure.</strong> Zone 3 (per-touchpoint and per-mode constraint structural representation) is the mode's load-bearing pressure surface. Aspect-ratio-as-attribute, <code class="doc-code">messages</code> / <code class="doc-code">briefs</code>, structured slot-message-element fields, and <code class="doc-code">selection_axis</code> are all paper-pressed for this mode; none earned. The synthesis confirms marketing mode would be the most direct operational test surface for Zone 3.</li>
+<li class="doc-body"><strong>Operational evidence depth.</strong> Structural-proof only at PKT-MSG-001 cycle 1. Full-flow untested.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="brand-campaign--editorial-mode" class="doc-subsection-title">Brand campaign / editorial mode</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Stage-load concentration.</strong> Stage 5 // Validation carries heaviest (past campaigns ARE the mode's primary evidence base). Stage 3 // Abstraction loads heavily (campaign-world reference draws on brand platform stance). Stages 1 + 2 + 4 load moderately.</li>
+<li class="doc-body"><strong>Cross-category load.</strong> Past campaigns + brand platform + asset library + photography style guide + application guidelines all load. VIS loads moderately (campaign-mode bending of VIS constants is common; the deepenings noted this).</li>
+<li class="doc-body"><strong>Carrier pressure.</strong> Zone 4 (governed-output continuity reference elevation) is the mode's most distinctive carrier pressure. Zone 5 (temporal-state trace) concentrates here because campaign-mode work crosses arc continuity, voice continuity, and family-coherence across past and current campaigns. The curation semantic split (per PR #239 + the campaign-mode fork-resolver test) further surfaces here — authorship-bearing discretion at prompt-authoring and prompt-remediation rather than at the seam.</li>
+<li class="doc-body"><strong>Operational evidence depth.</strong> Bounded full-flow at PKT-CAMP-004 within Warm Restraint single-campaign envelope; structural-proof at PKT-CAMP-001; schema-mirror at the Campaign-Driven D2C Home-Goods v1 base. Cross-campaign continuity pressure is unearned.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="mode-asymmetry-summary" class="doc-subsection-title">Mode-asymmetry summary</h4>
+<div class="doc-prose">
+<p class="doc-body">The synthesized model surfaces that different modes load different carrier-pressure zones. SKU and collection modes are over-served by Zone 1 (current structural carriers). Marketing mode would pressure Zone 3. Campaign mode would pressure Zones 4 and 5. No mode has been operationally pressured at full-flow depth against the integrated six-category stack at cross-category-cross-touchpoint depth. The cleanest single operational test the synthesis surfaces — by virtue of carrying the most distinctive carrier pressure under the existing single-mode evidence depth — is marketing-mode full-flow with application-guidelines-shaped intake content, which would directly pressure Zone 3.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="earned-vs-held" class="doc-section-title">Earned vs Held</h3>
+<div class="doc-prose">
+<p class="doc-body">What the synthesis clarifies at this evidence depth:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>The six categories carry six distinct functional roles.</strong> Brand platform (abstraction); VIS (formal system / constants); photography style guide (articulated image conventions); asset library (demonstrated visual evidence); application guidelines (operationalization rules); past campaigns (historical execution validation). The four-bucket classification (evidence / articulation / application / validation) maps to six categories with one-bucket-each at the function level.</li>
+<li class="doc-body"><strong>The six categories form an evidence-vs-articulation poles structure.</strong> Brand platform sits at the abstraction pole; past campaigns sit at the execution pole. VIS, photography style guide, asset library, and application guidelines mediate. The &quot;fails to answer&quot; relation is symmetric and is the architecture's clearest signal of category boundaries — each category has territory the others should not occupy.</li>
+<li class="doc-body"><strong>The cross-category relationship vocabulary (nine relations: validates / contradicts / supersedes / operationalizes / demonstrates / abstracts / constrains / inherits / defers / fails-to-answer) is articulable across the six-category set.</strong> Real intake encounters multi-relation pairs; the relation model surfaces the integrated intake graph the deepenings imply.</li>
+<li class="doc-body"><strong>PR #241's seven-stage extraction sequence holds at default with conditional jump-points and back-feedback edges.</strong> Stage 5 // Validation conditionally moves earlier under stale-articulation and more-operationally-credible-than-current-docs cases. Stage 7 // Inference/Authorship operates as a per-condition back-stop, not only a final-stage fallback. The sequence is a graph with default direction, not a strict linear order.</li>
+<li class="doc-body"><strong>The brand-system layer's structural decision is sharper than PR #241's three-zone hybrid implication.</strong> The synthesis surfaces a five-or-six-zone implication if hybrid is the surviving shape (stable brand-wide constants + approved references; prose / operator-mediated translation; per-touchpoint and per-mode constraint structural representation; governed-output continuity reference elevation; temporal-state trace dimension; intake-time judgment trace zone). No single shape carries all zones cleanly.</li>
+<li class="doc-body"><strong>Asset library is the input category most over-served by existing structural carriers; the other five categories are under-served relative to their content volume.</strong> The asymmetry is structural-fit, not content-volume. This concretizes Apex Named Limitation #1 from a fifth angle.</li>
+<li class="doc-body"><strong>Force-type distribution per PR #239's six-kind vocabulary maps to the six-category set unevenly.</strong> Reference-force concentrates in asset library + past campaigns; directive-force is broadly distributed; constraint-force concentrates in VIS + photography style guide + application guidelines; governance-force concentrates in asset library metadata + application guidelines + past-campaigns trace; judgment-force concentrates at intake-time conflict-resolution moments. The vocabulary survives the cross-category pressure.</li>
+</ul>
+<p class="doc-body">What remains held — unchanged by this artifact:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Brand-system layer structural decision.</strong> Three live shapes (first-class throughout / terminal operator-mediated / hybrid; hybrid most likely on current evidence). Named at milestone 9; sharpened by this synthesis without being resolved.</li>
+<li class="doc-body"><strong>Apex Named Limitations.</strong> All three carried forward. The synthesis concretizes Named Limitation #1 from a cross-category angle.</li>
+<li class="doc-body"><strong>All held composite-anchor and structural-carrier candidates.</strong> Marketing-mode <code class="doc-code">messages</code> / <code class="doc-code">briefs</code>; campaign-mode <code class="doc-code">campaign_concept</code>; structured slot-message-element fields; <code class="doc-code">selection_axis</code> enum; <code class="doc-code">articulation_state</code> flag; <code class="doc-code">derivation_basis</code> field; <code class="doc-code">fallback_chain_position</code> annotation; <code class="doc-code">worked_example_defaults</code> carrier; <code class="doc-code">contradiction_log</code> entity; aspect-ratio-as-attribute; per-mode role-typical aesthetic constraints; approval-state metadata; <code class="doc-code">rejected_assets</code> entity; PR #241's operator-authored fifth derivation-basis value; the past-campaigns-deepening temporal-state trace candidate. None earned by this synthesis. <strong>No held-candidate adjudication.</strong></li>
+<li class="doc-body"><strong>Curation-premise architectural fork.</strong> Bounded <code class="doc-code">refines</code> reading at PKT-CAMP-004 scope; held for further pressure-testing. The synthesis does not move this.</li>
+<li class="doc-body"><strong>Reuse / derivative governance question.</strong> Held across all four modes per the apex artifact.</li>
+<li class="doc-body"><strong>Cross-category operational pressure.</strong> No mode has been operationally pressured at full-flow depth against the integrated six-category stack at cross-category-cross-touchpoint depth.</li>
+<li class="doc-body"><strong>Structured IA v2.</strong> The synthesis surfaces what is stable enough to enumerate but does not author v2.</li>
+<li class="doc-body"><strong>Architecture front-door absorption.</strong> PR #241, PR #242, PR #243, and this synthesis are not yet routed into the front door.</li>
+<li class="doc-body"><strong>Milestone 10.</strong> Threshold question; not authored.</li>
+</ul>
+<p class="doc-body">What this artifact explicitly does not do:</p>
+<ul class="read-list">
+<li class="doc-body">Propose schema mutations</li>
+<li class="doc-body">Adjudicate any held candidate</li>
+<li class="doc-body">Resolve the brand-system layer structural decision, the curation-premise architectural fork, the reuse / derivative governance question, or any Apex Named Limitation</li>
+<li class="doc-body">Modify the structured IA model v1 or its YAML appendix</li>
+<li class="doc-body">Author structured IA model v2</li>
+<li class="doc-body">Modify <code class="doc-code">docs/architecture.md</code>, <code class="doc-code">docs/index.md</code>, <code class="doc-code">README.md</code>, <code class="doc-code">docs/method.md</code>, <code class="doc-code">AGENTS.md</code>, or any milestone marker</li>
+<li class="doc-body">Modify the grounding note</li>
+<li class="doc-body">Author orchestration semantics for the durable layer</li>
+<li class="doc-body">Authorize Airtable mutation, schema mutation, validator integration, Pydantic implementation, or intake-form / UI design</li>
+<li class="doc-body">Introduce a synthetic brand stack</li>
+<li class="doc-body">Author milestone 10</li>
+<li class="doc-body">Operationalize any of the next-pressure surfaces named in Section 9 (Next-Pressure Read)</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="next-pressure-read" class="doc-section-title">Next-Pressure Read</h3>
+<div class="doc-prose">
+<p class="doc-body">The synthesis surfaces possible next pressure surfaces as implications. None is authorized; each is a candidate the synthesis identifies for a separate strategic decision.</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Architecture front-door absorption.</strong> PR #241, PR #242, PR #243, and this synthesis are not yet routed into the front door. The front door should absorb the synthesized state rather than each intermediate artifact one-by-one; this synthesis is what the front door would absorb. Candidate next move; not authorized.</li>
+<li class="doc-body"><strong>Structured IA model v2.</strong> The synthesis surfaces what is stable enough to enumerate (the six-category set; the relation vocabulary; the conditional-jump-point sequence behaviors; the five-or-six-zone hybrid implication). v2 is potentially earned; the synthesis itself cannot earn it because operational pressure has not validated the enumeration. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Brand-system carrier-decision successor.</strong> The brand-system hybrid carrier decision surface v1 was the prior pressure surface for the structural decision. A successor artifact could pressure the decision against the sharper five-or-six-zone implication this synthesis surfaces. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Continuity-breaking intake test.</strong> The conditional pressure path from PR #241's dry run remains bound to a multi-operator or continuity-breaking scale condition untested. A continuity-break test would operationally pressure the architecture's scale-legibility frontier at the brand-digestion site. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Application-guidelines cross-touchpoint operational pressure.</strong> Marketing-mode full-flow with application-guidelines-shaped intake content is the cleanest single operational test the synthesis surfaces (would directly pressure Zone 3 — per-touchpoint and per-mode constraint structural representation). Candidate; not authorized.</li>
+<li class="doc-body"><strong>Past-campaigns temporal-state operational pressure.</strong> Campaign-mode cross-campaign continuity test (multi-campaign rather than within-Warm-Restraint-envelope) would operationally pressure Zone 5 (temporal-state trace dimension). Candidate; not authorized.</li>
+<li class="doc-body"><strong>Milestone marker.</strong> Completion of six deepenings plus this synthesis is a threshold but not yet a plateau. A milestone marker may be earned after front-door absorption (or after another operational pressure landing); not earned by the synthesis alone. Candidate; not authorized.</li>
+</ul>
+<p class="doc-body">The next-pressure read is evidence-based rather than preference-based: the synthesis names what the integrated model implies, and the strategic decision about which surface to pressure next is a separate ASK move.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="self-superseding-clause--anchor-documents" class="doc-section-title">Self-Superseding Clause + Anchor Documents</h3>
+<section class="doc-section">
+<h4 id="self-superseding-clause" class="doc-subsection-title">Self-Superseding Clause</h4>
+<div class="doc-prose">
+<p class="doc-body">This artifact is a v1 cross-category synthesis. It should be superseded by:</p>
+<ul class="read-list">
+<li class="doc-body">An architecture front-door absorption pass that routes the synthesized state plus PR #241–#243 into <code class="doc-code">docs/architecture.md</code> (would supersede the synthesis as the canonical statement of the integrated brand-digestion architecture)</li>
+<li class="doc-body">A structured IA model v2 that absorbs the stable enumeration the synthesis surfaces (would supersede the synthesis at the structured-form layer)</li>
+<li class="doc-body">A brand-system carrier-decision successor that pressures the five-or-six-zone hybrid implication this synthesis sharpens</li>
+<li class="doc-body">An operational test that pressures the integrated six-category stack at full-flow depth in any mode (would surface where the synthesis holds or strains under operational pressure)</li>
+<li class="doc-body">A continuity-breaking intake test that operationally pressures the scale-legibility frontier at the brand-digestion site</li>
+<li class="doc-body">A subsequent milestone marker that absorbs the cross-category synthesis and the completed six-deepening set into a plateau</li>
+<li class="doc-body">The eventual rewrite of <code class="doc-code">docs/architecture.md</code> that consolidates the apex artifact, the Phase 1 mode sketches, the Phase 2 deepenings, the structured IA model v1, the post-milestone-9 pressure sequence, PR #239, PR #241, this synthesis, and any operational evidence into a single current-architecture document</li>
+</ul>
+<p class="doc-body">It does not supersede the six Phase 2 deepenings, the Phase 2 opening sketch, the sparse-articulation fallback pressure note, the brand intake judgment-trace dry run v1, the operator-judgment protocol sketch v1, the layered intake architecture v1 (PR #241), the layered reference and discretion architecture v1 (PR #239), the normative-force pass v1, the brand-system hybrid carrier decision surface v1, the structured IA model v1, the Phase 1 mode sketches, the Phase 1 cross-mode synthesis, the apex definition-layer artifact, milestone 8, or milestone 9. Those remain authoritative for their subject matter; this artifact reads them at cross-category synthesis depth.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="anchor-documents" class="doc-subsection-title">Anchor Documents</h4>
+<section class="doc-section">
+<h5 id="the-six-phase-2-input-category-deepenings-the-synthesis-surface" class="doc-deep-title">The six Phase 2 input-category deepenings (the synthesis surface)</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md</code></a>: articulated visual conventions; ten-dimension breakdown</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-asset-library-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-asset-library-to-ia-mapping-v1.md</code></a>: demonstrated visual evidence; input category most directly served by existing structural carriers</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-brand-platform-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-brand-platform-to-ia-mapping-v1.md</code></a>: non-visual articulation-only abstraction; concretizes Named Limitation #1 from the abstraction angle</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md</code></a>: hybrid-shape constants + applied conventions; concretizes Named Limitation #1 from the concrete-constants angle</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-application-guidelines-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-application-guidelines-to-ia-mapping-v1.md</code></a>: operationalization-layer content</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md</code></a>: historical execution evidence; surfaces temporal-state trace candidate</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h5 id="phase-2-framing-artifacts" class="doc-deep-title">Phase 2 framing artifacts</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-architecture-sketch-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-digestion-architecture-sketch-v1.md</code></a>: Phase 2 opening sketch; six input categories; original intake-to-IA mapping</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-sparse-articulation-fallback-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-sparse-articulation-fallback-pressure-v1.md</code></a>: six-layer fallback chain; five sparse-articulation conditions</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-intake-judgment-trace-dry-run-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-intake-judgment-trace-dry-run-v1.md</code></a>: five trace dimensions; conditional pressure path bound to scale condition</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/operator-judgment-protocol-sketch-v1.md" class="surface-text-link"><code class="doc-code">docs/operator-judgment-protocol-sketch-v1.md</code></a>: eight-step protocol shape for operator translation work</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h5 id="architectural-integration-predecessors" class="doc-deep-title">Architectural integration predecessors</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-layered-intake-architecture-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-digestion-layered-intake-architecture-v1.md</code></a>: PR #241 layered intake architecture; seven-stage extraction sequence the synthesis pressures; three-zone hybrid implication the synthesis sharpens to five-or-six</li>
+<li class="doc-body"><a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link"><code class="doc-code">docs/layered-reference-and-discretion-architecture-v1.md</code></a>: PR #239 layered reference and discretion architecture; reference-function taxonomy; normative-hierarchy framing; creative-discretion decomposition; scale-legibility test criterion</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a>: six-kind force-kind vocabulary the synthesis applies across categories</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-hybrid-carrier-decision-surface-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-hybrid-carrier-decision-surface-v1.md</code></a>: brand-system three-shape decision surface; three-zone hybrid implication</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h5 id="architectural-framing-this-artifact-reads-against" class="doc-deep-title">Architectural framing this artifact reads against</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a>: current-architecture front door; Brand-System Layer Status; Curation-Premise Architectural Fork; Scale-of-Operation Held Question</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-apex-definition-layer-v1.md</code></a>: apex definition-layer artifact; three Named Limitations carried forward</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v1.md" class="surface-text-link"><code class="doc-code">docs/structured-ia-model-v1.md</code></a>: canonical structured form (prose primary + YAML appendix); held candidates inventoried in prose</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-redirection-note-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-redirection-note-v1.md</code></a>: IA layered-content redirection that opened the Phase 1 + Phase 2 trajectory</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h5 id="phase-1-outputs" class="doc-deep-title">Phase 1 outputs</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-cross-mode-synthesis-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-cross-mode-synthesis-v1.md</code></a>: Phase 1 cross-mode synthesis; carrier-status matrix</li>
+<li class="doc-body"><a href="ia-layered-content-sketch-sku-driven-mode-v1.html" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-sku-driven-mode-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-collection-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-collection-mode-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-marketing-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-marketing-mode-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-campaign-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-campaign-mode-v1.md</code></a></li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h5 id="operational-evidence-the-synthesis-reads-against" class="doc-deep-title">Operational evidence the synthesis reads against</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-a-findings-pkt-sku-009.md" class="surface-text-link"><code class="doc-code">docs/full-flow-path-a-findings-pkt-sku-009.md</code></a>: PKT-SKU-009 full-flow operational evidence</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-b-findings-pkt-sku-010.md" class="surface-text-link"><code class="doc-code">docs/full-flow-path-b-findings-pkt-sku-010.md</code></a>: PKT-SKU-010 full-flow operational evidence</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/collection-mode-operational-test-findings-v1.md" class="surface-text-link"><code class="doc-code">docs/collection-mode-operational-test-findings-v1.md</code></a>: PKT-COLL-001 operational deflation</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md" class="surface-text-link"><code class="doc-code">docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md</code></a>: PKT-CAMP-004 bounded <code class="doc-code">refines</code> reading</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/airtable-marketing-message-driven-cycle-1-findings-v1.md" class="surface-text-link"><code class="doc-code">docs/airtable-marketing-message-driven-cycle-1-findings-v1.md</code></a>: PKT-MSG-001 structural-proof depth</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h5 id="plateau-markers" class="doc-deep-title">Plateau markers</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md</code></a>: current plateau</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-8-phase-2-structured-model-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-8-phase-2-structured-model-plateau.md</code></a>: prior plateau</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h5 id="workflow-framing" class="doc-deep-title">Workflow framing</h5>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/AGENTS.md" class="surface-text-link"><code class="doc-code">AGENTS.md</code></a>: repo-local workflow rules</li>
+</ul>
+</div>
+</section>
+</section>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-cross-category-synthesis-v1.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../brand-system-input-cross-category-synthesis-v1.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li><a href="architecture.html">architecture</a></li>
+      <li><a href="method.html">method</a></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li><a href="structured-ia-model-v2.html">structured IA model v2</a></li>
+      <li><a href="layered-reference-and-discretion-architecture-v1.html">layered reference and discretion architecture</a></li>
+      <li data-surface-nav-current></li>
+      <li><a href="ia-layered-content-sketch-sku-driven-mode-v1.html">IA layered content sketch: SKU-driven mode</a></li>
+      <li><a href="layer-disambiguation-note-v1.html">layer disambiguation note</a></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li><a href="visual-payload-architecture-v2.html">visual payload architecture v2</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-cross-category-synthesis-v1.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../brand-system-input-cross-category-synthesis-v1.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

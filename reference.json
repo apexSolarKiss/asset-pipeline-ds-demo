@@ -1,0 +1,1397 @@
+{
+  "host": "asset-pipeline.a-s-k.studio",
+  "source_sha": "d8031eba35681e0c5eb5533f4e3daf8d2e818f38",
+  "content_tree_sha256": "5bf9fff056fd2a64937222bf669d5a05215237758d3959274c6d983bf112ca33",
+  "total": 347,
+  "html": 30,
+  "files": {
+    "airtable-base-configuration-sku-driven-furniture-v1.md": {
+      "sha256": "6e581f36ecc7570184b5baebb81904a558bf88d774995f5cd9a48a1f511db839",
+      "size": 10227
+    },
+    "airtable-base-spec-sku-driven-furniture-v1.md": {
+      "sha256": "fcca6e9daf08e2ca3212999a0c621610372d616da85b61b0442647cf2fdad6c5",
+      "size": 12529
+    },
+    "airtable-build-plan-sku-driven-furniture-v1.md": {
+      "sha256": "7f92ae07e2910e963250b5049aa4c1fa6ff1641d7961566189ff0a0e57cb289b",
+      "size": 7565
+    },
+    "airtable-campaign-editorial-cycle-1-findings-v1.md": {
+      "sha256": "6eaf0ae8e948b28dc4be65a6aa67159e9a4e11daa88cfe542e25095baa99ad2e",
+      "size": 8791
+    },
+    "airtable-campaign-editorial-cycle-1-rerun-findings-v1.md": {
+      "sha256": "1c80ec369a2f24c18c9c671a5c981ad08b643a1db6d7600ca8124b42d996baf2",
+      "size": 9412
+    },
+    "airtable-campaign-editorial-proof-plan-v1.md": {
+      "sha256": "b93b921916731dcfab0df155a5a2665fd582f44638a2a1e0e24c5858fccb81f4",
+      "size": 7045
+    },
+    "airtable-collection-merchandising-cycle-1-findings-v1.md": {
+      "sha256": "dc153854792b27ef219d03622417d4441057860b1abe3dfd0c17fce90820522a",
+      "size": 7939
+    },
+    "airtable-collection-merchandising-proof-plan-v1.md": {
+      "sha256": "be7c6129b75e31a4310d33183b5d3829d66be34e1e4e117057cbcaaeab618cca",
+      "size": 8120
+    },
+    "airtable-connector-tool-capability-limitations-v1.md": {
+      "sha256": "2c247f93476150ce7b5206c960e94da36582f744e34db496ba20e713e6fc3725",
+      "size": 29219
+    },
+    "airtable-cycle-2-wedge-test-findings-sku-driven-furniture-v1.md": {
+      "sha256": "549c20e2c162994aa1374fde825a2f9b6ce245cb9742ac42ac0b7171d955c97b",
+      "size": 10249
+    },
+    "airtable-cycle-3-stress-test-findings-sku-driven-furniture-v1.md": {
+      "sha256": "83fede3201673a3108947d418b3261b6731d195960ccac428c98a6ed9c399551",
+      "size": 9535
+    },
+    "airtable-cycle-4-contradiction-attempt-partial-findings-sku-driven-furniture-v1.md": {
+      "sha256": "6b7df8de69e357f39d801d80f732c0549b4e5cb4586f243754858d07183891f7",
+      "size": 10270
+    },
+    "airtable-cycle-4-contradiction-completion-findings-sku-driven-furniture-v1.md": {
+      "sha256": "f860b29f83a24d825e0a3eae4882c47e3304e6422b0f15bea15b5bddcea0b922",
+      "size": 8209
+    },
+    "airtable-cycle-4-contradiction-plan-sku-driven-furniture-v1.md": {
+      "sha256": "dc431c16ccd7e543f037f83d9af641615a1aa36fe0b23a95c4c36c4778f68f7e",
+      "size": 7554
+    },
+    "airtable-cycle-4-prompt-artifact-continuity-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "4ac2b9de7a34b23e062eb1308895ceff532cdd8fd125174f8965f8c6ce63f6db",
+      "size": 1984
+    },
+    "airtable-cycle-4-prompt-artifact-continuity-options-note-sku-driven-furniture-v1.md": {
+      "sha256": "ea16527060fabd5d3beefec6501b4b0a87375645daef6d700a516e506735fb46",
+      "size": 10780
+    },
+    "airtable-manual-test-findings-sku-driven-furniture-v1.md": {
+      "sha256": "a6997c8c2be77b0e73e9c9db56843004f72945403203c24d0fb4f750530fd21f",
+      "size": 9972
+    },
+    "airtable-manual-test-findings-template.md": {
+      "sha256": "ef6238d256b29ec787613aca10642fca91684a99a7d70defe53eb0f8956dcfc0",
+      "size": 5784
+    },
+    "airtable-marketing-message-driven-cycle-1-findings-v1.md": {
+      "sha256": "7af7a69494f1368c6a5dfc955b161679de857581403af7435a8aaf1846ba094e",
+      "size": 8752
+    },
+    "airtable-marketing-message-driven-proof-plan-v1.md": {
+      "sha256": "eba97c461c22c7486643e509601daad9362258d32a671f53509e52ebf66ceb20",
+      "size": 9733
+    },
+    "airtable-slot-level-generation-schema-fit-note-sku-driven-furniture-v1.md": {
+      "sha256": "8ffbdc20cb9fba4d5e605ac68c5b1e989cf4a08fdeb9f21603b39401d6761450",
+      "size": 8070
+    },
+    "apple-touch-icon.png": {
+      "sha256": "e2fc718650c99c9e610ad232a30dcf9308dcd5223094e06f04eeb502f2313b5d",
+      "size": 6715
+    },
+    "application/README.md": {
+      "sha256": "c380186e4bae29e7cbca7ed833e858deba212437b583092ce97a0f496d9521e2",
+      "size": 5460
+    },
+    "application/artifact-grammar-consumer-pressure-v1.md": {
+      "sha256": "971c5800356ea48600abd709de0c6b03ef74395cce4f793e2907b95ac05bb787",
+      "size": 20047
+    },
+    "application/brand-intake-artifact-contract-boundary-cases-v1.md": {
+      "sha256": "d36de01442e92df67adc3924b156d3e10589e82a3b620fdc10ea1595ae820f2c",
+      "size": 11814
+    },
+    "application/brand-intake-artifact-contract-v1.md": {
+      "sha256": "de8a961aef62a0d6e1456e43e36d6c380829e156f63b1e71a2ca657ce7af4cc6",
+      "size": 31917
+    },
+    "application/campaign-packet-to-seam-chain-map.md": {
+      "sha256": "4c8df9871b440a69c5e1a5246e3ba443c34e670575f21094415e91f169c7eb52",
+      "size": 3822
+    },
+    "application/candidate-workspace-ux-contract.md": {
+      "sha256": "e2b8fba9d5004ffff3ae232ff25ab92042498b8ada792f8deff08740211a503e",
+      "size": 22217
+    },
+    "application/collection-merchandising-constraint-layering-note.md": {
+      "sha256": "c6d7485d52050226318598b8b4087dffc14df6940b85d7001886653bf8c5174f",
+      "size": 2599
+    },
+    "application/collection-merchandising-packet-to-seam-chain-map.md": {
+      "sha256": "ca3607e23156b79cca8d3c0c9a32a05744ca7b6766160ecbbdeb9c83592a85a6",
+      "size": 3854
+    },
+    "application/examples/README.md": {
+      "sha256": "54938564c3b8a4bf671a281e095216062057496ae24b71cb4a28a03b96c2ea76",
+      "size": 2771
+    },
+    "application/examples/campaign-workflow-diagnosis-example.md": {
+      "sha256": "457bcb90f91a311338b82e33e8d1872c8525c337ff38019d4695f8394c6b8ec0",
+      "size": 3170
+    },
+    "application/examples/campaign-workflow-discovery-example.md": {
+      "sha256": "a31df3535af76ef3045692f1971b9843a50847dffd27e11742ebc58e92de7f97",
+      "size": 4565
+    },
+    "application/examples/campaign-workflow-packet-example.md": {
+      "sha256": "377ee09fbf257861ec038ca5699adb16bdd51a10575492fb5861332a564536d8",
+      "size": 4215
+    },
+    "application/examples/campaign-workflow-redesign-example.md": {
+      "sha256": "f41c904eeb766089c268a4d9104e9192550d09f2837f17786bbc802fc4ef7e23",
+      "size": 3038
+    },
+    "application/examples/collection-merchandising-transformation-pass-output-fail-note.md": {
+      "sha256": "823666212c0e0c9f5bc8acce5adb6f8177640c3d16e9aafd1aec71cccef3442a",
+      "size": 2974
+    },
+    "application/examples/collection-merchandising-workflow-packet-example.md": {
+      "sha256": "5f463e830c955bdbc151e1d55a282c95c8bb7fe1557e2d8c9b88a23a2ed94f1d",
+      "size": 4645
+    },
+    "application/examples/marketing-message-driven-transformation-pass-output-fail-note.md": {
+      "sha256": "193b7d2342254a70a921940ed9da17738a12ec51f52a2021bf0baaa73cded2ef",
+      "size": 2409
+    },
+    "application/examples/marketing-message-driven-workflow-packet-example.md": {
+      "sha256": "0a7a1b56a50fe66c06d10b8ab259b716d1051728137731925ef797b2412c56e8",
+      "size": 4827
+    },
+    "application/examples/single-asset-example-chain.md": {
+      "sha256": "709548b3d9ecc6bb79354b77a2d55fa4b3faddc6e786e3ea33264d4f1fa5a072",
+      "size": 1059
+    },
+    "application/examples/single-asset-no-review-artifacts-chain.md": {
+      "sha256": "05e209d5525c5394a50eb93b70bdbbacffab6a6580bb6dc6b26dc242675e3ca1",
+      "size": 949
+    },
+    "application/examples/sku-furniture-brand-style-spec-example.md": {
+      "sha256": "776f5953d995deb403f2283e26e9fe94c5c399fae00cae0acfe3d7a3ed1bbee5",
+      "size": 2690
+    },
+    "application/examples/sku-furniture-workflow-packet-example.md": {
+      "sha256": "5a058a7af1dc392faca5db1db80fb290744b618b6c5fe28f0476dcf0cf57a084",
+      "size": 2403
+    },
+    "application/examples/sku-workflow-diagnosis-example.md": {
+      "sha256": "9142f3a413fc99f5792e6e3bd4b71079b40670d69b2e0712926fb9f97956548a",
+      "size": 3416
+    },
+    "application/examples/sku-workflow-discovery-example.md": {
+      "sha256": "bd9123173822fff13ef6c6aa502a45481a205e9e24f371427e21c77439af5516",
+      "size": 4847
+    },
+    "application/examples/sku-workflow-redesign-example.md": {
+      "sha256": "5114a6416f85fffbdba19e31c5910b2f957991c7b600a008b9ef644c066b8618",
+      "size": 3027
+    },
+    "application/implementation-roadmap-system-map-artifact-grammar-v1.md": {
+      "sha256": "2eea7e432aed18dbd3796b69c0f5b03426fe3920eabc40bfbaac42b0f4d89926",
+      "size": 35311
+    },
+    "application/marketing-message-driven-packet-to-seam-chain-map.md": {
+      "sha256": "165d00f54660338aa57736fe0fb71756d5a603123b7faf1b5230fb9252777962",
+      "size": 3524
+    },
+    "application/review-artifact-rendering.md": {
+      "sha256": "fd4cb8a1a0bfb1ab82aec6398518af2cf524e48fc2fbf034b0f7434e6feac90c",
+      "size": 38776
+    },
+    "application/sku-furniture-constraint-layering-note.md": {
+      "sha256": "b1d329d6f8d5fb65124f6673f2e8b47da3d809828ace401d741c356168de4066",
+      "size": 2341
+    },
+    "application/sku-furniture-style-spec-to-seam-chain-map.md": {
+      "sha256": "b92d62de6edf67d9495c3b51acef36d41e39cfc5aff8c5298434c5cd69b59418",
+      "size": 1814
+    },
+    "application/workflow-diagnosis-memo-template.md": {
+      "sha256": "12024f684cff68fb354cc190ab1c7c137d7fe92d6c9771721a21f28a0b61e2e2",
+      "size": 1203
+    },
+    "application/workflow-discovery-worksheet.md": {
+      "sha256": "85a346d35ad4336667e65d6825856cef30e3cd379b095da92f387c41a19b3a0d",
+      "size": 2940
+    },
+    "application/workflow-redesign-brief-template.md": {
+      "sha256": "f70bbec4aa927978c85d15c5aba969412711832c9c2d3802cb451f8e776ab7dc",
+      "size": 1195
+    },
+    "architecture-aesthetic-layering-pass-v1.md": {
+      "sha256": "5f95d955709e465c22cf785934b7bff675227b58ededd8630b083b173ce0084d",
+      "size": 29409
+    },
+    "architecture-apex-definition-layer-v1.md": {
+      "sha256": "d805d4b09cd57d4d17e8b5455abd7cc9f695d55866968a59d16f9246ae14402d",
+      "size": 31936
+    },
+    "architecture-bounded-modeling-pass-v1.md": {
+      "sha256": "bf007b44fe4e4732615f39e16d5787d705b0d4b9e43ac089ba9a479aa921f49c",
+      "size": 23230
+    },
+    "architecture-front-door-compression-brief-v1.md": {
+      "sha256": "1d2dc89a4ae343f01e836ef4e5fa5118fb53e7d4cfee1d4e0095597afe2e96c5",
+      "size": 20886
+    },
+    "architecture-vocabulary-pass-v1.md": {
+      "sha256": "0de430a4e2beef2a8dbc418c19c739fdd3a7cabd7d8f59086b1c7166040e4755",
+      "size": 24856
+    },
+    "architecture.md": {
+      "sha256": "3800b675e46f55e6c05c75e990575b2c6ef1788a988e60b2ddc42c53a41900bb",
+      "size": 45531
+    },
+    "asset-attachment-backfill-findings-sku-driven-furniture-v1.md": {
+      "sha256": "841770309d300b53264d67aea7a4b1b9a4ddbffb93b9820e3c217752b34d6cda",
+      "size": 11716
+    },
+    "asset-definition-package-map-2c-marketing-hero-v1.md": {
+      "sha256": "99807900f885144854f7dcb3cecd80ac83f7d6fd272aec366d7e7c3701317e2e",
+      "size": 8407
+    },
+    "asset-family-coherence-and-reuse-pressure-note-sku-driven-furniture-v1.md": {
+      "sha256": "e176568e52b03e50050b58cdc42944dfeb1c5d56f67e1a02729161ff44c8d1de",
+      "size": 8069
+    },
+    "attachment-input-comparison-findings-sku-driven-furniture-v1.md": {
+      "sha256": "460dc56f47918b5d65c92e279fd05bed822377c74db4db4ceab112b3fb1cb6e0",
+      "size": 5484
+    },
+    "attachment-input-comparison-plan-sku-driven-furniture-v1.md": {
+      "sha256": "bf475f038d671e86f7377313855c6d9c7183f935a6ab631a038ed87b07be5562",
+      "size": 5957
+    },
+    "attachment-input-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "c6b87fb601f7d3e106d80ac4ee3f779bda7675b3bacb5bf2e9ef7bc78dac2755",
+      "size": 2809
+    },
+    "attachment-input-options-note-sku-driven-furniture-v1.md": {
+      "sha256": "b5901961469ceb2945d56c7afe9d559cfbcdef516b7d41888e80685fdcba3123",
+      "size": 8537
+    },
+    "attachment-input-robustness-check-findings-sku-driven-furniture-v1.md": {
+      "sha256": "5ef3769e28f3996562e80515bc38b0044894cbf73a77ac4447504e8080ca2d6f",
+      "size": 4646
+    },
+    "attachment-input-robustness-check-plan-sku-driven-furniture-v1.md": {
+      "sha256": "b92979d390229152d02bc8bb01ef824cea08678217234f25f0f5014d8bc48f72",
+      "size": 6711
+    },
+    "authorized-transformation-and-target-specification-v1.md": {
+      "sha256": "314c5a009c2bf72bf17a616e5069c538b35e5fdc582c48c5ba0e6208c9229c75",
+      "size": 15997
+    },
+    "brand-discovery-digestion-architecture-sketch-v1.md": {
+      "sha256": "3263de134d55984db40b29170c0aeda4a0d0a469e8037fc6368f0f6d9fadf7fa",
+      "size": 22816
+    },
+    "brand-discovery-digestion-layered-intake-architecture-v1.md": {
+      "sha256": "fdaa864f5e85852af2b07d6a19d2934d00d2ecadf07243dfdcb632c4c388fad7",
+      "size": 70310
+    },
+    "brand-discovery-sparse-articulation-fallback-pressure-v1.md": {
+      "sha256": "37721e38f3ef1b2df45ab05067c20465188716efe62e4f3661c5ca8fc89f9790",
+      "size": 25768
+    },
+    "brand-ingestion-authority-propagation-and-binding-v1.md": {
+      "sha256": "b933ae2f4736e1c5367f2dea257394529c43d42f708f04bb17c4b3b6f04a155d",
+      "size": 15253
+    },
+    "brand-intake-acquisition-and-blind-safety-v1.md": {
+      "sha256": "e4344757c0f07b5291ac384197c300ced7257fa4c1898f638aa9cea75dbf35f8",
+      "size": 6087
+    },
+    "brand-intake-judgment-trace-dry-run-v1.md": {
+      "sha256": "e569bc2a04f66585b03c6d6be02b6c63facbb12969da346da6ae38bdaeb0c85e",
+      "size": 23787
+    },
+    "brand-system-carrier-decision-surface-v2.md": {
+      "sha256": "b20fa6709b8400779a30746d4d3105c397fa143c4fd6c009427d92ef3d637f8b",
+      "size": 47812
+    },
+    "brand-system-hybrid-carrier-decision-surface-v1.md": {
+      "sha256": "7d802bcc99015035451687bed13fed2d5a919c1c0f83904f2ced59014e97ceb0",
+      "size": 25178
+    },
+    "brand-system-input-application-guidelines-to-ia-mapping-v1.md": {
+      "sha256": "ec0ae73eb80292f5a4f47f98dbf5b8d18a3342e76c76022481a03dbae577945f",
+      "size": 48709
+    },
+    "brand-system-input-asset-library-to-ia-mapping-v1.md": {
+      "sha256": "64c21400124d6a94d2e61717ec1dc8b196c0b5f99f88906a88f509ff79157d7d",
+      "size": 29270
+    },
+    "brand-system-input-brand-platform-to-ia-mapping-v1.md": {
+      "sha256": "c374e5b6096774484026f4797b5ca7c228aa5dd5df07b3fbaa497b1e83796db9",
+      "size": 31475
+    },
+    "brand-system-input-cross-category-synthesis-v1.md": {
+      "sha256": "642332dd2721d335bfba326a0701741f43f3718eaac09e3dfef899413746d9e1",
+      "size": 56809
+    },
+    "brand-system-input-past-campaigns-to-ia-mapping-v1.md": {
+      "sha256": "f05db5f952b919b0c1a3ec6df5fbc4fcdb7d06a1671b67494843ec55d1f0acb4",
+      "size": 56297
+    },
+    "brand-system-input-photography-style-guide-to-ia-mapping-v1.md": {
+      "sha256": "9a070a67c2c90ec94e3acb73a2ea17aa405a0f8de4c1ba32199041e76b17fded",
+      "size": 28332
+    },
+    "brand-system-input-visual-identity-system-to-ia-mapping-v1.md": {
+      "sha256": "d7a69b58c44cdf717104679b3f8d71708b250a98a4d1b0e854adfa8f404b5766",
+      "size": 38430
+    },
+    "byte-boundary-auditability-test-definition-v1.md": {
+      "sha256": "8c25efe388be048726970668770c92cce2cd16b1d6e8b9a92f598d2f16083477",
+      "size": 14017
+    },
+    "byte-boundary-auditability-test-findings-v1.md": {
+      "sha256": "db57e306642f6d772a7036890bf6b76bb3dacb9f375b9ebc19420b5d60c6a73c",
+      "size": 13797
+    },
+    "campaign-mode-base-setup-phase-1-preflight-discrepancy-amendment-v1.md": {
+      "sha256": "6224d726ad4dd3dc39e5a96a9723e06ea2f34ed3ec4ac71501ffe316928bc8e2",
+      "size": 9222
+    },
+    "campaign-mode-base-setup-phase-1-structural-plan-v1.md": {
+      "sha256": "c1bf0ad055f98d2ab42405d4f2c20efadc12916d7e2658cf1c7d2fae89eea179",
+      "size": 28071
+    },
+    "campaign-mode-base-setup-phase-1-structured-change-summary-v1.md": {
+      "sha256": "dc7c4c8442e3cc8bed4293d6a129cbcf73c09e37e5f14cc08cf87c12f1a6f1c4",
+      "size": 14381
+    },
+    "campaign-mode-base-setup-phase-1-tool-capability-amendment-v1.md": {
+      "sha256": "0c516b06ef9373d5bd1f19cd3b3e22e9670af72c7751aedd79a6a37272c78138",
+      "size": 10827
+    },
+    "campaign-mode-base-setup-phase-2-operational-plan-v1.md": {
+      "sha256": "0709ea5238d9787b4c2ed2f24cf12181cf56db952a9705471bb60777702168e2",
+      "size": 34010
+    },
+    "campaign-mode-base-setup-phase-2a-i-structured-change-summary-v1.md": {
+      "sha256": "033d499d89000f812e12e1f95373538c054d6f0d18d628ccc9b0d23e17c39022",
+      "size": 14213
+    },
+    "campaign-mode-base-setup-phase-2a-ii-structured-change-summary-v1.md": {
+      "sha256": "515f4e1a410ffee4f23d5e5bb323898111cbebeecce6cda0783ca0ffbfb181c4",
+      "size": 18661
+    },
+    "campaign-mode-base-setup-phase-2a-plan-v1.md": {
+      "sha256": "ff45cbc73928d6cb3787219c887a8ee3bf7c1610e2f5a8cc774e5e73733722c2",
+      "size": 31339
+    },
+    "campaign-mode-base-setup-phase-2b-plan-v1.md": {
+      "sha256": "ea083e1ad2ccf2bd985fe6b3f383758aeefd8e041382c6fbc1abcaaa56bc4060",
+      "size": 17223
+    },
+    "campaign-mode-base-setup-phase-2b-structured-change-summary-v1.md": {
+      "sha256": "4f38c9b51521fb95967271b66d1e36ce7ed1d3e40ee627e513c9d2d99cf5d074",
+      "size": 22124
+    },
+    "campaign-mode-base-setup-phase-2c-bedroom-plan-v1.md": {
+      "sha256": "913c6e20668de9e8cfeae9683fd2f697b2a16ca51bc0b5f911373832362853a3",
+      "size": 30142
+    },
+    "campaign-mode-fork-resolver-test-phase-b-scs-v1.md": {
+      "sha256": "2e12ef2cb05091ee3a9b4b7d4293e83b15e971b2c9441eb77c3293b1c0a012ca",
+      "size": 8850
+    },
+    "campaign-mode-fork-resolver-test-phase-c-plan-v1.md": {
+      "sha256": "3b07a6f7eef8e781966dd516ac1a96431b4442e580b9eee7b42c7ae5b1966a80",
+      "size": 14770
+    },
+    "campaign-mode-fork-resolver-test-phase-c-scs-v1.md": {
+      "sha256": "aa8b826a160e99a0536b48a3996c810b6a097f5bae2f305ef0e5ea5963b4f6fd",
+      "size": 13356
+    },
+    "campaign-mode-fork-resolver-test-phase-d-findings-v1.md": {
+      "sha256": "7d71f78f2ce5c4bbc64e550452f51d4030ccd3f7d41d943cb5001e8e6a51b51c",
+      "size": 19958
+    },
+    "campaign-mode-fork-resolver-test-phase-d-plan-v1.md": {
+      "sha256": "766d2ffad0dd79ac9eec8fdcf211c4bfab68c61b1b8ecab8a17f6cdfcc2d1f76",
+      "size": 12522
+    },
+    "campaign-mode-fork-resolver-test-setup-v1.md": {
+      "sha256": "767e8331250c2bd6464308b105748c979094b7b0191ed9c835bc19ebcc6a0ea8",
+      "size": 14447
+    },
+    "campaign-mode-operationalization-setup-content-v1.md": {
+      "sha256": "45d1200a219cb2df3bcfa93e4701d55bdff5784fae30eeb93b722b6bd90f3d6f",
+      "size": 20565
+    },
+    "campaign-mode-operationalization-setup-decision-note-v1.md": {
+      "sha256": "19f1e202acdf5012742fc2e42cd8d0e1d257079a76e504d7b66c40e9b9170ec5",
+      "size": 16894
+    },
+    "capture-governance-next-path-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "6e5062b71b80fc6307db9ef19c900441c69d697e9ac377d332c02bccf1483f93",
+      "size": 5972
+    },
+    "capture-mechanics-pause-and-document-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "ebdef0e397cb87176ae0355a00b503861df65fe0543f70d61b1935675319e09e",
+      "size": 5232
+    },
+    "capture-mechanics-plan-sku-driven-furniture-v1.md": {
+      "sha256": "d124ea0e396c7cd8f3b7cb0f395cd6ce3ff7e670c812fe93a2223336eb4d1f47",
+      "size": 7156
+    },
+    "capture-mechanics-thin-bridge-findings-pkt-sku-009.md": {
+      "sha256": "4a73ee4860d31ceea98fb76b2ef92eba3b0be4f8bee5791572295f16dee0321d",
+      "size": 7479
+    },
+    "collection-mode-operational-test-findings-v1.md": {
+      "sha256": "c512925a6127c74e33b069ddd7435b99fd078b520126f6c265ea6df3f2c22189",
+      "size": 18818
+    },
+    "collection-mode-operational-test-setup-v1.md": {
+      "sha256": "12790812bc976540bbc40723be9469f1effd2c4018d24b0f1fd891fa9d71ba03",
+      "size": 20967
+    },
+    "consuming-artifact-test-definition-v1.md": {
+      "sha256": "75fe2380940e446a4ef0361974a3edb0f21a1b653ae9764e87db79d819ac9f29",
+      "size": 14614
+    },
+    "consuming-artifact-test-findings-v1.md": {
+      "sha256": "26a7803d74b059c2a21034eeec65906d353792b26de2af90646af3c9fe4d2f5f",
+      "size": 12955
+    },
+    "continuity-breaking-intake-trace-test-v1.md": {
+      "sha256": "5e345dd73a7010ddd2f76c357f07241c348c041770f24e0d7f19efb234724239",
+      "size": 43933
+    },
+    "creative-discretion-doctrine-v1.md": {
+      "sha256": "28b587d46b64c81a7bc7f918d8dc4bb6fff55ec4f7dfc0f6520463d623f42f0e",
+      "size": 18304
+    },
+    "cross-mode-constraint-layering-note.md": {
+      "sha256": "4731d4f584cb787d1313fef086a56733dc7690b3e096deba52ffc3b79e364615",
+      "size": 9351
+    },
+    "cross-mode-layered-input-model-and-curation-event-note.md": {
+      "sha256": "627b630bcd8821857b9b497649836cd29737bfb52980e49a6bcff7edb6fe2d4d",
+      "size": 11612
+    },
+    "cross-mode-probe-brand-campaign-editorial-v1.md": {
+      "sha256": "e6ae57c55d9531846b92d8a12e263c76989adc905a853dec5d4008ed1b4975bf",
+      "size": 23937
+    },
+    "cross-mode-probe-collection-merchandising-v1.md": {
+      "sha256": "1659bc29c059963a9a481cdcf397941894baceebc898008e95b8bc5fac317f61",
+      "size": 19492
+    },
+    "cross-mode-probe-marketing-message-driven-v1.md": {
+      "sha256": "356b0b6cdc962d311bb9aae5f11f31c63184f3edda07e2e599e0ec064d8e3094",
+      "size": 20790
+    },
+    "curation-event-agentic-test-findings-pkt-sku-009.md": {
+      "sha256": "22d5fd3170980f84ecf856fb8330de570d04d5584ec8b32f9e715dcc540477e5",
+      "size": 17133
+    },
+    "curation-event-population-findings-pkt-sku-007.md": {
+      "sha256": "5d5d5adeb9439ac77c6c89b8a6d959b74e20cbc00b4c4c08cf1c28ad4ca0c95d",
+      "size": 10380
+    },
+    "curation-event-population-findings-pkt-sku-009.md": {
+      "sha256": "1f36131e5aa374908a835197c6ce03c0080d8db12100b8174ce1e447a70bbbbb",
+      "size": 8855
+    },
+    "curation-event-schema-mutation-sku-driven-furniture-v1.md": {
+      "sha256": "b9b2e3d46b6c375b44f9add1e85691670f1f41d9261c13cff3deea21a523f2fd",
+      "size": 8541
+    },
+    "curation-event-vision-based-agentic-test-findings-pkt-sku-009.md": {
+      "sha256": "d7456594d6869837de228a0d1d47e6967fe9c079388b8db6f798ee130053f703",
+      "size": 17694
+    },
+    "curator-field-and-backfill-sku-driven-furniture-v1.md": {
+      "sha256": "d26294119d91754b86cbb59d1285a46e014891be1d838c3d3ce06176a38916cb",
+      "size": 11754
+    },
+    "deterministic-vs-agent-boundary.md": {
+      "sha256": "9f081826658e87aa0cb7bb787b36db23e986ad580e3eb35a075b9e3e57c69002",
+      "size": 6116
+    },
+    "diagrams/README.md": {
+      "sha256": "18132ad32b7705585537ab7a92b36d4762f8d48f17c25d9df0bfc8e460ffc369",
+      "size": 40918
+    },
+    "diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png": {
+      "sha256": "cf6cec665427e278ae620d4eaf4f5b224286ad265a53432893661b2b17387d76",
+      "size": 50779
+    },
+    "diagrams/_dsa-surface/assets/logo-ASK-white.png": {
+      "sha256": "ae791a21988e0617637a7be4009d594be1ffd93fb0307a8ac1726944e109a698",
+      "size": 47476
+    },
+    "diagrams/_dsa-surface/surface-action.css": {
+      "sha256": "f00ccde1b4db17687fd6ecd62644700932107352b37476184718f2036209fb2e",
+      "size": 21898
+    },
+    "diagrams/_dsa-surface/surface-document.css": {
+      "sha256": "57140e0d5383f95d4d88001e535c682d0c47152e2165e92516ece2ba4cf999ed",
+      "size": 88017
+    },
+    "diagrams/_dsa-surface/surface-panel.css": {
+      "sha256": "883e24ac5407a4fe24f9149b0d8964a06995cc88b6b6150b1a1bdfd9aee2976e",
+      "size": 11230
+    },
+    "diagrams/_dsa-surface/surface-shell.css": {
+      "sha256": "2c9bbe388396f88198a08140758832ec09452a68addacce49f275728343559d3",
+      "size": 72505
+    },
+    "diagrams/_dsa-surface/surface-shell.js": {
+      "sha256": "a69b9de1d5b316ab8ee37f2670f61284dac5f84be2ba43c522bdc2e2d6f8d5e9",
+      "size": 53439
+    },
+    "diagrams/_dsa-surface/surface-text-link.css": {
+      "sha256": "9a6acf457ffbe2a0bb31ae28507855b6446195ff9dcd3cc7112f04ec5bf0fce3",
+      "size": 7921
+    },
+    "diagrams/_dsa-surface/surface-treatments.css": {
+      "sha256": "03bb8b36c5f058d8783442cc1ea499b0076892ca27047d80f2a1ccd99a56f6ba",
+      "size": 71897
+    },
+    "diagrams/_dsa-tokens/MANIFEST.md": {
+      "sha256": "b8d04268c522e35b15e316b9e9d5a13cf77d4029f70d4988ebde63537057d825",
+      "size": 42009
+    },
+    "diagrams/_dsa-tokens/colors_and_type.css": {
+      "sha256": "5aceed44caea4a7643de432deb4370ce43a848a16e5e75ddcfb5a6bb93f62481",
+      "size": 17649
+    },
+    "diagrams/_dsa-tokens/fonts/Inter-OFL.txt": {
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "size": 4380
+    },
+    "diagrams/_dsa-tokens/fonts/InterVariable-Italic.woff2": {
+      "sha256": "e564f652916db6c139570fefb9524a77c4d48f30c92928de9db19b6b5c7a262a",
+      "size": 387976
+    },
+    "diagrams/_dsa-tokens/fonts/InterVariable.woff2": {
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "size": 352240
+    },
+    "diagrams/_dsa-tokens/fonts/JetBrainsMono-Italic.woff2": {
+      "sha256": "76a805b6ea613ce2e3973f1bac6fa29db23116b2881390b59247d22890844ecc",
+      "size": 123160
+    },
+    "diagrams/_dsa-tokens/fonts/JetBrainsMono-OFL.txt": {
+      "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697",
+      "size": 4399
+    },
+    "diagrams/_dsa-tokens/fonts/JetBrainsMono.woff2": {
+      "sha256": "31ec365b93e4bad6f202ce23352a56d01ca4462b2afc782ed2cf6fa42ca9ac0e",
+      "size": 113672
+    },
+    "diagrams/_dsa-tokens/fonts-embedded.js": {
+      "sha256": "b7b318c2ba323b555227d2a095f678716d7a35a34f8121f5e3861d6172212ecc",
+      "size": 1303785
+    },
+    "diagrams/_dsa-tokens/spectral-state.css": {
+      "sha256": "e9801af2e9ed44e9890f907dac76f6cf41b50a81860241aae99f67a35c250fe4",
+      "size": 12463
+    },
+    "diagrams/_dsa-tokens/three-functions.css": {
+      "sha256": "f21774adb2509c518d1bb61c2ad2636cf5881281acb2ea14f6cc76d0a487a821",
+      "size": 7272
+    },
+    "diagrams/asset-pipeline-ASK_architecture-tree.html": {
+      "sha256": "a49eb71a613c8dd55b0521b66c5037e4c75529df005be815675926c634ef05fe",
+      "size": 4818
+    },
+    "diagrams/asset-pipeline-ASK_architecture-tree.source.js": {
+      "sha256": "b88141bf60fc3f9fb208ec1c279fa9e1f51b19a4653ecfa8815f6a66dfb6caf2",
+      "size": 16424
+    },
+    "diagrams/asset-pipeline-ASK_bounded-generativity-dark.png": {
+      "sha256": "389f894a21bd7ad9edd19c48d17921dc994150cf58f95b964a69fe82f79e5ac9",
+      "size": 5406034
+    },
+    "diagrams/asset-pipeline-ASK_bounded-generativity.figure.js": {
+      "sha256": "0328fa4f8361c848669994148a719c483e2946966112663dcd31b153f82acb68",
+      "size": 24671
+    },
+    "diagrams/asset-pipeline-ASK_bounded-generativity.html": {
+      "sha256": "8b50893f90059ab9bcc03eefbd9b64fb32ee7ba8ed4b58b2eb0a9be6272377f6",
+      "size": 7810
+    },
+    "diagrams/asset-pipeline-ASK_inheritance-spine.html": {
+      "sha256": "f24a4af9c15b993c1106f133f26d316a545789ad3e3d61de5ccfee648da2f63c",
+      "size": 4671
+    },
+    "diagrams/asset-pipeline-ASK_inheritance-spine.source.js": {
+      "sha256": "37f09db2cbe7477906d6665926fe0bbaa98d0d241ab59379eeb6485ee4da3d46",
+      "size": 3090
+    },
+    "diagrams/asset-pipeline-ASK_ontology-tree.html": {
+      "sha256": "521d1cee22a7854c6835dd09d96b3334612727e2ac03f5b59c9c620b5f469221",
+      "size": 4612
+    },
+    "diagrams/asset-pipeline-ASK_ontology-tree.source.js": {
+      "sha256": "422d21887b8998f1944aacea45705b46af6f5f3a3268a403ca55ebc9fd502d79",
+      "size": 4199
+    },
+    "diagrams/asset-pipeline-ASK_visual-payload-architecture.html": {
+      "sha256": "3fab2386c127484788641ca2d8ef384ea3bae4715d2e6329cc716a73c812ef2d",
+      "size": 5700
+    },
+    "diagrams/asset-pipeline-ASK_visual-payload-architecture.png": {
+      "sha256": "9d46c7d3ae7cff8cf4e36ddb6fa6f15427fb119bc8727d3db82c0305202a2335",
+      "size": 4632596
+    },
+    "diagrams/asset-pipeline-ASK_visual-payload-architecture.source.js": {
+      "sha256": "980b0b3875f09d658e813b5b1b330f9c81b40b2467e9bff5a151c6cead573527",
+      "size": 5966
+    },
+    "diagrams/diagrams-chrome.js": {
+      "sha256": "76c7bb98e65a68afff55c32ba7d5629a1a4c73e00938673b913b46b1905227af",
+      "size": 19160
+    },
+    "diagrams/diagrams-fit.js": {
+      "sha256": "52761ba2ab695255cd75e9e4a6090614b0fb74ec0c40688fa013cd507d769542",
+      "size": 35232
+    },
+    "diagrams/diagrams-pointer.js": {
+      "sha256": "620c51aa2dcb1d399cafeb3ba01ec57069aa09e4029b1cf27543a351d98c3047",
+      "size": 11399
+    },
+    "diagrams/diagrams-static-FLOW-engine.js": {
+      "sha256": "d814d3c0420f41030b896cac69abce0eafaeb5b521640a80afd8eb8a8f5cb1ac",
+      "size": 34852
+    },
+    "diagrams/diagrams-static-H-engine.js": {
+      "sha256": "e0ed9f5c0ecceffbada17fb272a0e56568796f1bb20bdae8b396dc816cb7b1b2",
+      "size": 48781
+    },
+    "diagrams/diagrams-static-V-engine.js": {
+      "sha256": "5e5bd87ae2fbe5ba5f0eba2c5b73d12fe229ff258690470d357a08f1470cdbac",
+      "size": 33718
+    },
+    "diagrams/diagrams-text-layout.js": {
+      "sha256": "06a5683fc666d25cb0dc5ab11f15646d4892bb3a64cbc2e66a5afa53906e050e",
+      "size": 18214
+    },
+    "diagrams/diagrams.css": {
+      "sha256": "7cb3b6ca28d4645e8da88f1a2bacf7ca6c76bd0777fb5f28acb70f9441c0a807",
+      "size": 25301
+    },
+    "diagrams/export-png.js": {
+      "sha256": "09e9774e0142836418d4bd13d6e04f0d8a9e00317c010ab2803438cc5c054f12",
+      "size": 57249
+    },
+    "diagrams/index.html": {
+      "sha256": "827eca4badbaf7e3fe88bda3d92cf63c50d1dbbf8ee6a14fbafdaf4d840c063b",
+      "size": 26022
+    },
+    "diagrams/interactive/asset-pipeline-ASK_ia-state-spine.data.js": {
+      "sha256": "ba2939dbf42b888eaf35ad3e8d89f8e18d20ae0ff50c39244d1898d37aafaf68",
+      "size": 11962
+    },
+    "diagrams/interactive/asset-pipeline-ASK_ia-state-spine.html": {
+      "sha256": "33573dedca68a47f71b81a54efd2056602f327eeca1d0c2a4bc504eb0a50ae11",
+      "size": 3759
+    },
+    "diagrams/interactive/diagrams-interactive-spine-engine.js": {
+      "sha256": "e3b07bdd7a628abd2b9935649eedc0d711008f1a7216d73722b7f596ec11b83e",
+      "size": 43391
+    },
+    "diagrams/interactive/diagrams-interactive-spine.css": {
+      "sha256": "a6351fa8654ca35812dcda679e3e55154b5146f87a0ed91ba0eb67ff5afd1d20",
+      "size": 10490
+    },
+    "diagrams/interactive/diagrams-pointer.js": {
+      "sha256": "620c51aa2dcb1d399cafeb3ba01ec57069aa09e4029b1cf27543a351d98c3047",
+      "size": 11399
+    },
+    "diagrams/interactive/export-png.js": {
+      "sha256": "993adf10f65da722c2eab2ea97c96d2856717cea01567fd82a85acb44445b5b9",
+      "size": 26769
+    },
+    "end-to-end-live-model-run-execution-plan-v1.md": {
+      "sha256": "c36802602d89e1502d138aed87c2b2641ccf21d8a30dd0914bcaba0dbc53b2e4",
+      "size": 19103
+    },
+    "end-to-end-live-model-run-findings-sku-driven-furniture-v1.md": {
+      "sha256": "b67fb95dbee4ca8b31b23b990d3c7a49412eba025394979b724e0a92f5795277",
+      "size": 5698
+    },
+    "end-to-end-live-model-run-plan-v1.md": {
+      "sha256": "35bb088fb676f2eaea7b7d1fc059b26996479e70b03012b3484cd6546ed2e719",
+      "size": 12203
+    },
+    "evidence-depth-asymmetry-assessment-brief-v1.md": {
+      "sha256": "7b5934b5492749bd5189e6e8f1db1d234f930ab6dbb4efb557d817662c12bf27",
+      "size": 33515
+    },
+    "example-campaign-workflow-instance.md": {
+      "sha256": "a6fdfca210b2e953f19644b78581625995b61925a74dc4ac4942076cfcc75a13",
+      "size": 5305
+    },
+    "example-sku-workflow-instance.md": {
+      "sha256": "730b0b36f69b867a42ec5dd1243299b60fdda8177352e1c321f784d4ce9b2eef",
+      "size": 5404
+    },
+    "favicon-32.png": {
+      "sha256": "9f08639c0523fae1aa7a782567b66d3ca5a9ac0929150a72deca9455f397d390",
+      "size": 1451
+    },
+    "favicon.ico": {
+      "sha256": "6e34ba4e8ce3519aac8e244ac456c4523dd238237f8ac6104708e0b8e1ca6c1d",
+      "size": 1473
+    },
+    "favicon.svg": {
+      "sha256": "1033f1c23123d78b8650de49ea413c85e1937014c866812229552c89d645cc6b",
+      "size": 1585
+    },
+    "field-agent-configuration-b-test-findings-pkt-sku-009.md": {
+      "sha256": "41af9f1a37ffa5805236455b353862cd8c550c5347afa59dfa409f815048e126",
+      "size": 8430
+    },
+    "first-deterministic-seam-baseline-plateau-note.md": {
+      "sha256": "f05b94355c90fe9de58c5c203eb0bc4096ac0abac559ccc8e89bc1d85982e2b7",
+      "size": 2791
+    },
+    "first-live-run-invocation-container-provisioning-note-v1.md": {
+      "sha256": "f7004130a0febf234b8068ef6361eddaf577a212dbbf83e0e051fa529158cc4a",
+      "size": 4718
+    },
+    "first-live-run-invocation-surface-decision-note-v1.md": {
+      "sha256": "b9851d61a7c62d77720208cd855080dccff3790f35cd4b9af01ca6ff9297eaa0",
+      "size": 3549
+    },
+    "foundational-premises-v1.md": {
+      "sha256": "00b0b265223be3207c856b573e1203d104bf6e3ba005f13faff582c9e4049547",
+      "size": 4357
+    },
+    "four-mode-truth-and-constraint-pressure-note.md": {
+      "sha256": "6a4810e453cf97894850504fbfbf57d2587d8224a6ffb143c55ea06ff9542ea2",
+      "size": 3148
+    },
+    "fresh-run-multi-output-check-findings-sku-driven-furniture-v1.md": {
+      "sha256": "9797a62de4911be7dfdaec505cf743614e536007f8988eb58a9ba898ebc6f992",
+      "size": 7912
+    },
+    "fresh-run-multi-output-check-plan-sku-driven-furniture-v1.md": {
+      "sha256": "a5a89199980e0a62bda67240bd89a2ec4bc30ba39edced0af3c83b2dcf7a6c6e",
+      "size": 5871
+    },
+    "full-flow-evidence-synthesis-pkt-sku-009.md": {
+      "sha256": "21b99be434058785f4503c2cc328376808fe0d06d44a5d1fb8be995c187e62f6",
+      "size": 11537
+    },
+    "full-flow-path-a-findings-pkt-sku-009.md": {
+      "sha256": "f9d73c4bb31dab7798c5fc7ee7b4462545f3cfac6095db487f228b2528c72bee",
+      "size": 17793
+    },
+    "full-flow-path-b-findings-pkt-sku-010.md": {
+      "sha256": "660c53ca881cbbcabe43d1530c3af16df2b7845f049a25f9c15911b2ff47a32d",
+      "size": 16223
+    },
+    "gate-2-image-bearing-reference-path-findings-pkt-sku-009.md": {
+      "sha256": "42d601ed3c09ce0a51e044d4f0deafdf3f8bdb607ee627b54f8fe9002470d8b2",
+      "size": 8386
+    },
+    "gate-2-image-bearing-reference-path-probe-plan-sku-driven-furniture-v1.md": {
+      "sha256": "218887527fa8faa199e55714c40ca55657c348475c819b18767ce99203c53892",
+      "size": 9631
+    },
+    "gate-2-image-bearing-reference-path-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "343853c38c77a6fd1f5eddc4b95af7b25d092f1c5a4354aa27db49f1446e001f",
+      "size": 4640
+    },
+    "generated-assets-promotion-boundary-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "01f68d59f67282d07c4eef5271e919f8108061605a4c6139376b432036a7866d",
+      "size": 7828
+    },
+    "generated-visual-invariant-anchor-schema-fit-findings-sku-driven-furniture-v1.md": {
+      "sha256": "4122028e717d1c6bfc54717935ec710a48ab81585c3d065c4c553b6d4bdc368e",
+      "size": 4864
+    },
+    "generated-visual-invariant-anchor-schema-fit-probe-plan-sku-driven-furniture-v1.md": {
+      "sha256": "3f7f270b4f0eed3090f58af75e5d256d9a244b01cf8fb3822c979cec4fbd32e6",
+      "size": 7754
+    },
+    "generated-visual-invariant-anchor-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "62291fbc290f1fd82bc43b470ecd101257ebe8e89472e7ad57b3e6e097619280",
+      "size": 5920
+    },
+    "governed-output-continuity-reuse-derivative-governance-decision-surface-v1.md": {
+      "sha256": "14ec3b0840cca18021423a28e3956003d1296bf8efdc4a8f9c4cacd27e86441e",
+      "size": 49885
+    },
+    "governed-output-promotion-and-curation-pattern-findings-pkt-sku-009.md": {
+      "sha256": "7c8db8859ed9cffa5b0486ddea75d133761ad0dd5631519fccb76c5f7f2d6254",
+      "size": 12023
+    },
+    "governed-output-promotion-findings-pkt-sku-007.md": {
+      "sha256": "b5a982d0abc45f244ff275c9f0d764dbaa0da0a544fd9b40f8c24f605d1dfe42",
+      "size": 10940
+    },
+    "hero-prompt-invariant-retry-probe-findings-sku-driven-furniture-v1.md": {
+      "sha256": "cab7688bfeb9b89768fcb1c7f8093e3741b0c52dcabbc3666f932392d1d1f2f9",
+      "size": 8579
+    },
+    "historical/workflow-boundary.md": {
+      "sha256": "97b809b52c07792de63420f2f4fdc757c1b21e2e93bba22be88a2e96c9eb2aac",
+      "size": 1680
+    },
+    "ia-layered-content-cross-mode-synthesis-v1.md": {
+      "sha256": "61f0cda5abf9be6205ca3a162720fa4868b7bc246b68224cb0bed283d74aa7f9",
+      "size": 36638
+    },
+    "ia-layered-content-redirection-note-v1.md": {
+      "sha256": "72d177bec3170e7baa04d5879522856a6631cd77865b370cef10924ce2b7e7f9",
+      "size": 4085
+    },
+    "ia-layered-content-sketch-campaign-mode-v1.md": {
+      "sha256": "5796477666a990d27c4893d12803bdd9207fae6f66d24639318220ca50bd8a38",
+      "size": 48086
+    },
+    "ia-layered-content-sketch-collection-mode-v1.md": {
+      "sha256": "bcd214e3f611b3a0c0bd30f95fb6bd33e4fad6fc0b4e060ef5e589cc79d2e0fa",
+      "size": 33267
+    },
+    "ia-layered-content-sketch-marketing-mode-v1.md": {
+      "sha256": "42be661835170af520c1dd5ad820dcbac4a103902513b974be42edb58fe1806a",
+      "size": 36975
+    },
+    "ia-layered-content-sketch-sku-driven-mode-v1.md": {
+      "sha256": "b5998036e5f0b3db57908c7ec7f799ab33dccbaf891110c1f249ab0fcf5707e4",
+      "size": 25326
+    },
+    "images/intent-to-governed-asset-1376.jpg": {
+      "sha256": "4c91b6c57f7fb0824eb1143a55e14359f010b59835138572fff986481df3290f",
+      "size": 144872
+    },
+    "images/intent-to-governed-asset-2200.jpg": {
+      "sha256": "87579a5b83e6b5b89af82ab627671a6ed03f3459326307140210a4ab2bf180fb",
+      "size": 311040
+    },
+    "images/intent-to-governed-asset.jpg": {
+      "sha256": "90da41bf6849887facafb9d3df1b1b21dde9de86c0045a03dd02365b6add574b",
+      "size": 1932517
+    },
+    "index.html": {
+      "sha256": "3844de1da81fbc21c73326b8ee19ec7fc5bdc2218ab85706994e886f2ce49bcb",
+      "size": 32890
+    },
+    "index.md": {
+      "sha256": "2e636c67c0eacb34123293c896ae6b79cce2336d8a4a3f0d152b54cc08c88338",
+      "size": 117891
+    },
+    "ingest-validation-plan.md": {
+      "sha256": "7ea0266bfcfbf7e5efb770f0699a1d7fb5571869341739e2aa2c5db667bca6d7",
+      "size": 1417
+    },
+    "intake-reference-rationale-carrier-decision-surface-v1.md": {
+      "sha256": "014d4a361fe0f57684faa76422670660d828308868a8eef6f266e88bda8bbc4c",
+      "size": 45852
+    },
+    "intake-reference-rationale-operational-pressure-test-v1.md": {
+      "sha256": "4184c6a117d84501568f5ace4336a6a69b6b0ec85f9efebf1deddc05256bcdab",
+      "size": 42724
+    },
+    "intake-trace-carrier-decision-surface-v1.md": {
+      "sha256": "9fc4f89f36048ac1ac6c3e0e9c1b28db2717e24b61cbe6840636706ea762bdaf",
+      "size": 37805
+    },
+    "layer-disambiguation-note-v1.md": {
+      "sha256": "cfa28a2e8d01257dd80a57bc0081ee00e5577f03c6b78b57bd8a735f543dd5f0",
+      "size": 5806
+    },
+    "layered-reference-and-discretion-architecture-v1.md": {
+      "sha256": "4448a17193e4a08582ceefa79c44d54866d258241dc1099786e4ba16694f64c0",
+      "size": 69027
+    },
+    "logo-AP-ASK.svg": {
+      "sha256": "0e6c582a9907ff33de1f8a96cbff0dc96e5f6ed858db084aa1d3c7e5005c4a97",
+      "size": 5523
+    },
+    "method.md": {
+      "sha256": "365ea10d66baf86ba46d6b5515e27e4970b7af8c1489513c9ce4bce5c765c3ca",
+      "size": 3402
+    },
+    "milestones/milestone-1-baseline.md": {
+      "sha256": "2e95bcd33dead7a657aef7c629715075688a1baf91365203f7612fd3aa406845",
+      "size": 1411
+    },
+    "milestones/milestone-10-phase-2-six-category-synthesis-plateau.md": {
+      "sha256": "77cb9067b52d776f8aaca959906d283675ed9bba7619cbba16d9188a2ca2649e",
+      "size": 23246
+    },
+    "milestones/milestone-11-zone-6-option-f-carrier-shape-plateau.md": {
+      "sha256": "8dd139088a57b6ebfe0616cef058882d5fa34c3416a45dd5f0c5425ab4330029",
+      "size": 33351
+    },
+    "milestones/milestone-12-post-milestone-11-multi-axis-carrier-pattern-plateau.md": {
+      "sha256": "b622ec574426269a7abc550201654828392489dbe1f256d45bac3ad1f9010f6e",
+      "size": 31299
+    },
+    "milestones/milestone-13-portability-evidence-plateau.md": {
+      "sha256": "24b0680f7ff723f9ef16255f0ea2df7f16fa8c5f93d14846ca4bb21291e75ebf",
+      "size": 16533
+    },
+    "milestones/milestone-14-portability-frontier-separation.md": {
+      "sha256": "9a8e7b5d6a143b8f4e314869b186ba1548c4d520adf05f18bb1db5a204f7d7bd",
+      "size": 11577
+    },
+    "milestones/milestone-15-resolution-calculus-and-instantiation-consumer-evidence-plateau.md": {
+      "sha256": "537c76d81c974bb625544f0488eb8cc808683aa54ab22133acf5fbce97ade678",
+      "size": 2485
+    },
+    "milestones/milestone-16-postgresql-second-target-evidence-plateau.md": {
+      "sha256": "52489a48cd4e2e0752bee2ec8559d88d003f37fbc88e6fba15c4d034918a79be",
+      "size": 7892
+    },
+    "milestones/milestone-2-four-mode-cross-mode-pressure-plateau.md": {
+      "sha256": "4a2d731676059ffa34277e23f302095040b18bcd0ceaed82ab74c9aa06492977",
+      "size": 2009
+    },
+    "milestones/milestone-3-airtable-sku-driven-furniture-v1-proof-plateau.md": {
+      "sha256": "7aa295443a5a9c27667cd326caca651e10fa5bc25ae5d6b0d53e54cee93fb68e",
+      "size": 2469
+    },
+    "milestones/milestone-4-output-slot-prototype-plateau.md": {
+      "sha256": "b8d583296f20aadf8a30519ab45b53b7b1984741210ad8b50eef8c0dd5fc550c",
+      "size": 2530
+    },
+    "milestones/milestone-5-sku-driven-furniture-v1-prototype-plateau.md": {
+      "sha256": "4c00358a762579c7e916e91efe45518d0c8472d0dc86ebb70e64566cd737d0de",
+      "size": 3268
+    },
+    "milestones/milestone-6-curation-event-first-class-plateau.md": {
+      "sha256": "de921a30e5d90fc23ce5783ea1bec56942291da6156465923aab1b2d73ce119b",
+      "size": 5099
+    },
+    "milestones/milestone-7-v1-sweep-closure-plateau.md": {
+      "sha256": "f49d8eb7bd752b262a95432e59db5fb0f79b8cd2db3612e0f6261c8ab1180d7a",
+      "size": 9427
+    },
+    "milestones/milestone-8-phase-2-structured-model-plateau.md": {
+      "sha256": "56445ee25933084c677b876f8babff161a7d691ec1074e78254185d0dcb9647e",
+      "size": 23922
+    },
+    "milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md": {
+      "sha256": "4196ee4979f1e2202084a656de5fc8853ec9da69da507fdf964e7bbebf2d13a0",
+      "size": 13539
+    },
+    "multi-image-visual-reference-input-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "05252d3bcd7b560bc2693600cfeec9b5de28a64f7626198f7797cd80835bcccc",
+      "size": 6001
+    },
+    "multi-output-generation-capture-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "8f3d283587579bdcb7c29fc72182cbe64291de5f08d28935dbf332a046cd2c84",
+      "size": 5744
+    },
+    "multi-output-generation-capture-options-note-sku-driven-furniture-v1.md": {
+      "sha256": "9e1370aeca9ce7bc2e6788edf3dff70411be738b6a851799e302a89f0229a298",
+      "size": 10267
+    },
+    "multi-output-generation-capture-schema-fit-note-sku-driven-furniture-v1.md": {
+      "sha256": "3591b1a68a476803f6c49a3db0d189932fc5f602f959e4e174cee35f6ec6c993",
+      "size": 11189
+    },
+    "multi-output-packet-structure-test-findings-sku-driven-furniture-v1.md": {
+      "sha256": "dd3f8b197320a1cfcbfcb0a142f43f3c35d4bc37e20de741315cae020a26f276",
+      "size": 9984
+    },
+    "multi-output-packet-structure-test-plan-sku-driven-furniture-v1.md": {
+      "sha256": "ae88041ea7e63bf088ae01e5ffbd6c47d872ad6cbd655dc2a055ec424f393d29",
+      "size": 7874
+    },
+    "multi-output-slot-capture-mapping-plan-sku-driven-furniture-v1.md": {
+      "sha256": "cc6767ed318076e8f71403b6965764338644c13f16055d06bbac48e3cda07fee",
+      "size": 12088
+    },
+    "multi-output-slot-generation-execution-plan-sku-driven-furniture-v1.md": {
+      "sha256": "29781584b95b062f5e1d59d4a176a8ce52c1f676218d5329b2054d7d523d4694",
+      "size": 15144
+    },
+    "multi-output-slot-generation-execution-record-sku-driven-furniture-v1.md": {
+      "sha256": "834ced74bdc8d84b569c81436c0210524edb3bf3f97d06391fcb2a6a2402cfb6",
+      "size": 8013
+    },
+    "multi-output-slot-generation-findings-sku-driven-furniture-v1.md": {
+      "sha256": "632782573f2e63546b95422dec8fe18d380d26459cf1964535352eaa015a69d5",
+      "size": 13434
+    },
+    "multi-output-slot-generation-gate-6-plan-sku-driven-furniture-v1.md": {
+      "sha256": "ed34bb7ec1a8bb5db944969312b1a344571f71637dd6b18d07b295d6b85912d9",
+      "size": 8358
+    },
+    "multi-output-slot-representation-implementation-execution-record-sku-driven-furniture-v1.md": {
+      "sha256": "5ec4e67f7d370ccab7b96aa6d8de25c69f1089e451b059c592ecd89385c7b40b",
+      "size": 6661
+    },
+    "multi-output-slot-representation-implementation-plan-sku-driven-furniture-v1.md": {
+      "sha256": "5598cb9406b45a3fe7077ec5bf4005da1836f86a017f592d17310bcfce2931ae",
+      "size": 13063
+    },
+    "multi-output-slot-representation-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "b280969de4bb83a7f4f7e579821229229c39886d950c9a02cd74578aaba56a1e",
+      "size": 7804
+    },
+    "non-airtable-extraction-attempt-v1.md": {
+      "sha256": "c76c580a25b268343fa2ff83bbac92e8985c72e61c6827fff510a56a5e24ff98",
+      "size": 41805
+    },
+    "non-sku-mode-operationalization-decision-note-v1.md": {
+      "sha256": "bcd7581b25e7a315d538db10953ef9ab2d790eb510ef815bd6c236dae539dcca",
+      "size": 21648
+    },
+    "normative-force-and-durable-layer-pressure-v1.md": {
+      "sha256": "5c6c068afcbc696d1ef5a6da2be0ed9990d7818263fa447ac7d8c8053fe77aaa",
+      "size": 39907
+    },
+    "og-image.png": {
+      "sha256": "3be6955dd8fbb68defac3e133f9f5d66fbacc95e41ad4fef6c8aea468869e40b",
+      "size": 23271
+    },
+    "operator-judgment-protocol-sketch-v1.md": {
+      "sha256": "90c109efba79253c699cde9e782f52d7d786213af218c16fee6f150c44069539",
+      "size": 25673
+    },
+    "option-f-contradiction-present-continuity-break-test-v1.md": {
+      "sha256": "8b0007c9a91c05676ac8366065c5886ebbf6fa5608da2072e49353de3b79deec",
+      "size": 31044
+    },
+    "option-f-multi-contradiction-continuity-break-test-v1.md": {
+      "sha256": "b8ecb14b446137a8b4f1642145b5dc4467c2da64028a45d2ebbf67b48d9e5b5c",
+      "size": 42082
+    },
+    "option-f-trace-carrier-shape-design-surface-v1.md": {
+      "sha256": "33fae56d9de8d1120625261cbecd8a08f871e6e8ce189ce3d3511bd0c48e53a0",
+      "size": 38627
+    },
+    "output-slot-status-lifecycle-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "de32920f3d59a6d51ef62951792fe064aef9acc1da622f4ab0c5ff2cc8883cdf",
+      "size": 10212
+    },
+    "output-validation-plan.md": {
+      "sha256": "503fc0f68e514237c193350bf128fbd6b270552a421f7feecca26f4e4cbb2269",
+      "size": 1321
+    },
+    "package-instantiation-consumer-evidence-boundary-v1.md": {
+      "sha256": "71f3b695831d14c5fc4c7c6dd9e989ef9963e2c8c5b45afbb6cd59cc51ae41a7",
+      "size": 3058
+    },
+    "package-lifecycle-partition-v1.md": {
+      "sha256": "bd4aedeb1d6574f4a5219c41206ee7d5f3bc2298afc5973fe2cbccc680ec6ad2",
+      "size": 10326
+    },
+    "packet-family-invariant-constraint-layer-options-note-sku-driven-furniture-v1.md": {
+      "sha256": "4ea6297256f61ff47970c55f7eb148d8d7151c26aa1972de5b2b4d62e214c02e",
+      "size": 9028
+    },
+    "packet-family-invariant-constraint-layer-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "b42523cdeaa85bdb7d657dc4df6969e756708abbf9aef7b16c5f8941b70548b4",
+      "size": 4947
+    },
+    "pipeline-io.md": {
+      "sha256": "a6665788062085f48f7bf3302562b86d234b8d6a5bdd5e4aaac379ba215f7fcb",
+      "size": 1501
+    },
+    "pipeline-sequencing-boundary.md": {
+      "sha256": "73a50d623fc8a64d353d8bb431236f792db2b8dc14f5a40b4de171467eedc2cd",
+      "size": 1058
+    },
+    "pipeline-shape.md": {
+      "sha256": "086ac1597f20dafa6de1f4e0871514ec77d8cf552aec0d8159b255eb6811e04b",
+      "size": 1384
+    },
+    "pipeline-verification.md": {
+      "sha256": "8ca3d69adde7772ba4d7848074b370e05839181452ecad29a58e05047a3cdb29",
+      "size": 1448
+    },
+    "portable-package-extraction-2c-marketing-hero-v1.md": {
+      "sha256": "20bf86b3e4d3f7e2c1744ecee08e7262100a20468d069a855c7cf59a45dacb2b",
+      "size": 28289
+    },
+    "postgresql-constructive-instantiation-and-recovery-evidence-boundary-v1.md": {
+      "sha256": "4ee819e95fa49227f7f0c4501d613c4e8d3290f2df7fdc961f717c8877cd154c",
+      "size": 8834
+    },
+    "precomposed-shared-invariant-prompt-probe-findings-sku-driven-furniture-v1.md": {
+      "sha256": "5f79632f4d12ee2be45bf74144e837f46bb8513dd357dae80cf1979286c5fd93",
+      "size": 7703
+    },
+    "precomposed-shared-invariant-prompt-probe-plan-sku-driven-furniture-v1.md": {
+      "sha256": "251bcd73cc7a71607824e7c2a95dc0dfe0e56b732c633b14eac5024cf149b038",
+      "size": 18928
+    },
+    "problem-and-approach.md": {
+      "sha256": "8e9b844e0b16e29fe1217d1f5ed8684ae52979755772bb5f41a80a3cb3a9100b",
+      "size": 3982
+    },
+    "prototype-v3-integrated-four-workflow-demonstration-scoping-v1.md": {
+      "sha256": "27d578047f4ef988b5fd071e4e81dec264d233a2eef9822bdae01240df108575",
+      "size": 12835
+    },
+    "read/_dsa/surface-document-overflow.js": {
+      "sha256": "d66d31b36f697e20739ba009dcfa7ba05328be33fd6f401fa41443d3e268bca1",
+      "size": 3623
+    },
+    "read/_dsa/surface-document.css": {
+      "sha256": "57140e0d5383f95d4d88001e535c682d0c47152e2165e92516ece2ba4cf999ed",
+      "size": 88017
+    },
+    "read/_dsa/surface-text-link.css": {
+      "sha256": "9a6acf457ffbe2a0bb31ae28507855b6446195ff9dcd3cc7112f04ec5bf0fce3",
+      "size": 7921
+    },
+    "read/_dsa/surface-treatments.css": {
+      "sha256": "03bb8b36c5f058d8783442cc1ea499b0076892ca27047d80f2a1ccd99a56f6ba",
+      "size": 71897
+    },
+    "read/architecture.html": {
+      "sha256": "71321b55a7277a746de82725b3a9ae48093e9a08e4f1388c2821a283ce38c200",
+      "size": 72931
+    },
+    "read/asset-definition-package-map-2c-marketing-hero-v1.html": {
+      "sha256": "b7bbb41c1aa4d94b45d2b08b840a3d412d214748274f41ec9668da1bfb4a3067",
+      "size": 27003
+    },
+    "read/brand-system-input-cross-category-synthesis-v1.html": {
+      "sha256": "d217c51e90b59a90509989753ceefcaa2ed91f37f9fa0c9f0af304387cccef9a",
+      "size": 98450
+    },
+    "read/creative-discretion-doctrine-v1.html": {
+      "sha256": "e42024ba18b81b9be0757bfb022145a613fe2936bccfb4826c47dcf322da5ef2",
+      "size": 36258
+    },
+    "read/diagrams-README.html": {
+      "sha256": "65e5e54c0982ab09fcefd801d3c27948d0b7392ad0fef96c055e3a4c33904bc8",
+      "size": 65517
+    },
+    "read/diagrams-dsa-tokens-MANIFEST.html": {
+      "sha256": "8f22e1d9a374280d5a0d1e673600e28202de7cc235636138b32eacfd78d04261",
+      "size": 72746
+    },
+    "read/foundational-premises-v1.html": {
+      "sha256": "e3653e2840cd359335973bde44093d342bb2ed581d9158fe29aa5381aaa9ce54",
+      "size": 19268
+    },
+    "read/ia-layered-content-sketch-sku-driven-mode-v1.html": {
+      "sha256": "93c6c4e3e32b3456d3e1195bc4303a8ef32e6a44e6cf16c46e9c5fa0e1c0e073",
+      "size": 49532
+    },
+    "read/index.html": {
+      "sha256": "35eddf498ea5a62f75ce2992e45decf03c1a3555890017af9c7676887ac92800",
+      "size": 22932
+    },
+    "read/layer-disambiguation-note-v1.html": {
+      "sha256": "7bb48864401c1629733bfff48a145039910217a23a855cb369029be11239dff1",
+      "size": 20893
+    },
+    "read/layered-reference-and-discretion-architecture-v1.html": {
+      "sha256": "6c487c0ad937effd59ad24f8a072d27509c5ee859cb28c12249c6c745a6cbbc9",
+      "size": 120991
+    },
+    "read/method.html": {
+      "sha256": "3b228e05281f69fd8d5ed64cf5be15a6e563fc1e14670e2ce62f9f7eec83de6a",
+      "size": 16966
+    },
+    "read/package-lifecycle-partition-v1.html": {
+      "sha256": "c4669ffacb8b46cce8eeabd0fbf4a5ddc386cd7002a1c2a57dfaef9b5aaadcf2",
+      "size": 30612
+    },
+    "read/problem-and-approach.html": {
+      "sha256": "b532b498a478b3814d7ec8845713e8c115a097338e28427514783b8536dbf222",
+      "size": 17526
+    },
+    "read/source/asset-pipeline-ASK_architecture-tree.source.js.html": {
+      "sha256": "858e4187ce691e82bf4a405522938d57c2de93dd8abc0731ac7c60bc7637c45e",
+      "size": 36743
+    },
+    "read/source/asset-pipeline-ASK_bounded-generativity.figure.js.html": {
+      "sha256": "a8a285a3a12ef86d2132f27468dbd6f48be5f11454c47800c78697f0043a0123",
+      "size": 49882
+    },
+    "read/source/asset-pipeline-ASK_ia-state-spine.data.js.html": {
+      "sha256": "fad151d5881dce8487d0a1721f19c1c3128df273422072c91fff79b41c1b9035",
+      "size": 29362
+    },
+    "read/source/asset-pipeline-ASK_inheritance-spine.source.js.html": {
+      "sha256": "adf3b13e0e27e39ef5aeba648b8172defa80ea84df9d5e03ced65b3db6deb67b",
+      "size": 15403
+    },
+    "read/source/asset-pipeline-ASK_ontology-tree.source.js.html": {
+      "sha256": "0d7febf0c5efec94a93128f8bf80e641db3c31ac6b76e3d8e6b308384f74ee9c",
+      "size": 17657
+    },
+    "read/source/asset-pipeline-ASK_visual-payload-architecture.source.js.html": {
+      "sha256": "2ecba7fa1e9aa1743e82367edd45cc5b3c955155fca9ea392adb0c9557ecd8f5",
+      "size": 20233
+    },
+    "read/structured-ia-model-v2.html": {
+      "sha256": "b67b3a64c78afcc00bdeaef1325d92e46a9218870b649e24c512e2fed76d370a",
+      "size": 76855
+    },
+    "read/visual-payload-architecture-v2.html": {
+      "sha256": "aed61f7112d9d261dd7c7dc8a8feed3033ebd6720d86267002f6587ed19e81fb",
+      "size": 37765
+    },
+    "real-multi-operator-continuity-break-test-v1.md": {
+      "sha256": "af17850b188f1c517fa564463f356b764d3c6d3c2727de12d7f83e23611f480d",
+      "size": 35331
+    },
+    "reference-image-specificity-c-test-findings-pkt-sku-009.md": {
+      "sha256": "34e89b58f221b86b800f8d77e36b0f863141425c4164fff324ea320ea45d44e0",
+      "size": 6587
+    },
+    "release-readiness-plan.md": {
+      "sha256": "00bfb59663c9202dba005a50a248a02ec2c05aeb9411dab0c80dbdf885a4a0b7",
+      "size": 1623
+    },
+    "resolution-calculus-evidence-boundary-v1.md": {
+      "sha256": "7db66efb3562f916db83818ca24e7957cdad29e3fff7104bf07eed3f25de0eff",
+      "size": 2851
+    },
+    "review-artifact-placement-note.md": {
+      "sha256": "fbe4f41ccc3743c116de78d7723c34de5fe2ded1bd817d178989767176bf82e9",
+      "size": 3205
+    },
+    "review-artifacts-optional-vs-load-bearing-note.md": {
+      "sha256": "33b54b79c1e1ecd3c06c48f32c05d833e2059b020b1c67040683877cd36fd39f",
+      "size": 7531
+    },
+    "seam-local-verification-boundary-note.md": {
+      "sha256": "0b33bd35504b12eea3e13008d1cce4a7fa3051f5ee47da59f9cb28e81dd172cf",
+      "size": 3104
+    },
+    "shared-vs-mode-weighted-pressure-note.md": {
+      "sha256": "a95ca1d8fabc7f265ec272eac8540a67dce2eb2110d4ec8c63c995d6530d2c87",
+      "size": 6235
+    },
+    "shot-guides-fulfillment-and-asset-applications-v1.md": {
+      "sha256": "803a1f3c694339c7bbc58f7f2009eada479e4e200be95db11644464613a53a9b",
+      "size": 24951
+    },
+    "structured-ia-model-options-note-v1.md": {
+      "sha256": "101439a6f19afa85993dd367e2a2b8cb654246e0374677846618c2c3a943100a",
+      "size": 20435
+    },
+    "structured-ia-model-v1.md": {
+      "sha256": "f768a8695a127c346d8c906c8af50c178ad9975c1d7665e23fa63b0716895ade",
+      "size": 21255
+    },
+    "structured-ia-model-v2.md": {
+      "sha256": "18f2391eec020ba2079417f5649c410682c59df22a9e0a336cd1c4fe542f5c1f",
+      "size": 44680
+    },
+    "structured-ia-v2-consumer-preflight-v1.md": {
+      "sha256": "42f88203504df24ce4d4fabc41a34e110140eabe0ea85c879253708cbbdeadc0",
+      "size": 23301
+    },
+    "transformation-check-plan.md": {
+      "sha256": "222c3ad0228ea6f5bba37cc0a2917d98f4fc2983485547b7c475b12d5803e30d",
+      "size": 1450
+    },
+    "truth-pressure-across-workflow-modes-note.md": {
+      "sha256": "7bc0f1d781f91443e4ea1bb7110d1cfd56c4b889c496dab8788adccae40d5f8b",
+      "size": 2933
+    },
+    "url-reference-visual-anchor-schema-fit-findings-sku-driven-furniture-v1.md": {
+      "sha256": "4346ef6b31cc5f307a3f8b90cfc8714cc5bbf40f165ec1098a1fe1895e66c1bf",
+      "size": 5600
+    },
+    "url-visual-reference-recurrence-findings-pkt-sku-009.md": {
+      "sha256": "b24342e01b40f9cf8c33ec12f0de8ed4083cde3d85aaa973e789e1c237f9dce0",
+      "size": 6587
+    },
+    "url-visual-reference-set-generation-findings-sku-driven-furniture-v1.md": {
+      "sha256": "295b21b400357394dbc009d89a0dca543faf495bf52f8af66fca98aa980167b3",
+      "size": 6976
+    },
+    "verification-record-carrying-clarification.md": {
+      "sha256": "c3f847815675101905209c02e71c7d8d8f4cad00c20da97017921a133cc7f264",
+      "size": 2691
+    },
+    "verification-record-shape-note.md": {
+      "sha256": "b911d0a36221883de7cd180823b86726e5f87e5930c420c4e267ebb831272319",
+      "size": 959
+    },
+    "visual-invariant-anchor-refinement-note-sku-driven-furniture-v1.md": {
+      "sha256": "3b617e12d88bd30943f2290df05ed11e26bd8a245d766dea717ce1d34ff959b4",
+      "size": 4377
+    },
+    "visual-payload-architecture-v1.md": {
+      "sha256": "a47a53d7669277e91f414392dd90cf8d2dc680d9a091370712e746fc17a68c26",
+      "size": 17552
+    },
+    "visual-payload-architecture-v2.md": {
+      "sha256": "eecd7d3b27e0b92e9735f9e0b1c0d577c953384e3566d8deec3f84bd508b56ed",
+      "size": 16914
+    },
+    "visual-reference-binding-diagnostic-order-structural-decision-note-sku-driven-furniture-v1.md": {
+      "sha256": "9135404dc8ba435a4fb109b7059115eb52ac61effab2f9626eff3a27a8d8cc0e",
+      "size": 9145
+    },
+    "visual-reference-input-schema-mutation-plan-sku-driven-furniture-v1.md": {
+      "sha256": "f12b49835d3bedf9ca3d01676d147e84832e864399097045f703ddf450b20919",
+      "size": 7199
+    },
+    "worked-package-store-2c-marketing-hero/README.md": {
+      "sha256": "966798f2182692c1070634558c79f94bb5546d987d50c498da3e08581b4cce60",
+      "size": 4468
+    },
+    "worked-package-store-2c-marketing-hero/_recovery-test.md": {
+      "sha256": "490d52ab5d590c53382e0af6ed635a37951c1a040139bd90359d9da8d83dd02f",
+      "size": 5874
+    },
+    "worked-package-store-2c-marketing-hero/_substrate.yaml": {
+      "sha256": "71f4d66359d7108c6f671b622230a75a27a35087e716da01d93937cd7b8008e4",
+      "size": 1827
+    },
+    "worked-package-store-2c-marketing-hero/brand-system.yaml": {
+      "sha256": "42d20d9f5ad1cb68e81f091f86b29501f8175cef82e3f8e7667d8c5a2993e79b",
+      "size": 1050
+    },
+    "worked-package-store-2c-marketing-hero/candidates.yaml": {
+      "sha256": "e5510979eec624ac94a6ba35962449b3004f060987a011b2f08dc657df98d994",
+      "size": 3629
+    },
+    "worked-package-store-2c-marketing-hero/constraints.yaml": {
+      "sha256": "dc7156df6a5c302e38761914d3eccca5e8405459c5f9c33e4a1fb08e8ea3869a",
+      "size": 1600
+    },
+    "worked-package-store-2c-marketing-hero/governed-assets.yaml": {
+      "sha256": "4de7493e3eaaf17f7e0d62d4efa47aa17cd8a984f72d95367a9976605d5e8ffd",
+      "size": 2604
+    },
+    "worked-package-store-2c-marketing-hero/package.yaml": {
+      "sha256": "2e1eb96cac45143f4e66461a3579ed99f09342c0ffbf9f3618cd116f9c7519c1",
+      "size": 1985
+    },
+    "worked-package-store-2c-marketing-hero/references.yaml": {
+      "sha256": "7a5ea6c8c0273ee90632679233aa30c92645f60dc4e6375bef669e1ad421d1a6",
+      "size": 1089
+    },
+    "worked-package-store-2c-marketing-hero/slots.yaml": {
+      "sha256": "afd843cd58da97311a1a51604db15ee6a7f1bd826a00f4a68d567fbff13a78a9",
+      "size": 4039
+    },
+    "workflow-instance-template.md": {
+      "sha256": "8f44b5611549a4db8c315929e884a58d80eb041c366170497c48e149106e5634",
+      "size": 1446
+    },
+    "workflow-mode-comparison.md": {
+      "sha256": "bdb04f9b40f84508e9ffa0ecb4028a43f6e7e0b12904ca5a771aa0078737b1c1",
+      "size": 1719
+    },
+    "workflow-modes-note.md": {
+      "sha256": "4f4d6abc29b22a6d68330ec092d46ef189deae94f0ae06886423cb35ad506d26",
+      "size": 1551
+    },
+    "zone-4-reuse-derivative-governance-operational-pressure-test-v1.md": {
+      "sha256": "bdf3032b7935a066058830d68b269e8a2487f8329c3872391b87251a955fb7eb",
+      "size": 47096
+    }
+  }
+}

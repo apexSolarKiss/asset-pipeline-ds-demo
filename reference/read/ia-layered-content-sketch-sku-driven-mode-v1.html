@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // IA layered content sketch: SKU-driven mode</title>
+<meta name="description" content="IA Layered-Content Sketch // SKU-Driven Mode v1">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/ia-layered-content-sketch-sku-driven-mode-v1.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // IA layered content sketch: SKU-driven mode">
+<meta property="og:description" content="IA Layered-Content Sketch // SKU-Driven Mode v1">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/ia-layered-content-sketch-sku-driven-mode-v1.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // IA layered content sketch: SKU-driven mode">
+<meta name="twitter:description" content="IA Layered-Content Sketch // SKU-Driven Mode v1">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/ia-layered-content-sketch-sku-driven-mode-v1.md">
+<meta name="source-sha256" content="b5998036e5f0b3db57908c7ec7f799ab33dccbaf891110c1f249ab0fcf5707e4">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">IA layered content sketch: SKU-driven mode</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="ia-layered-content-sketch--sku-driven-mode-v1" class="doc-title">IA Layered-Content Sketch // SKU-Driven Mode v1</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>ia-layered-content-sketch-sku-driven-mode-v1.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">25326 B &middot;</span> <span class="doc-meta-item">source sha256 b5998036e5f0</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-sku-driven-mode-v1.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../ia-layered-content-sketch-sku-driven-mode-v1.md">raw .md</a></div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#posture">Posture</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-this-sketch-does-not-do">What This Sketch Does Not Do</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#vertical-slice--pkt-sku-009--pkt-sku-010">Vertical Slice — PKT-SKU-009 + PKT-SKU-010</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#brand-system-layer">Brand-System Layer</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#category--product-class-layer">Category / Product-Class Layer</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#packet-layer">Packet Layer</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#slot-layer">Slot Layer</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#candidate-generation-layer">Candidate Generation Layer</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#curation-seam">Curation Seam</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#governed-asset-layer">Governed Asset Layer</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#sku-driven-mode-characteristics-that-emerge-from-the-slice">SKU-Driven Mode Characteristics That Emerge from the Slice</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#open-questions-surfaced-for-cross-mode-comparison">Open Questions Surfaced for Cross-Mode Comparison</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#self-superseding-clause">Self-Superseding Clause</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#anchor-documents">Anchor Documents</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#apex-and-architectural-pass-predecessors">Apex and architectural-pass predecessors</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#worked-vertical-slice--operational-evidence">Worked vertical slice — operational evidence</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#phase-1-framing">Phase 1 framing</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#plateau-marker">Plateau marker</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="posture" class="doc-section-title">Posture</h3>
+<div class="doc-prose">
+<pre class="doc-pre">on-paper IA content articulation
+SKU-driven mode only
+first of four mode sketches
+not a final IA model
+not an architecture rewrite
+not a milestone
+not an Airtable / schema / prototype task
+self-superseding once the four mode sketches and cross-mode synthesis land</pre>
+<p class="doc-body">Per <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-redirection-note-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-redirection-note-v1.md</code></a>, Phase 1 of the redirection is on-paper IA layered-content work across the four worked-example modes. This sketch is the first such sketch, on the SKU-driven mode at PKT-SKU-007 / PKT-SKU-009 / PKT-SKU-010 operational depth.</p>
+<p class="doc-body">The sketch does not re-derive the apex layer-shape; that lives in <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-apex-definition-layer-v1.md</code></a>. It populates the apex layer-shape with mode-specific content articulation, anchored against a concrete worked vertical slice.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-this-sketch-does-not-do" class="doc-section-title">What This Sketch Does Not Do</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body">propose schema mutations</li>
+<li class="doc-body">resolve any of the apex Named Limitations (specific aesthetic-carrier schema; inheritance/override precedence; cross-base / marketing / campaign evidence)</li>
+<li class="doc-body">re-derive the layer-shape from the apex artifact</li>
+<li class="doc-body">attempt cross-mode synthesis (deferred to the eventual cross-mode synthesis sketch)</li>
+<li class="doc-body">cover collection / marketing / campaign mode (deferred to the three remaining mode sketches)</li>
+<li class="doc-body">close any open question; questions are surfaced for later cross-mode comparison</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="vertical-slice--pkt-sku-009--pkt-sku-010" class="doc-section-title">Vertical Slice — PKT-SKU-009 + PKT-SKU-010</h3>
+<div class="doc-prose">
+<p class="doc-body">The slice walks the same SKU-driven mode flow on two packets that together cover the breadth of the mode's behavior:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>PKT-SKU-009</strong> — existing packet, heavy iteration history, cross-round authorship-bearing curation. Source of the implementation-vs-conceptual goal distinction, the fifth <code class="doc-code">curation_pattern</code> value, and the family-coherence-on-approved-set framing. (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-a-findings-pkt-sku-009.md" class="surface-text-link"><code class="doc-code">full-flow-path-a-findings-pkt-sku-009.md</code></a>)</li>
+<li class="doc-body"><strong>PKT-SKU-010</strong> — fresh packet, no iteration baggage, single-round generation, ratification-only curation. Source of the <code class="doc-code">asset_attachment</code> thin-bridge resolution and the simple-case convergence between within-round coherence and approved-set coherence. (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-b-findings-pkt-sku-010.md" class="surface-text-link"><code class="doc-code">full-flow-path-b-findings-pkt-sku-010.md</code></a>)</li>
+</ul>
+<p class="doc-body">Together they prevent overfitting to either pattern. PKT-SKU-009 surfaces what the architecture must support when generation rounds disagree; PKT-SKU-010 shows what the simple case looks like when generation behaves.</p>
+<p class="doc-body">The slice is walked layer-by-layer below. Each layer section names the concrete content carried at that layer in both packets, distinguishes what is structurally explicit from what is implicit or unmodeled, flags content that should not be promoted to schema doctrine yet, and notes how the layer constrains layers beneath it.</p>
+</div>
+<section class="doc-section">
+<h4 id="brand-system-layer" class="doc-subsection-title">Brand-System Layer</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Slice content.</strong> No first-class carrier in either packet. The brand-system context for these worked examples is implicit in the worked-example naming convention and in the externally supplied prototype-aesthetic scaffolding; it is not represented as a first-class repo / prototype carrier.</p>
+<p class="doc-body"><strong>Explicit.</strong> Nothing.</p>
+<p class="doc-body"><strong>Implicit / unmodeled.</strong> Brand identity, brand-level aesthetic posture, brand-level governance authority, brand-level approval boundaries — all carried by setup decisions outside the schema. A returning operator infers brand-system context from the worked-example naming convention and externally supplied prototype-aesthetic context, not from any schema content.</p>
+<p class="doc-body"><strong>Not-yet-doctrine.</strong> Whether brand-system content should become first-class entities, attribute overlays, or remain implicit is a Named Limitation in the apex (#1 — specific schema for brand-system aesthetic carriers). SKU-driven mode does not pressure this layer enough on its own to settle the question. The layer is named so the cross-mode synthesis has something to compare against; not filled.</p>
+<p class="doc-body"><strong>Inheritance behavior.</strong> Currently nil — there is nothing structural at this layer to inherit from. Lower-layer content is authored without reference to brand-system carriers, even when the authoring decision is plausibly brand-shaped.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="category--product-class-layer" class="doc-subsection-title">Category / Product-Class Layer</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Slice content.</strong> Both packets sit in the furniture category and the chair product-class. Category presence is signaled by the worked-example name (sku-driven-furniture-v1) and by the slot-role pattern (HERO / PROFILE / DETAIL) which is appropriate for furniture and would differ for, say, apparel or food.</p>
+<p class="doc-body"><strong>Explicit.</strong> Nothing first-class. Category is signaled-only.</p>
+<p class="doc-body"><strong>Implicit / unmodeled.</strong> The category-shaped expectations — what kinds of slot roles are typical, what kinds of fidelity anchors are typical, what typical product-class aesthetic burdens look like (chair-as-furniture vs chair-as-art-object vs chair-as-functional-prop) — live in the slot-role conventions and the packet-level reference content rather than as a layer carrier.</p>
+<p class="doc-body"><strong>Not-yet-doctrine.</strong> Whether category becomes first-class as an entity, an attribute overlay on packets, or a per-mode convention layer remains held under Named Limitation #1. The SKU-driven slice shows category as a useful organizing notion, not as a structurally active carrier.</p>
+<p class="doc-body"><strong>Inheritance behavior.</strong> Implicit. The category context shapes what a packet operator considers reasonable input at packet and slot layers, but the architecture does not enforce category-bound constraints. PKT-SKU-009 and PKT-SKU-010 inherit furniture-category conventions through operator practice, not through structure.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="packet-layer" class="doc-subsection-title">Packet Layer</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Slice content.</strong> The strongest current carrier in SKU-driven mode. Both packets carry:</p>
+<ul class="read-list">
+<li class="doc-body"><code class="doc-code">business_intent</code> (text) — what the asset is meant to achieve</li>
+<li class="doc-body"><code class="doc-code">creative_intent</code> (text) — how that purpose is expressed</li>
+<li class="doc-body"><code class="doc-code">required_output_set</code> — the slot-role expectation</li>
+<li class="doc-body"><code class="doc-code">bounded_creative_discretion</code> (text) — scoped freedom shaped by intent and bounded by other constraints</li>
+<li class="doc-body"><code class="doc-code">products</code> (relation) — links to the SKU(s) the packet covers; in SKU-driven mode this is 1:1 with the packet</li>
+<li class="doc-body">packet-level visual references — <code class="doc-code">REF-PKT-SKU-009-VISUAL-INVARIANT-002</code> (REF-002, studio-world binding) is surfaced into both packets via packet-reference linkage; PKT-SKU-010 explicitly reused REF-002 as a single-variable test against PKT-SKU-009</li>
+</ul>
+<p class="doc-body">PKT-SKU-010 was mirrored from PKT-SKU-009's structural fields and reused REF-002 directly, demonstrating that the packet's content shape is portable across SKUs in the same mode.</p>
+<p class="doc-body"><strong>Explicit.</strong> business_intent / creative_intent / bounded_creative_discretion text fields; packet-level reference linkages; products relation. All schema-modeled.</p>
+<p class="doc-body"><strong>Implicit / unmodeled.</strong> The internal substructure of intent (business vs creative ordering); the substructure of constraints (hard requirements vs bounded discretion vs exclusion vs reference-as-constraint); the operator's reasoning that links a chosen reference to a chosen creative_intent. These are knowable from a careful read of the text fields but not structurally separated.</p>
+<p class="doc-body"><strong>Not-yet-doctrine.</strong> Per the apex artifact, the packet layer is currently over-loaded with aesthetic responsibility because higher-layer carriers (brand-system, category) do not exist. Splitting packet aesthetic into separate sub-fields, separate entities, or separate overlays is not earned by SKU-driven mode evidence alone; the over-load is real but the right relief shape remains underdetermined. Held.</p>
+<p class="doc-body"><strong>Inheritance behavior.</strong> Packet content sets the bounds within which slot content narrows. References surface from packet to slot via lookup fields (<code class="doc-code">packet_reference_image_lookup</code>). Constraints written as packet-level prose are inherited by all slots of the packet without explicit per-slot restatement. Cross-packet inheritance is not modeled — PKT-SKU-009 and PKT-SKU-010 share REF-002 by deliberate operator choice, not by inheritance structure.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="slot-layer" class="doc-subsection-title">Slot Layer</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Slice content.</strong> Both packets have three slots: HERO, PROFILE, DETAIL. Each slot carries:</p>
+<ul class="read-list">
+<li class="doc-body"><code class="doc-code">slot_role</code> (HERO / PROFILE / DETAIL) — the role-specific framing obligation</li>
+<li class="doc-body"><code class="doc-code">slot_prompt</code> (text) — role-specific aesthetic and compositional language</li>
+<li class="doc-body"><code class="doc-code">slot_status</code> (lifecycle value)</li>
+<li class="doc-body"><code class="doc-code">product_image_lookup_lookup</code> — surfaces the SKU's product_image into the slot</li>
+<li class="doc-body"><code class="doc-code">packet_reference_image_lookup</code> — surfaces packet references into the slot</li>
+</ul>
+<p class="doc-body">PKT-SKU-010 mirrored PKT-SKU-009's slot_prompts directly. PKT-SKU-010's PROFILE slot achieved a clean 90° side profile that PKT-SKU-009 never produced across multiple iteration rounds, suggesting prompt-drift across iteration history can compromise slot fidelity in ways the slot layer itself does not protect against.</p>
+<p class="doc-body"><strong>Explicit.</strong> slot_role enum; slot_prompt text; slot_status lifecycle; lookup-based reference surfacing.</p>
+<p class="doc-body"><strong>Implicit / unmodeled.</strong> The role-specific aesthetic burden distinct from the prompt text (HERO carries different framing burden than DETAIL, but the schema does not encode role-specific aesthetic expectations beyond the role label). Slot-specific reference linkage (the slot inherits packet references via lookup but cannot bind a slot-only reference). The interaction between slot prompt and packet reference (which one wins when they conflict) is delegated to agent interpretation, per the implicit-additive Model A in the apex.</p>
+<p class="doc-body"><strong>Not-yet-doctrine.</strong> Whether slot_role should become a richer first-class entity (with role-typical aesthetic constraints, role-typical fidelity anchors, role-typical exclusion patterns) is not earned. The current slot_role enum + slot_prompt text combination handles SKU-driven mode at evidence depth without breaking. Holding.</p>
+<p class="doc-body"><strong>Inheritance behavior.</strong> Slot content narrows packet bounds with role-specific framing. Slot-prompt text is the operator's primary carrier for role-specific narrowing. Lookups carry packet-level content (product_image, packet references) into the slot's input set. The slot does not currently override packet-level content; it adds.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="candidate-generation-layer" class="doc-subsection-title">Candidate Generation Layer</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Slice content.</strong> Transient. Each generation event produces N candidates per slot per round; candidates are stored as Airtable attachments on the slot. PKT-SKU-009 accumulated multiple rounds of candidates across iteration history; PKT-SKU-010 has a single round with one candidate per slot. The May 3 generation pass produced backgrounds warmer than REF-002 across both packets, indicating generation-side conditions can drift independently of any single packet's setup.</p>
+<p class="doc-body"><strong>Explicit.</strong> Attachments on slots. Generation invocation is human-side (Airtable UI), per the tooling limitation noted in the Path A findings — not an architectural feature.</p>
+<p class="doc-body"><strong>Implicit / unmodeled.</strong> No first-class candidate entity. No round-level identity beyond the timestamp on the attachment. No structural distinction between rounds. Generation provenance (model, prompt-version, reference-version) is not carried at the candidate layer.</p>
+<p class="doc-body"><strong>Not-yet-doctrine.</strong> Whether candidates should be first-class entities (with round identity, generation provenance, round-level coherence claims) is not earned. The current attachment-on-slot pattern carries SKU-driven mode at evidence depth. Generation-tuning concerns (prompt-input hierarchy stability, reference-binding consistency, model + seed determinism) are flagged in the Path A / Path B findings as separate future work, not as candidate-layer schema needs.</p>
+<p class="doc-body"><strong>Inheritance behavior.</strong> Candidates inherit slot inputs (slot_prompt, surfaced packet references, surfaced product_image) by being generated under those conditions. The candidate carries no schema-explicit inheritance trace; the trace is implicit in the generation invocation context.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="curation-seam" class="doc-subsection-title">Curation Seam</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Slice content.</strong> Both packets passed through the curation seam, with different patterns:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>PKT-SKU-009 (Path A):</strong> cross-round authorship-bearing curation. Three rows created with <code class="doc-code">curation_pattern = human-cross-round-authorship-bearing-curation</code>. Curator field records ASK as authorship-bearing and the agent's vision-based fresh-bias proposal as the rejected baseline. Source attachments span three rounds (May 1 03:11, May 3 19:50). Capture provenance fully populated.</li>
+<li class="doc-body"><strong>PKT-SKU-010 (Path B):</strong> ratification-only curation. Three rows created with <code class="doc-code">curation_pattern = agent-vision-proposed-human-ratified</code>. Single round, single candidate per slot, family coherence achieved by within-round identity. Curator field records the agent's vision-based proposal and ASK's ratification.</li>
+</ul>
+<p class="doc-body">Five <code class="doc-code">curation_pattern</code> values are now visible in the SKU-driven mode dataset:</p>
+<ul class="read-list">
+<li class="doc-body"><code class="doc-code">algorithmic-curation</code></li>
+<li class="doc-body"><code class="doc-code">agent-proposed-human-ratified</code></li>
+<li class="doc-body"><code class="doc-code">batch-output-no-curator-selection</code></li>
+<li class="doc-body"><code class="doc-code">agent-vision-proposed-human-ratified</code></li>
+<li class="doc-body"><code class="doc-code">human-cross-round-authorship-bearing-curation</code></li>
+</ul>
+<p class="doc-body"><strong>Explicit.</strong> Five-axis provenance: <code class="doc-code">capture_reason</code>, <code class="doc-code">capture_notes</code>, <code class="doc-code">source_attachment_id</code>, <code class="doc-code">captured_at</code>; plus <code class="doc-code">curator</code> and <code class="doc-code">curation_pattern</code>. All schema-modeled.</p>
+<p class="doc-body"><strong>Implicit / unmodeled.</strong> The relationship between the curator's actual judgment process and the cardinality of available candidates is partially captured by <code class="doc-code">curation_pattern</code> but not enforceable. The Path A finding established that <code class="doc-code">curation_pattern</code> is determined by the curator's judgment process, not by proposal cardinality — single-candidate-per-slot can produce authorship-bearing curation if the curator weighs against alternatives independently. This is a doctrine point lodged in findings notes, not in schema constraint.</p>
+<p class="doc-body"><strong>Not-yet-doctrine.</strong> Whether <code class="doc-code">curation_pattern</code> should be enum-promoted (currently text). Whether the curation event should become a first-class entity (<code class="doc-code">curation_events</code> table) rather than fields on <code class="doc-code">generated_assets</code>. Both held — the value space is heterogeneous across three structural classes (authorship-bearing, confirmation-bearing, no-curation-event), and SKU-driven evidence has not pressured the field-vs-entity question to a resolution.</p>
+<p class="doc-body"><strong>Inheritance behavior.</strong> Curation does not author upstream content. It judges candidates against upstream content (slot_prompt, surfaced packet references, surfaced product_image) and elevates one into governed asset identity. Curated assets can later become references for downstream packets; that is a separate move not exercised in this slice.</p>
+<p class="doc-body">The seam is the architecture's singular runtime creative-discretionary act per the foundational premise. Generation invocation is mechanical; setup discretion (packet authoring, slot prompt authoring) is upstream and authorship-bearing in its own way but not the governed-capture event.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="governed-asset-layer" class="doc-subsection-title">Governed Asset Layer</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Slice content.</strong> Both packets produced governed assets carrying the asset itself, post the <code class="doc-code">asset_attachment</code> schema move from Path B:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>PKT-SKU-009 (Path A):</strong> three rows initially as <code class="doc-code">candidate</code> (parallel-ratified pattern, since prior governed_output rows existed for these slots from earlier rounds). Path A HERO row populated with <code class="doc-code">asset_attachment</code> as the schema-move validation test. Going forward, governed assets carry <code class="doc-code">asset_attachment</code>.</li>
+<li class="doc-body"><strong>PKT-SKU-010 (Path B):</strong> three rows promoted directly to <code class="doc-code">governed_output</code> on creation, with <code class="doc-code">asset_attachment</code> populated from the start. No competing prior rows; promotion-on-creation worked cleanly.</li>
+</ul>
+<p class="doc-body"><strong>Explicit.</strong> <code class="doc-code">asset_attachment</code> (multipleAttachments, copy-write) — the asset itself; <code class="doc-code">governed_output_status</code>, <code class="doc-code">governed_output_flag</code>, all five curation provenance axes, <code class="doc-code">curator</code>. All schema-modeled.</p>
+<p class="doc-body"><strong>Implicit / unmodeled.</strong> The relationship between governed-asset rows and downstream consumption surfaces (catalog page, brand portfolio, governance review board) is conceptual only — the architecture does not encode what consumes the governed set or what the consumer's coherence criterion looks like. Family coherence on the approved set is a load-bearing architectural criterion (per Path A finding 2) but is not validated in schema; it is the curator's ambient pressure.</p>
+<p class="doc-body"><strong>Not-yet-doctrine.</strong> Reuse / derivative rules — when a governed asset becomes a reference for a later packet, what governance applies to the derivative — are not modeled. Decision ownership and approval / override boundaries are partially carried by curation provenance but not by formal authority. Both held as adjacent not-yet-hardenable concerns from the apex.</p>
+<p class="doc-body"><strong>Inheritance behavior.</strong> Governed assets are downstream-terminal in the current architecture: they are the durable output. Whether they then become inputs to later packets (as references) is a separate operational move, not a structural inheritance. The slice does not exercise that move.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="sku-driven-mode-characteristics-that-emerge-from-the-slice" class="doc-section-title">SKU-Driven Mode Characteristics That Emerge from the Slice</h3>
+<div class="doc-prose">
+<p class="doc-body">Walking the slice surfaces several characteristics that appear to be SKU-driven-specific (vs structural to the architecture across modes):</p>
+<p class="doc-body"><strong>The SKU is the anchor.</strong> Packet-to-SKU is 1:1 in PKT-SKU-009 and PKT-SKU-010. The packet's <code class="doc-code">products</code> relation points to a single SKU; the slot's <code class="doc-code">product_image_lookup_lookup</code> surfaces that SKU's image as the load-bearing fidelity carrier. Other modes will have different anchor relationships — collection mode's 1:N slot-product strain is the cleanest contrast already operational; marketing and campaign modes will have looser anchor relationships with conceptual or message-driven primitives layered above the SKU.</p>
+<p class="doc-body"><strong>Per-product <code class="doc-code">product_image</code> carries fidelity.</strong> The SKU's image attachment is the architecture's primary fidelity strategy in SKU-driven mode. Prose alone is fallback per the foundational premise; SKU-driven mode honors this by making the per-SKU image structurally surfaced into every slot.</p>
+<p class="doc-body"><strong>Slot roles are role-typical for the category.</strong> HERO / PROFILE / DETAIL is appropriate for furniture; CONTACT-SHEET, HERO_GROUP, HERO_GROUP_ALT, DETAIL_ADJACENCY appear in earlier work as same-category role expansions. The role pattern is signaled by the role label and shaped by slot_prompt text; not encoded as role-typical aesthetic constraint at slot-role level.</p>
+<p class="doc-body"><strong>No conceptual overlay.</strong> SKU-driven mode does not carry a campaign concept, a message, a collection-grouping aesthetic, or a brand-narrative driver. Generation runs from product_truth + packet-level reference + slot-prompt text without an additional overlay layer. Other modes will introduce overlays at different layers; SKU-driven mode is the cleanest case for understanding the layered IA without overlay pressure.</p>
+<p class="doc-body"><strong>The implementation-vs-conceptual goal distinction is fully in scope.</strong> Both packets exercise the same architectural criterion (family coherence on the approved set) under different conditions. PKT-SKU-009 demonstrates the criterion when implementation falls short; PKT-SKU-010 demonstrates the criterion when implementation succeeds. The criterion is mode-agnostic but its operational shape in SKU-driven mode is anchored by the per-SKU image and the role-pattern slot-set.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="open-questions-surfaced-for-cross-mode-comparison" class="doc-section-title">Open Questions Surfaced for Cross-Mode Comparison</h3>
+<div class="doc-prose">
+<p class="doc-body">These questions arise specifically from articulating the SKU-driven mode IA content and become more pointed when compared against the other three modes once they are sketched.</p>
+<ol class="read-list">
+<li class="doc-body">
+<p class="doc-body"><strong>What replaces the per-SKU <code class="doc-code">product_image</code> as fidelity carrier when the mode is not SKU-anchored?</strong> Collection mode's already-operational evidence (PKT-COLL-001) points at one direction (constituent products with their own product_images plus a composite-anchor question). Marketing / campaign modes are not yet operationalized; how their fidelity strategy looks remains paper-only.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>Where does conceptual overlay content live when overlays exist?</strong> SKU-driven mode has no overlay. Marketing mode introduces messages; campaign mode introduces campaign concepts. The apex Named Limitation #1 (specific aesthetic-carrier schema) and the redirection-note flag on campaign-concept selection (whether it is upstream setup, a different runtime creative-discretionary act, or a premise that fragments) both pressure this.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>Does the packet layer's current over-load on aesthetic specification get worse, lighter, or different in non-SKU-driven modes?</strong> SKU-driven mode shows the over-load is real but tractable; whether other modes amplify it (because they carry overlays) or relieve it (because higher-layer carriers earn their place) is open.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>Does slot-specific reference linkage become necessary when slot roles diverge more sharply across modes?</strong> SKU-driven mode's HERO / PROFILE / DETAIL pattern is internally similar; campaign mode's editorial slot roles may diverge enough that lookup-based reference surfacing from a single packet-level reference set becomes insufficient.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>How does cross-round authorship-bearing curation operate when the rounds are not generating against the same anchor?</strong> PKT-SKU-009's cross-round selection depends on each round being a candidate-set against the same SKU + REF-002 + slot prompts. If a non-SKU-anchored mode varies its anchor across iterations (campaign mode varying campaign concept; marketing mode varying message), &quot;cross-round&quot; may have a different shape.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>Does the curation pattern value space exhaust the modes that are not yet operationalized?</strong> The five values cover SKU + same-category collection observed patterns. Marketing, campaign, and cross-base modes are paper-only; new patterns may need to be added as they operationalize.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>What happens to the <code class="doc-code">asset_attachment</code> self-contained governed-asset model when downstream consumption becomes mode-specific?</strong> The current model treats governed assets as durable terminal output; reuse / derivative rules are unmodeled. Modes that produce governed assets intended for cross-pollination across packets (collection composites; campaign-derivative materials) may pressure this.</p>
+</li>
+</ol>
+<p class="doc-body">These questions feed forward into the collection-mode, marketing-mode, and campaign-mode sketches, and ultimately into the cross-mode synthesis sketch.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="self-superseding-clause" class="doc-section-title">Self-Superseding Clause</h3>
+<div class="doc-prose">
+<p class="doc-body">This sketch is a Phase 1 artifact. It should be superseded by:</p>
+<ul class="read-list">
+<li class="doc-body">the eventual cross-mode synthesis sketch once the four mode sketches exist and the comparison surfaces a consolidated cross-mode IA content model</li>
+<li class="doc-body">whatever later milestone-8 synthesis absorbs the redirection alongside the other Phase 1 / Phase 2 outputs</li>
+<li class="doc-body">the eventual <code class="doc-code">docs/architecture.md</code> rewrite that consolidates the apex artifact and the Phase 1 sketches into a single current-architecture document</li>
+</ul>
+<p class="doc-body">It does not supersede the apex definition-layer artifact, the three predecessor architectural passes, or the operational findings notes. Those remain authoritative for their subject matter; this sketch reads them at SKU-driven mode column depth and articulates content there.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="anchor-documents" class="doc-section-title">Anchor Documents</h3>
+<section class="doc-section">
+<h4 id="apex-and-architectural-pass-predecessors" class="doc-subsection-title">Apex and architectural-pass predecessors</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-apex-definition-layer-v1.md</code></a>: apex definition-layer artifact at SKU + same-category-collection scope</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-bounded-modeling-pass-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-bounded-modeling-pass-v1.md</code></a>: three-layer-vs-layered-operational reconciliation; matrix</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-vocabulary-pass-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-vocabulary-pass-v1.md</code></a>: vocabulary precision</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-aesthetic-layering-pass-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-aesthetic-layering-pass-v1.md</code></a>: aesthetic layer-shape sketch; Model A vs Model B</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/cross-mode-layered-input-model-and-curation-event-note.md" class="surface-text-link"><code class="doc-code">docs/cross-mode-layered-input-model-and-curation-event-note.md</code></a>: layered operational model and curation event as first-class governance act</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="worked-vertical-slice--operational-evidence" class="doc-subsection-title">Worked vertical slice — operational evidence</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-a-findings-pkt-sku-009.md" class="surface-text-link"><code class="doc-code">docs/full-flow-path-a-findings-pkt-sku-009.md</code></a>: PKT-SKU-009 cross-round authorship-bearing curation; implementation-vs-conceptual goal distinction; fifth <code class="doc-code">curation_pattern</code> value</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-b-findings-pkt-sku-010.md" class="surface-text-link"><code class="doc-code">docs/full-flow-path-b-findings-pkt-sku-010.md</code></a>: PKT-SKU-010 ratification-only curation; <code class="doc-code">asset_attachment</code> thin-bridge resolution; promotion-on-creation</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-evidence-synthesis-pkt-sku-009.md" class="surface-text-link"><code class="doc-code">docs/full-flow-evidence-synthesis-pkt-sku-009.md</code></a>: Path C synthesis preceding Paths A and B</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/asset-attachment-backfill-findings-sku-driven-furniture-v1.md" class="surface-text-link"><code class="doc-code">docs/asset-attachment-backfill-findings-sku-driven-furniture-v1.md</code></a>: backfill outcome; thin-bridge limitation context</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/asset-family-coherence-and-reuse-pressure-note-sku-driven-furniture-v1.md" class="surface-text-link"><code class="doc-code">docs/asset-family-coherence-and-reuse-pressure-note-sku-driven-furniture-v1.md</code></a>: family-coherence and reuse pressure surface</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/curator-field-and-backfill-sku-driven-furniture-v1.md" class="surface-text-link"><code class="doc-code">docs/curator-field-and-backfill-sku-driven-furniture-v1.md</code></a>: curator field move</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/governed-output-promotion-and-curation-pattern-findings-pkt-sku-009.md" class="surface-text-link"><code class="doc-code">docs/governed-output-promotion-and-curation-pattern-findings-pkt-sku-009.md</code></a>: curation_pattern field move</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="phase-1-framing" class="doc-subsection-title">Phase 1 framing</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-redirection-note-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-redirection-note-v1.md</code></a>: the redirection note that places this sketch as the first of four Phase 1 mode sketches</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="plateau-marker" class="doc-subsection-title">Plateau marker</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-7-v1-sweep-closure-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-7-v1-sweep-closure-plateau.md</code></a>: the operational plateau this sketch reads against</li>
+</ul>
+</div>
+</section>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-sku-driven-mode-v1.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../ia-layered-content-sketch-sku-driven-mode-v1.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li><a href="architecture.html">architecture</a></li>
+      <li><a href="method.html">method</a></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li><a href="structured-ia-model-v2.html">structured IA model v2</a></li>
+      <li><a href="layered-reference-and-discretion-architecture-v1.html">layered reference and discretion architecture</a></li>
+      <li><a href="brand-system-input-cross-category-synthesis-v1.html">brand-system input: cross-category synthesis</a></li>
+      <li data-surface-nav-current></li>
+      <li><a href="layer-disambiguation-note-v1.html">layer disambiguation note</a></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li><a href="visual-payload-architecture-v2.html">visual payload architecture v2</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-sku-driven-mode-v1.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../ia-layered-content-sketch-sku-driven-mode-v1.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

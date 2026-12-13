@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // diagrams README</title>
+<meta name="description" content="Diagrams // illustrative">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/diagrams-README.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // diagrams README">
+<meta property="og:description" content="Diagrams // illustrative">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/diagrams-README.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // diagrams README">
+<meta name="twitter:description" content="Diagrams // illustrative">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/diagrams/README.md">
+<meta name="source-sha256" content="18132ad32b7705585537ab7a92b36d4762f8d48f17c25d9df0bfc8e460ffc369">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">diagrams README</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="diagrams--illustrative" class="doc-title">Diagrams // illustrative</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>diagrams/<wbr>README.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">40918 B &middot;</span> <span class="doc-meta-item">source sha256 18132ad32b77</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/diagrams/README.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../diagrams/README.md">raw .md</a></div>
+<p class="doc-lede">These diagrams are illustrative. They are not source truth.</p>
+<div class="doc-prose">
+<p class="doc-body">Repo prose remains authoritative. If a diagram and the repo prose disagree, trust the prose and refresh the diagram; do not modify the repo prose to match the diagram.</p>
+<p class="doc-body">Each diagram is a structural snapshot of the repo at a point in time. Diagrams age. Repo prose ages too, but more slowly. The diagram should track the repo, not the other way around.</p>
+</div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#authority-cadence">Authority cadence</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#inheritance">Inheritance</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#update-cadence">Update cadence</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#contents">Contents</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#live-navigation-surface">Live navigation surface</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#theme-by-embedding-surface-adopted-convention">Theme by embedding surface (adopted convention)</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#interactive-surface--ia-state-spine">Interactive surface — IA state spine</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#how-to-use">How to use</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#lineage">Lineage</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-this-folder-does-not-carry">What this folder does not carry</a>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="authority-cadence" class="doc-section-title">Authority cadence</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body">repo prose: source truth — <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> is the current architecture front door</li>
+<li class="doc-body">diagram: illustrative snapshot, refreshed when a plateau milestone marker lands per the cadence in <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/AGENTS.md" class="surface-text-link"><code class="doc-code">AGENTS.md</code></a> §Refresh Cadences / Architecture Tree Diagram</li>
+<li class="doc-body">repo <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/README.md" class="surface-text-link"><code class="doc-code">README.md</code></a>: canonical front-door entry point</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="inheritance" class="doc-section-title">Inheritance</h3>
+<div class="doc-prose">
+<p class="doc-body">The diagram conforms to <a href="https://github.com/apexSolarKiss/design-system-ASK" class="surface-text-link"><code class="doc-code">apexSolarKiss/design-system-ASK</code></a> Tier 1 + Tier 2 by reference at generation time. The compiled <code class="doc-code">diagrams.css</code> in this folder is render support, not identity source truth. <code class="doc-code">design-system-ASK</code> remains the visual authority; this folder does not own visual identity.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="update-cadence" class="doc-section-title">Update cadence</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body">plateau milestone marker landing on main: refresh the source data file and re-render</li>
+<li class="doc-body">per-PR repo edits: do not refresh</li>
+<li class="doc-body">per-article work: do not refresh</li>
+<li class="doc-body">ecology-level structural shift: open a new <code class="doc-code">source-vN</code></li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="contents" class="doc-section-title">Contents</h3>
+<div class="doc-prose">
+<pre class="doc-pre">README.md                                       this file
+index.html                                      ASK-branded live navigation surface for the six figures below
+_dsa-tokens/                                    pinned design-system-ASK Tier 1 + Tier 2 mirror (no CDN)
+_dsa-surface/                                   pinned surface-shell (css + navigation runtime) + surface-panel + surface-action + surface-text-link + surface-document carriers and the mode-aware ASK wordmark pair — used by index.html and the AP-ASK landing page at the deployed root (../index.html), and, for the shell, panel, action and wordmark, by the /read/ pages; index.html also loads surface-treatments, for its grouping plane, and surface-text-link, for that plane&#x27;s prose links; all five static pages load surface-panel then surface-treatments, the disclosure grammar of the responsive chrome&#x27;s About / Legend / Detail triggers, whose fill paint the bounded-generativity figure&#x27;s Three Functions parts also take; the IA state spine loads the same pair for the About / Legend / Inspector triggers its engine adds on a narrow or short canvas, and for the fill paint of its state nodes and their ink
+
+# Horizontal — Class A diagram-static-H (top-aligned cascade)
+asset-pipeline-ASK_architecture-tree.html       renders TREE_D04 (repo architecture / artifact structure)
+asset-pipeline-ASK_architecture-tree.source.js  TREE_D04 data
+asset-pipeline-ASK_ontology-tree.html           renders TREE_ONTOLOGY (Axis A — information kinds)
+asset-pipeline-ASK_ontology-tree.source.js      TREE_ONTOLOGY data
+diagrams-static-H-engine.js                     horizontal (top-aligned cascade) layout engine
+
+# Vertical — Class A diagram-static-V (centered spine)
+asset-pipeline-ASK_inheritance-spine.html       renders TREE_INHERITANCE (Axis B — inheritance ladder)
+asset-pipeline-ASK_inheritance-spine.source.js  TREE_INHERITANCE data
+diagrams-static-V-engine.js                     vertical (centered spine) layout engine
+
+# System model — bounded-generativity figure (bespoke figure.js; not engine-rendered) — illustrative doctrine diagram
+asset-pipeline-ASK_bounded-generativity.html                renders AP&#x27;s bounded-generativity topology (the commercial image-production instance)
+asset-pipeline-ASK_bounded-generativity.figure.js           bespoke AP figure — derived from method-ASK&#x27;s bounded-generativity figure @ 2e5d8c4; consumes DS Three Functions v0.3 (@ 842f2722; solid fill through the surface-treatments fill paint) + shared static exporter (@ b3e34d95, #169); AP surface-adapted geometry under ASK authorization (shared invariant = topology + semantics, not pixel-identical geometry)
+asset-pipeline-ASK_bounded-generativity-dark.png            sole committed doctrine mirror (dark full-page) — embedded in docs/creative-discretion-doctrine-v1.md; the light-page + chrome-free diagram variants are on-demand PNG-page / PNG-diagram exports, not committed
+
+# Convergence flow — Class A diagram-static-FLOW — illustrative VPA diagram
+asset-pipeline-ASK_visual-payload-architecture.html              full-chrome diagram HTML (header/legend/HUD/caption + #flowPanel; FLOW_MODE=&#x27;interactive&#x27;; PNG page + PNG diagram exports)
+asset-pipeline-ASK_visual-payload-architecture.source.js         FLOW_DIAGRAM data (carrier/field/converge/spine/evalEdges/futureCarrier; AP-owned)
+asset-pipeline-ASK_visual-payload-architecture.png               committed clean render via the PNG diagram export (chrome-free, dark gradient field) — embedded in docs/visual-payload-architecture-v2.md
+diagrams-static-FLOW-engine.js                  convergence-flow layout engine (two modes; pan/zoom)
+
+# Shared scaffold files — one copy each; diagrams-fit.js, diagrams.css and export-png.js are byte-identical across the three Class A static patterns and reused by the bespoke bounded-generativity figure; diagrams-text-layout.js serves the H and V patterns only
+diagrams-fit.js                                 DS-owned shared fit contract (#77-#80, #169; v3: balanced vertical placement, drawn-mark clearance for FLOW, compact clearance; current through #175); vendored + loaded BEFORE each engine; engines and the bespoke figure fail closed without it or with a copy older than v3
+diagrams-chrome.js                              DS-owned responsive chrome (current through #175); loaded after the chrome markup and BEFORE diagrams-fit.js on all five static pages
+diagrams-pointer.js                             DS-owned shared pointer controller (v2: pan, pinch, tap, wheel; the panels over the canvas stay native; current through #175); loaded BEFORE diagrams-fit.js, and so before each engine and the bespoke figure
+diagrams-text-layout.js                         DS-owned shared text-layout contract (#135; 2.1.0; current through #250); vendored + loaded BEFORE the H and V engines, which fail closed without it; the FLOW page and the bespoke figure do not load it (the owner&#x27;s helper excludes diagram-static-FLOW)
+diagrams.css                                    compiled Tier 1 + Tier 2 style (incl. .edge-arrowhead, FLOW classes, --diagram-* dark-ink lines)
+export-png.js                                   dual PNG export — &quot;PNG page&quot; (chromed 3840×2880) + &quot;PNG diagram&quot; (canvas-only, no chrome, natural aspect, on the gradient field); re-vendored from design-system-ASK @ b3e34d95 (dual export #50/#51; font-embed raster fix #60; native file:// export via the _dsa-tokens/fonts-embedded.js carrier #62; PNG-page legend nowrap-fidelity + empty-column collapse #63; Three Functions semantic-legend fidelity #69; larger / lower-anchored landscape page composition #70; direct-&lt;defs&gt; carry #72; overlap-gated portrait page composition #80; page chrome through the semantic diagram roles #145; every caption line kept, caption + legend sharing the page width, and a landscape figure fitted below the panel band where a drawn mark would come within a panel&#x27;s gutter #169 (current) — consumed by the bespoke bounded-generativity figure)
+
+interactive/                                     AP-owned interactive surface (different artifact class)
+  asset-pipeline-ASK_ia-state-spine.html         the IA state spine
+  asset-pipeline-ASK_ia-state-spine.data.js      node→state data (AP authorship)
+  diagrams-interactive-spine-engine.js           DS-owned Class A interactive engine (vanilla JS + SVG; re-vendored by reference)
+  diagrams-interactive-spine.css                 DS-owned interactive styling (re-vendored by reference)
+  diagrams-pointer.js                            DS-owned shared pointer controller (pan, pinch, tap, wheel; current through #175); loaded BEFORE the engine, which fails closed without it (re-vendored by reference)</pre>
+<p class="doc-body"><strong>Phones and touch.</strong> All five static pages carry the design-system responsive chrome (<code class="doc-code">diagrams-chrome.js</code>): on a narrow or crowded canvas the caption, legend and — on the VPA page — the explanatory panel close behind About / Legend / Detail triggers beside or above the HUD, the header keeps identity, title and its cue, and the subtitle and stamp move into About, so the drawing takes the canvas instead of the panels. Every engine and the bespoke figure hand their gestures to the shared pointer controller: one finger pans from anywhere on the drawing, nodes included, two pinch the drawing rather than the page, and the panels keep their own taps and scrolling.</p>
+<p class="doc-body">This folder hosts three <strong>Class A</strong> static diagram patterns inherited by reference from <a href="https://github.com/apexSolarKiss/design-system-ASK" class="surface-text-link"><code class="doc-code">design-system-ASK</code></a>: <a href="https://github.com/apexSolarKiss/design-system-ASK/blob/main/patterns/diagram-static-H/README.md" class="surface-text-link"><code class="doc-code">diagram-static-H</code></a> (horizontal cascade), <a href="https://github.com/apexSolarKiss/design-system-ASK/blob/main/patterns/diagram-static-V/README.md" class="surface-text-link"><code class="doc-code">diagram-static-V</code></a> (vertical centered spine; delivered at merge <code class="doc-code">1c565e2</code>), and <a href="https://github.com/apexSolarKiss/design-system-ASK/blob/main/patterns/diagram-static-FLOW/README.md" class="surface-text-link"><code class="doc-code">diagram-static-FLOW</code></a> (convergence flow with two render modes; graduated upstream from AP, re-vendored here, current through design-system #175). (The <code class="doc-code">diagram-static-SEQ</code> pattern and its engine were retired here when the discretion-chain diagram they rendered was replaced by the bounded-generativity figure — see below.) <code class="doc-code">diagrams.css</code> and <code class="doc-code">export-png.js</code> are <strong>byte-identical</strong> across all three patterns — and reused by the bespoke bounded-generativity figure — so this folder keeps <strong>one shared copy</strong> rather than vendoring each — a deliberate, documented choice. (<code class="doc-code">diagrams.css</code> re-vendored at <strong><code class="doc-code">b5d158e</code></strong> — DS #53, render-neutral: the diagram text roles <code class="doc-code">--diagram-ink/-muted/-faint</code> now <strong>alias</strong> the foundation <code class="doc-code">--fg-1/-2/-3</code> ramp instead of hardcoding <code class="doc-code">#6A637F</code>/<code class="doc-code">#827399</code>/faint, so a foundation foreground change propagates here automatically; structural line tokens stay diagram-local. At that #53 re-vendor the layout engines stayed at <code class="doc-code">98d6074</code> and <code class="doc-code">export-png.js</code> at <code class="doc-code">957a025</code> (later re-vendored to <code class="doc-code">9b05d9a</code> for the DS #60 font-embed fix — see below; both since superseded, current engine state is stated at the end of this section). Pairs with the <code class="doc-code">_dsa-tokens/colors_and_type.css</code> #52 re-sync at <code class="doc-code">b5d158e</code>; light + dark sanity-rendered, render-vN stamps held.) (FLOW first vendored at <code class="doc-code">c87aa0d</code>, then re-synced to <code class="doc-code">98d6074</code> for two DS chrome corrections: light-mode strokes are <strong>white</strong> — the <code class="doc-code">c87aa0d</code> dark-ink change was reverted, so light mode matches the other patterns again — and the FLOW engine's junction dots were removed. <code class="doc-code">export-png.js</code> keeps the centered/negative-origin + landscape corrections from <code class="doc-code">c87aa0d</code>. Light-mode strokes white across all four patterns then vendored (H / V / SEQ / FLOW); dark mode and diagram text unchanged.) The shared <code class="doc-code">export-png.js</code> (static) and the interactive-spine <code class="doc-code">export-png.js</code> were <strong>re-vendored from design-system-ASK @ <code class="doc-code">957a025</code></strong> (DS PR #50/#51) to add a second export: every diagram HUD now offers <strong>PNG page</strong> (the existing chromed 3840×2880 export, byte-stable) and <strong>PNG diagram</strong> (canvas-only, no chrome, natural aspect, on the gradient field). The diagram export is <strong>additive</strong> — it revises no existing committed raster. This retires the prior chrome-free-shell + headless two-build route for clean PNGs at the scaffold level; AP's own consumer normalization (regenerating the committed embedded PNGs via PNG diagram, collapsing the VPA two-build) is a separate, later AP-scoped pass. Both <code class="doc-code">export-png.js</code> copies were subsequently <strong>re-vendored from design-system-ASK @ <code class="doc-code">9b05d9a</code></strong> (DS #60): the raster exporter now inlines the page's own <code class="doc-code">@font-face</code> woff2 as base64 inside the exported SVG, so the SVG-as-image raster resolves the real diagram fonts instead of a wider system fallback — fixing right-edge text clipping on machines where the diagram fonts are not system-installed. The committed <code class="doc-code">asset-pipeline-ASK_discretion-chain.png</code> (previously clipped) and <code class="doc-code">asset-pipeline-ASK_visual-payload-architecture.png</code> (previously rendered with fallback glyphs) rasters were regenerated with the fixed exporter — embedded JetBrains Mono + Inter, unchanged dimensions (2614×1826 / 3376×2966), dark PNG diagram export. Then <strong>re-vendored @ <code class="doc-code">44c6074</code></strong> (DS #62, native <code class="doc-code">file://</code> export): a checked-in no-fetch font carrier (<code class="doc-code">_dsa-tokens/fonts-embedded.js</code>, loaded before <code class="doc-code">export-png.js</code> in every diagram HTML) lets a double-clicked <code class="doc-code">file://</code> page export correct PNGs offline; the exporter prefers the carrier, falls back to the http woff2 fetch, and fails closed if neither fully embeds. The successful http export output is unchanged, so the committed rasters stay correct — <strong>no re-render</strong>. Then <strong>re-vendored @ <code class="doc-code">559d492</code></strong> (DS #63, PNG-<em>page</em> legend fidelity — resolves AP's own routed request): the page exporter now honors a legend row's live <code class="doc-code">white-space</code> — reading the computed style off the <code class="doc-code">.sub</code> and skipping the fixed <code class="doc-code">SUB_BUDGET</code> re-wrap for genuinely non-wrapping rows (<code class="doc-code">nowrap</code>/<code class="doc-code">pre</code>) — and collapses empty swatch/label columns when the whole legend lacks them. So the discretion-chain's simplified one-line ROLES row (PR #372: a single <code class="doc-code">.sub</code>, <code class="doc-code">white-space:nowrap</code>, no swatch/label) now exports on <strong>one line, flush at the panel padding</strong>, instead of wrapping at <code class="doc-code">SUB_BUDGET</code> behind a ~108px phantom swatch gap. This changes only the <strong>PNG page</strong> export chrome; the committed chrome-free <strong>PNG diagram</strong> rasters carry no legend and are <strong>unaffected — no re-render</strong> (the committed <code class="doc-code">asset-pipeline-ASK_discretion-chain.png</code> / <code class="doc-code">…_visual-payload-architecture.png</code> are PNG-<em>diagram</em> exports). Swatch/label legends (architecture-tree, ontology-tree, inheritance-spine, VPA) keep their columns and stay byte-identical. The interactive-spine exporter is a separate file and was <strong>not</strong> touched by #63. Then <strong>re-vendored @ <code class="doc-code">a91d9548</code></strong> (DS #72 <code class="doc-code">5674b46</code>, direct-<code class="doc-code">&lt;defs&gt;</code> carry — AP PR #378 <code class="doc-code">fc59a8e</code>): the exporter now clones the live SVG's direct <code class="doc-code">&lt;defs&gt;</code> into the raster, so the bounded-generativity figure's <code class="doc-code">userSpaceOnUse</code> negative-cutout mask exports correctly (variance cut through, not filled); it also carries the #70 page composition whole. The interactive-spine exporter is again untouched. Then <strong>re-vendored @ <code class="doc-code">2104021d</code></strong> (DS #80 <code class="doc-code">2cd4610</code>, overlap-gated portrait page composition — AP PR #390, taken together with the #77–#79 fit contract: the <code class="doc-code">diagrams-fit.js</code> helper + the fit-consuming engines). The #80 change is <strong>portrait page-composition only</strong> and monotonic (a portrait can only grow or reproduce the prior placement exactly). For AP's diagrams the prior placement is reproduced, so the emitted <strong>PNG raster is byte-identical base↔head across page + diagram, light + dark — measured on all seven surfaces</strong> (headless export A/B, decoded and hashed); both committed rasters are <strong>unchanged</strong>, render stamps held. (The #77–#79 fit contract <em>does</em> change the <strong>live</strong> default-viewport fit on every surface — every surface now reserves chrome — but that live-interaction change does not enter the exported render, which is what <code class="doc-code">render-vN</code> versions; the measured export byte-identity is the proof.) The three layout engines (<code class="doc-code">diagrams-static-H-engine.js</code> / <code class="doc-code">-V-</code> / <code class="doc-code">-FLOW-</code>) are scaffold-owned and not edited locally; they are re-vendored by reference, never forked. <strong>Current engine state:</strong> the H engine is current through design-system #250; the V and FLOW engines, the shared fit helper (<code class="doc-code">diagrams-fit.js</code>), the shared pointer controller (<code class="doc-code">diagrams-pointer.js</code>, static and interactive-spine copies), the responsive chrome (<code class="doc-code">diagrams-chrome.js</code>) and the shared <code class="doc-code">diagrams.css</code> are current through design-system #175. The engines drive the pointer controller (v2) and require the fit helper at its v3 contract — balanced vertical placement, compact clearance and, in FLOW, drawn-mark clearance — and the shared <code class="doc-code">diagrams.css</code> carries the stage gesture rule the controller needs; the shared text-layout helper (<code class="doc-code">diagrams-text-layout.js</code>, 2.1.0) is current through #250, the static exporter (<code class="doc-code">b3e34d95</code>) through #169, the interactive spine's stylesheet and exporter (<code class="doc-code">842f2722</code>) through #222, and its engine (<code class="doc-code">89397df2</code>) through #237, which refuses a source that names Spectral State's retired <code class="doc-code">external</code> state. Exact owner blobs and propagation state live in the operator ledger. (The bounded-generativity figure is a bespoke <code class="doc-code">figure.js</code> instance, not an engine-rendered pattern; it reuses the shared <code class="doc-code">diagrams.css</code>, <code class="doc-code">diagrams-chrome.js</code>, <code class="doc-code">diagrams-pointer.js</code>, <code class="doc-code">diagrams-fit.js</code> and <code class="doc-code">export-png.js</code>.)</p>
+<p class="doc-body">The <strong>architecture diagrams</strong> depict <strong>different axes</strong> of the architecture and must not be collapsed into one picture (basis: <a href="layer-disambiguation-note-v1.html" class="surface-text-link"><code class="doc-code">docs/layer-disambiguation-note-v1.md</code></a>):</p>
+<ul class="read-list">
+<li class="doc-body"><strong>architecture tree</strong> (horizontal) — repo architecture / artifact structure / plateau state.</li>
+<li class="doc-body"><strong>ontology tree</strong> (horizontal) — Axis A: the kinds of information the definition layer structures (a branching classification → horizontal cascade).</li>
+<li class="doc-body"><strong>inheritance spine</strong> (vertical) — Axis B: where information lives and how it inherits / overrides / combines (a linear chain → centered spine).</li>
+</ul>
+<p class="doc-body">The two IA diagrams (ontology, inheritance) are <strong>structural</strong> maps — they assert <strong>no</strong> maturity state (no earned/held/legacy); their legends are repurposed as reading notes, and architectural nuance rides in the node notes. Maturity-state semantics belong to the separate interactive surface below.</p>
+<p class="doc-body">The <strong>bounded-generativity figure</strong> is a <strong>different class</strong> — an illustrative <strong>doctrine</strong> diagram of AP's <strong>system-model topology</strong>, not an architecture-axis diagram. <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/README.md" class="surface-text-link"><code class="doc-code">asset-pipeline-ASK</code></a> is the commercial image-production instance of <strong>bounded generativity</strong>, and this figure draws that topology: a source of intent outside the frame supplies purpose and the governing standard; the creative brief inside the frame carries creative intent and <strong>grants the aperture</strong> of permitted creative variance; a bounded realization chamber fills the image-production span with candidate variance; creative discretion is authorized judgment <strong>exercised within</strong> the aperture where present; curatorial selection <strong>ratifies</strong> one candidate and <strong>closes</strong> the aperture; artifact governance <strong>binds</strong> the accepted result downstream; the governed asset plus governance record sits outside the frame (basis: <a href="creative-discretion-doctrine-v1.html" class="surface-text-link"><code class="doc-code">docs/creative-discretion-doctrine-v1.md</code></a>). The model is a <strong>bracketed topology, not a linear chain</strong>: the five load-bearing distinctions survive as the <strong>non-identity line</strong> — creative intent ≠ creative discretion ≠ variance ≠ selection ≠ governance — and can be read in a <strong>function-order projection</strong> (<code class="doc-code">creative intent → creative discretion → variance → selection → governance</code>), a reading order rather than the system's shape. Three Functions treatment (v0.3): legislative = the source-of-intent role, drawn as a role box outside the frame (constitutive), and the brief inside it (delegated) — one role value, ranked by placement; executive = the realization chamber (variance as negative cutouts); judicial = selection + closure; each role-bearing part is filled at 100% of its role value and edged in the same value, with the text on it in the role's ink; the aperture and every connecting beam stay neutral; artifact governance is downstream, not a fourth function. This figure is a <strong>bespoke <code class="doc-code">figure.js</code> instance</strong> (<code class="doc-code">asset-pipeline-ASK_bounded-generativity.figure.js</code>) <strong>derived from <a href="https://github.com/apexSolarKiss/method-ASK" class="surface-text-link">method-ASK</a>'s bounded-generativity figure @ <code class="doc-code">2e5d8c4</code></strong>, consuming design-system-ASK <strong>Three Functions</strong> (<code class="doc-code">_dsa-tokens/three-functions.css</code> @ <code class="doc-code">842f2722</code>, painted through the fill paint of <code class="doc-code">_dsa-surface/surface-treatments.css</code>) and the DS <strong>shared static exporter</strong> (<code class="doc-code">export-png.js</code> @ <code class="doc-code">b3e34d95</code>, #169) — it is <strong>not</strong> rendered by a layout engine. It carries <strong>AP-specific geometry adaptations for this surface</strong>. Per an <strong>ASK apex ruling (2026-07-13)</strong> the shared invariant across the AP and method figures is the <strong>topology, the semantic-role mapping, the Three Functions treatment, and the governance boundary — not pixel-identical geometry</strong>; method-ASK need not adopt AP's geometry, and future cross-repo conformance compares topology + semantics, not coordinates or rasters. The AP adaptations: a three-line brief box (carries creative intent · grants the aperture); the chamber / downstream / right frame shifted <code class="doc-code">+14</code> so the brief→aperture gap matches the 36px frame inset; the <code class="doc-code">permitted creative variance</code> label raised to clear the aperture arrow; and the dotted authorized-judgment rail <strong>continued from the chamber to the selection ring</strong> (no arrowhead, neutral) — creative discretion is exercised in realization <strong>and at selection</strong>, recovering the semantic the retired SEQ 2→4 edge used to carry. At <code class="doc-code">source-v2 // render-v2</code> the figure conforms to Three Functions v0.2: the source-of-intent role takes a legislative role box on the main axis and the neutral source beam leaves it, as in method-ASK's figure. At <code class="doc-code">render-v3</code> it takes the Three Functions v0.3 paint: each role-bearing part is solid and the text on it takes the role's ink; the variance candidates, the iris blades and the dotted authorized-judgment rail are cut out of the executive chamber as holes; and the selection ring stays a ring around its solid ratified candidate. At <code class="doc-code">render-v4</code> it takes the fill inks ASK approved on 2026-11-25 (design-system-ASK #237) through the same role-ink bindings: the legislative labels take one light lavender ink in both themes, so they turn light in dark, and the executive ink on white is lighter; no role, geometry or cutout changes. <code class="doc-code">method-ASK@2e5d8c4</code> remains the upstream conceptual and design provenance; topology, semantic-role mapping, Three Functions treatment, and export contract are otherwise as in method — the semantic-role mapping as in method's figure at <code class="doc-code">source-v5</code>, conformed to Three Functions v0.2, not as pinned at <code class="doc-code">2e5d8c4</code>. Because it depicts doctrine rather than repo/architecture state, it refreshes when the <strong>doctrine topology</strong> changes, not on the milestone-/structure-coupled cadence of the architecture diagrams. <strong>One</strong> committed raster is kept alongside the HTML for direct markdown/GitHub embedding — a doctrine diagram gets exactly one supplemental raster: the <strong>dark full-page</strong> render (<code class="doc-code">asset-pipeline-ASK_bounded-generativity-dark.png</code>), embedded directly in <a href="creative-discretion-doctrine-v1.html" class="surface-text-link"><code class="doc-code">docs/creative-discretion-doctrine-v1.md</code></a> (repository documentation embeds dark per the theme-by-embedding convention below). The light-page and chrome-free diagram variants remain available from the HTML exporter's <strong>PNG page</strong> / <strong>PNG diagram</strong> buttons but are <strong>not committed</strong>. The HTML + <code class="doc-code">figure.js</code> remain <strong>canonical</strong>; the PNGs are supplemental presentation rasters, not source truth. To refresh them, open the HTML directly from the clone via <code class="doc-code">file://</code> or serve the folder over http, then use the <strong>PNG page</strong> / <strong>PNG diagram</strong> buttons (or the <code class="doc-code">?export=png</code> / <code class="doc-code">?export=png-diagram</code> routes). (Both <code class="doc-code">file://</code> and http export correct fonts — see <em>How to use</em>.)</p>
+<p class="doc-body">The <strong>visual payload architecture</strong> (<code class="doc-code">diagram-static-FLOW</code>) is a third class again — an illustrative <strong>architecture companion</strong> diagram of the <em>convergence flow</em> a commercial image's visual decisions move through: a reference carrier qualifying a normative-source field, the field converging into a resolved slot specification, realization (candidate image ‖ set relations) reconverging into conformance, then selection → governance → governed asset, with a return loop where a governed output can later re-enter as a reference carrier (basis: <a href="visual-payload-architecture-v2.html" class="surface-text-link"><code class="doc-code">docs/visual-payload-architecture-v2.md</code></a>). It is the first consumer of the <code class="doc-code">diagram-static-FLOW</code> scaffold AP graduated upstream and re-vendored here (current through design-system #175). <strong>One full-chrome diagram HTML</strong> (<code class="doc-code">…_visual-payload-architecture.html</code>): the repo-native explanatory artifact — header / legend / HUD / caption plus a hover/click side panel carrying each node's definition / example / &quot;not-this&quot; note, and both <code class="doc-code">PNG page</code> / <code class="doc-code">PNG diagram</code> export controls. (The earlier chrome-free static export shell + separate <code class="doc-code">.interactive.html</code> build is retired now that the shared exporter emits a clean <code class="doc-code">PNG diagram</code> directly.) A committed PNG (<code class="doc-code">asset-pipeline-ASK_visual-payload-architecture.png</code>, the chrome-free <strong>dark</strong> render via the <code class="doc-code">PNG diagram</code> export) is kept alongside for direct markdown/GitHub embedding (same deliberate exception as the bounded-generativity figure); it is embedded in <a href="visual-payload-architecture-v2.html" class="surface-text-link"><code class="doc-code">docs/visual-payload-architecture-v2.md</code></a>. Both <code class="doc-code">-light</code> and <code class="doc-code">-dark</code> render off the same source model; the repo embeds the <strong>dark</strong> render per the theme-by-embedding-surface convention (below). The HTML + source data remain <strong>canonical</strong>; the PNG is a supplemental raster. Because it is coupled to the VPA topology (<code class="doc-code">docs/visual-payload-architecture-v2.md</code>) rather than to plateau / repo-architecture state, it refreshes when that topology changes, not on the milestone cadence. To refresh the PNG, open the HTML directly from the clone via <code class="doc-code">file://</code> or serve the folder over http, then use the <strong>PNG diagram</strong> button (or the <code class="doc-code">?export=png-diagram</code> route). (Both <code class="doc-code">file://</code> and http export correct fonts — see <em>How to use</em>.)</p>
+<p class="doc-body">The <strong>diagram gallery</strong> (<a href="../diagrams/index.html" class="surface-text-link"><code class="doc-code">index.html</code></a>, below) is this folder's orientation entrance. The figures depict <strong>different objects</strong> and are not one picture: <em>no single diagram is the master picture</em>. The gallery groups them by the object each one represents — the <strong>governed visual-payload information architecture</strong> asset-pipeline-ASK develops (principal payload views: ontology / Axis A · visual payload architecture; supporting orthogonal view: inheritance / Axis B; runtime / Axis D lives in prose + lifecycle artifacts — no dedicated axis diagram at present), the <strong>generative-governance system model</strong> it instantiates (the bounded-generativity topology), the <strong>project / repository information architecture</strong> that carries the work (the architecture tree), and the current <strong>architecture state</strong> (the interactive IA state spine). Axis C, shared versus variable, is historical / superseded and has no live diagram (basis: <a href="layer-disambiguation-note-v1.html" class="surface-text-link"><code class="doc-code">docs/layer-disambiguation-note-v1.md</code></a>). Prose homes for this taxonomy: <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> §Source-of-Truth Routing and this file; the gallery follows that prose, it does not establish it. Because the grouping depends on the <em>set</em> of figures and the representational taxonomy rather than on any one figure's content, the gallery is refreshed when a represented diagram or surface is added, retired, renamed, or relocated; when the represented object or authority boundary of a view changes; or when the representational taxonomy changes — not on the plateau-milestone cadence.</p>
+<p class="doc-body"><strong>Retired: the architectural representation atlas.</strong> A bespoke orientation figure, <code class="doc-code">asset-pipeline-ASK_architectural-representation-atlas.html</code> with its <code class="doc-code">figure.js</code>, gave this orientation from #381 (2026-07-15) until ASK's decision of 2026-10-17 to retire it, as a seventh figure drawn over the other six. It predated the gallery; once the gallery carried the same taxonomy, the atlas was removed from the tree, and Git history keeps it. The site redirects its page, its builder and its generated source view to <code class="doc-code">/diagrams/</code>.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="live-navigation-surface" class="doc-section-title">Live navigation surface</h3>
+<div class="doc-prose">
+<p class="doc-body"><a href="../diagrams/index.html" class="surface-text-link"><code class="doc-code">index.html</code></a> is an <strong>ASK-branded live navigation surface</strong> for this folder's six figures. It is asset-pipeline-ASK-owned composition over <strong>pinned, byte-identical</strong> <a href="https://github.com/apexSolarKiss/design-system-ASK" class="surface-text-link"><code class="doc-code">design-system-ASK</code></a> carriers vendored under <code class="doc-code">_dsa-surface/</code> — the <a href="https://github.com/apexSolarKiss/design-system-ASK/blob/main/patterns/surface-shell/README.md" class="surface-text-link"><code class="doc-code">surface-shell</code></a> pattern with its optional navigation runtime, the <code class="doc-code">surface-panel</code>, <code class="doc-code">surface-action</code> and <code class="doc-code">surface-text-link</code> visual rules, the separate-surface axes of <code class="doc-code">surface-treatments</code> for its one grouping plane, and the mode-aware <code class="doc-code">logo-ASK</code> wordmark pair. It <strong>adopts the shell's responsive navigation</strong>: the identity mark discloses one panel whose current path is derived from the visible breadcrumb, so the public ancestry is authored exactly once. It <strong>hot-links nothing</strong>, and it <strong>reuses the existing <code class="doc-code">_dsa-tokens/</code> mirror</strong> this folder already carries for the diagrams rather than adding a second token or font copy. The vendored carriers are never hand-edited here; re-sync them from the owner when the upstream contract changes.</p>
+<p class="doc-body"><strong>In the built site.</strong> Opened from a clone, the page's source, data, document and README links open the raw files they name. The site build (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/tools/read/README.md" class="surface-text-link"><code class="doc-code">tools/read/</code></a>) serves a composed copy, in which those links open the reading pages and source views generated from the same files, and a documents route and a documents action in the navigation panel are added. Its project cards open each project's public site, and its mark links the landing page. Those pages, under <code class="doc-code">/read/</code>, load <code class="doc-code">surface-shell.css</code>, <code class="doc-code">surface-shell.js</code>, <code class="doc-code">surface-panel.css</code>, <code class="doc-code">surface-action.css</code>, the wordmark pair and the <code class="doc-code">_dsa-tokens/</code> foundation stylesheet, <code class="doc-code">colors_and_type.css</code>, with its fonts, from this folder, and take their own document-register carriers from <code class="doc-code">tools/read/carriers/</code>, never this folder's <code class="doc-code">surface-document.css</code>, <code class="doc-code">surface-text-link.css</code> or <code class="doc-code">surface-treatments.css</code>. <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/tools/read/declared.json" class="surface-text-link"><code class="doc-code">tools/read/declared.json</code></a> records the sha256 of each stylesheet and script they load, and the build stops when one of them moves without it.</p>
+<p class="doc-body"><strong>Grouped by object, not by form.</strong> The figures are ordered by the object each one represents. The three views of the governed visual-payload information architecture share <strong>one grouping plane</strong> — ontology and visual payload architecture as its principal views, inheritance as the orthogonal view that supports them — and the bounded-generativity system model, the architecture tree and the architecture-state spine follow as cards of their own. The plane is a separate surface, not a content panel and not a link: panel material, free corners and no elevation, composed from the <code class="doc-code">surface-panel</code> and <code class="doc-code">surface-treatments</code> axes, with a label on the foundation's caption role and the same inert cards inside it as outside. A short note in the plane records that the runtime axis, Axis D, has no dedicated diagram, and links the architecture and the layer note. <em>No single diagram is the master picture.</em></p>
+<p class="doc-body">Both panel forms are in use and divide as the modules intend: the six diagram cards are <strong>inert panels carrying their own action links</strong>, while the repository / asset-pipeline-ASK / method-ASK / design-system-ASK / A-S-K.studio routes are <strong>full-panel links</strong>. Panel support-copy foreground and action-row composition remain asset-pipeline-ASK-local. Each card links the prose document that owns what its figure draws, where a current public owner exists; the state spine carries no such action rather than borrowing one. <strong>The two figures that keep a committed raster expose it directly</strong> — the <code class="doc-code">PNG</code> action opens the committed file their governing prose embeds, and no raster is generated or regenerated by this surface.</p>
+<p class="doc-body"><strong>Tier boundary.</strong> The page carries an <strong>ASK-assigned Tier 3</strong> value in the shell's mark slot. That is a property of the navigation surface: it does <strong>not</strong> propagate into the six Tier 1 + Tier 2 figures it indexes, does <strong>not</strong> make asset-pipeline-ASK ASK-the-entity, and does <strong>not</strong> come from <code class="doc-code">surface-shell</code>, which ships a mark slot and no mark. ASK branding is the mark slot's current settled assignment. The page's link-preview card carries the AP-ASK wordmark under a separate assignment, which does not replace it; changing either is a separate identity decision.</p>
+<p class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/vercel.json" class="surface-text-link"><code class="doc-code">vercel.json</code></a> at the deployed <code class="doc-code">docs/</code> root states the deployment contract: it runs the site build (<code class="doc-code">tools/read/</code>), which serves <code class="doc-code">docs/</code> as authored, except the two composed front doors, this folder's <code class="doc-code">index.html</code> and the landing page, plus reading pages under <code class="doc-code">/read/</code>; <code class="doc-code">/</code> serves the AP-ASK landing page (<code class="doc-code">../index.html</code>) as the static index, composed by the build only to render its build-only links, and that page links this folder's <code class="doc-code">index.html</code>, the technical documentation under <code class="doc-code">/read/</code> and the repository as its technical destinations; its redirects send <code class="doc-code">/diagrams</code> to <code class="doc-code">/diagrams/</code> and <code class="doc-code">/read</code> to <code class="doc-code">/read/</code>, and the retired atlas's page, builder and generated source view to <code class="doc-code">/diagrams/</code>; four security headers apply across the surface, the vendored font and wordmark paths revalidate rather than caching immutably, and the landing page's figure files under <code class="doc-code">../images/</code> are served <code class="doc-code">noindex</code>, so search results do not use the figure as the page's image; the page's declared <code class="doc-code">og:image</code> is the AP-ASK card.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="theme-by-embedding-surface-adopted-convention" class="doc-section-title">Theme by embedding surface (adopted convention)</h3>
+<div class="doc-prose">
+<p class="doc-body">AP adopts the design-system-ASK <strong>theme-by-embedding-surface</strong> convention (canonical in <a href="https://github.com/apexSolarKiss/design-system-ASK" class="surface-text-link"><code class="doc-code">design-system-ASK</code></a>, pinned <code class="doc-code">7921b79</code>). Every FLOW/diagram package generates and retains <strong>both</strong> theme exports (<code class="doc-code">-light</code> and <code class="doc-code">-dark</code>); the convention selects which is <em>embedded</em>, not which exists:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Repository documentation + operator-system diagrams → dark</strong> (the AP repo default; the committed <code class="doc-code">…_visual-payload-architecture.png</code> is the dark render).</li>
+<li class="doc-body"><strong>Published long-form editorial → light.</strong></li>
+<li class="doc-body">A stated local exception may override the default for a specific figure.</li>
+</ul>
+<p class="doc-body">Worked example: the Visual Payload Architecture FLOW diagram — the AP repo embeds the <strong>dark</strong> render; the <a href="https://atomicspacekitten.substack.com/p/the-image-is-not-one-thing" class="surface-text-link"><em>Image Is Not One Thing</em></a> editorial essay uses the <strong>light</strong> render. Same diagram, same source model, surface-appropriate theme; both exports retained.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="interactive-surface--ia-state-spine" class="doc-section-title">Interactive surface — IA state spine</h3>
+<div class="doc-prose">
+<p class="doc-body"><a href="../diagrams/interactive/asset-pipeline-ASK_ia-state-spine.html" class="surface-text-link"><code class="doc-code">interactive/asset-pipeline-ASK_ia-state-spine.html</code></a> is the <strong>state</strong> view the static structural diagrams deliberately omit: architectural surfaces, seams, and open carrier-shape questions colored by their <strong>current state</strong>, with the four workflow modes as orthogonal axes that selection isolates. Hover previews, click commits a selection (dimming all but the intersecting axes), and the inspector shows the state's evidence, qualifiers, mode coverage, and the authoritative repo pointer.</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Different artifact class.</strong> It is an AP-owned interactive surface, not a Class A static scaffold — it renders through the DS-owned Class A <em>interactive</em> engine (<code class="doc-code">diagrams-interactive-spine-engine.js</code>) and styling (<code class="doc-code">diagrams-interactive-spine.css</code>), re-vendored by reference (AP owns the node→state data + HTML chrome). It does <strong>not</strong> use <code class="doc-code">diagrams.css</code> / the static engines / <code class="doc-code">export-png.js</code>.</li>
+<li class="doc-body"><strong>Shared pointer, settled Fit, compact chrome.</strong> The shell loads the DS-owned shared pointer controller (<code class="doc-code">diagrams-pointer.js</code>) and the shared fit helper (<code class="doc-code">../diagrams-fit.js</code>) before the engine, which fails closed without either; pan, pinch, tap and wheel run through the pointer controller, and the engine fits once its chrome settles. On a narrow or short canvas the engine folds the inspector, legend and caption behind <strong>About</strong>, <strong>Legend</strong> and <strong>Inspector</strong> triggers beside or above the HUD, styled by the shared disclosure grammar the shell loads from <code class="doc-code">../_dsa-surface/</code> (<code class="doc-code">surface-panel.css</code>, then <code class="doc-code">surface-treatments.css</code>). The engine also paints every node through the fill paint of <code class="doc-code">surface-treatments.css</code>: a state node is filled at 100% of its state value and edged in it, with its labels in that value's ink, and a node that asserts no state takes the neutral filled shape.</li>
+<li class="doc-body"><strong>Color via ASK Spectral State, by reference.</strong> Node color comes from the design-system-ASK <code class="doc-code">--state-*</code> role tokens (<code class="doc-code">_dsa-tokens/spectral-state.css</code>, opt-in module, v2.0, pinned at <code class="doc-code">89397df2</code>; <a href="diagrams-dsa-tokens-MANIFEST.html" class="surface-text-link"><code class="doc-code">_dsa-tokens/MANIFEST.md</code></a> owns the canonical per-file pin + sha). AP consumes by reference and does not mint or edit the palette.</li>
+<li class="doc-body"><strong>Color encodes state only.</strong> Evidence depth, risk, provenance, mode coverage, and repo pointers are inspector metadata — never hue. One state per node.</li>
+<li class="doc-body"><strong>Provenance is not a state.</strong> The design-system-ASK foundations node is owned elsewhere: it sits in group <code class="doc-code">external</code>, asserts no state (<code class="doc-code">neutral</code>, the neutral filled shape) and names its source in its qualifier, <code class="doc-code">Source // External</code>. Spectral State v2.0 retired the <code class="doc-code">external</code> state, and the engine refuses a source that still names it.</li>
+<li class="doc-body"><strong>Illustrative, not source truth.</strong> The node→state data (<code class="doc-code">…ia-state-spine.data.js</code>) is AP authorship over the architecture's current state; <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> remains authoritative.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="how-to-use" class="doc-section-title">How to use</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body">
+<p class="doc-body">Open <code class="doc-code">asset-pipeline-ASK_architecture-tree.html</code> directly in a browser, or via GitHub Pages if configured.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body">Drag to pan; scroll to zoom; HUD controls in the bottom-left; <code class="doc-code">⤢</code> to fit.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body">Theme follows the OS preference (<code class="doc-code">prefers-color-scheme</code>); the CSS supports explicit <code class="doc-code">data-theme=&quot;light&quot;</code> or <code class="doc-code">data-theme=&quot;dark&quot;</code> on <code class="doc-code">&lt;html&gt;</code> if a specific theme is needed.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body">The HUD carries two PNG exports in the resolved theme: <strong>PNG page</strong> (chromed 3840×2880, the existing page export) and <strong>PNG diagram</strong> (canvas-only — no header / HUD / legend / caption / ticks — on the gradient field, at the diagram's natural aspect; filename <code class="doc-code">&lt;slug&gt;-diagram-&lt;theme&gt;.png</code>). Routes <code class="doc-code">?export=png</code> and <code class="doc-code">?export=png-diagram</code>.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>PNG export works from both <code class="doc-code">file://</code> and http.</strong> The exporter embeds the diagram fonts from a checked-in no-fetch carrier (<code class="doc-code">_dsa-tokens/fonts-embedded.js</code>, loaded before <code class="doc-code">export-png.js</code> in every diagram HTML), so a <strong>double-clicked <code class="doc-code">file://</code> page exports correct PNGs offline — no server</strong>. Over http it can also fetch the local woff2. It <strong>fails closed</strong> — blocks the export with a warning — if neither path fully embeds, so it can never silently emit a fallback-font (clipped) PNG. If you ever see that warning, keep <code class="doc-code">_dsa-tokens/fonts-embedded.js</code> next to the diagram, or serve over http:</p>
+<pre class="doc-pre">cd docs/diagrams &amp;&amp; python3 -m http.server 8432</pre>
+<p class="doc-body">then open <code class="doc-code">http://127.0.0.1:8432/&lt;diagram&gt;.html</code> (e.g. <code class="doc-code">asset-pipeline-ASK_bounded-generativity.html</code>) and export.</p>
+</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="lineage" class="doc-section-title">Lineage</h3>
+<div class="doc-prose">
+<p class="doc-body">This diagram is the first repo-native asset-pipeline-ASK architecture-tree absorption using the Class A diagram-bundle pattern proven across <a href="https://github.com/apexSolarKiss/control-surface/tree/main/docs/diagrams" class="surface-text-link"><code class="doc-code">apexSolarKiss/control-surface/docs/diagrams/</code></a> (TREE_D01) and <a href="https://github.com/apexSolarKiss/method-ASK/tree/main/docs/diagrams" class="surface-text-link"><code class="doc-code">apexSolarKiss/method-ASK/docs/diagrams/</code></a> (TREE_D02). It supersedes the prior self-contained HTML architecture-tree artifact (Claude-Design-generated, ~1.7 MB single file) at the same path.</p>
+<p class="doc-body">This bundle was first absorbed here at <code class="doc-code">source-v2 // render-v9</code>, aligning with the other repo-native bundles. The architecture-tree current tuple is <code class="doc-code">source-v8 // render-v17</code> (2026-09-03). Source advances when the authored tree data changes; render advances only when the renderer realization changes.</p>
+<p class="doc-body">The operator-side ecology-ASK diagram package and historical render iterations remain in <code class="doc-code">asset-pipeline-ASK-EXTERNAL/scratch/</code> and are not repo truth.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-this-folder-does-not-carry" class="doc-section-title">What this folder does not carry</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><code class="doc-code">TREE_D01</code> (control-surface architecture tree) — lives in <a href="https://github.com/apexSolarKiss/control-surface/tree/main/docs/diagrams" class="surface-text-link"><code class="doc-code">apexSolarKiss/control-surface/docs/diagrams/</code></a></li>
+<li class="doc-body"><code class="doc-code">TREE_D02</code> (method-ASK topology) — lives in <a href="https://github.com/apexSolarKiss/method-ASK/tree/main/docs/diagrams" class="surface-text-link"><code class="doc-code">apexSolarKiss/method-ASK/docs/diagrams/</code></a></li>
+<li class="doc-body"><code class="doc-code">TREE_D03</code> (ecology-ASK overall) — operator-side only; not authorized for any repo absorption</li>
+<li class="doc-body">Operator-side context payload (private; conform by reference, do not absorb)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/design-system-ASK" class="surface-text-link"><code class="doc-code">design-system-ASK</code></a> Tier 3 instance identity (logo, wordmark, instance chrome) — excluded by Tier model</li>
+<li class="doc-body">Runtime dynamic import from <code class="doc-code">design-system-ASK</code> CSS (no; conform at generation time)</li>
+<li class="doc-body">Fast-aging state (PR numbers, commit hashes, current grounding-note version stamps, branch names, recent activity chronology)</li>
+</ul>
+</div>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/diagrams/README.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/README.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li data-surface-nav-current></li>
+      <li><a href="diagrams-dsa-tokens-MANIFEST.html">token mirror MANIFEST</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/diagrams/README.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../diagrams/README.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

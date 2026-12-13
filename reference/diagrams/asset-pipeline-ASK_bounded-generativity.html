@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>asset-pipeline-ASK // bounded generativity</title>
+<meta name="description" content="Illustrative system-model diagram — asset-pipeline-ASK's commercial image-production instance of the bounded-generativity primitive. Repo prose (docs/creative-discretion-doctrine-v1.md) is source truth.">
+<meta name="generator" content="conforms to apexSolarKiss/design-system-ASK Tier 1 + Tier 2 by reference at generation time">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- design-system-ASK foundations — local mirror (Tier 1 + Tier 2), no CDN. See _dsa-tokens/MANIFEST.md -->
+<link rel="stylesheet" href="./_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="diagrams.css">
+<!-- design-system-ASK surface modules, from the local surface-module mirror: the disclosure grammar for
+     the compact chrome triggers, and the FILL PAINT of surface-treatments.css, which paints the Three
+     Functions parts below. surface-panel.css loads first, as surface-treatments.css requires. -->
+<link rel="stylesheet" href="./_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="./_dsa-surface/surface-treatments.css">
+<!-- ASK Three Functions — opt-in semantic function-color primitive, vendored from design-system-ASK. See _dsa-tokens/MANIFEST.md -->
+<link rel="stylesheet" href="./_dsa-tokens/three-functions.css">
+<style>
+  /* ===== Three Functions consumption (source-v2 // render-v4 · primitive v0.3): solid fill through the surface
+     treatments' FILL PAINT. Each role-bearing part carries .surface-fill and binds its role's value and ink: it is
+     filled at 100% of the role value, edged in the same value, and text set on it carries .surface-fill-ink and
+     takes the role's ink. executive = the chamber, with the variance candidates, the iris blades and the dotted
+     authorized-judgment rail cut out of it as holes; judicial = the ratified candidate, inside the selection ring,
+     which stays a ring in the role value. legislative = the source-of-intent role box (constitutive) and the
+     creative-brief box (delegated), one role value; their rank is carried by topology — outside vs inside the
+     bracket — not by a second hue. Text beside a part, the aperture, frames and beams stay neutral. ===== */
+  .fn-leg { --surface-fill-color: var(--function-legislative); --surface-fill-ink: var(--function-legislative-ink); }
+  .fn-exe { --surface-fill-color: var(--function-executive);   --surface-fill-ink: var(--function-executive-ink); }
+  .fn-jud { --surface-fill-color: var(--function-judicial);    --surface-fill-ink: var(--function-judicial-ink); }
+  .edge.fn-jud-ring { stroke: var(--function-judicial); }
+  .flow-group.fn-exe-chamber { stroke: var(--function-executive); fill: none; }
+  .node-box.fn-cut           { fill: none; }
+  /* the key's filled specimens take the same paint; diagrams.css's neutral swatch rule outranks .surface-fill */
+  .legend .sw .box-solid.surface-fill { background-color: var(--surface-fill-color); border-color: var(--surface-fill-color); }
+  .legend .fn-divider { border: none; border-top: 1px dotted var(--diagram-line); margin: 12px 0 9px; }
+  .legend .fn-down { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.13em; text-transform: uppercase; color: var(--diagram-muted); margin-bottom: 9px; }
+</style>
+</head>
+<body>
+
+<div class="shell">
+  <div class="bar">
+    <div class="mark">apexSolarKiss<span class="sep">/</span>asset-pipeline-ASK</div>
+    <div class="title-block">
+      <div class="t">Bounded Generativity</div>
+      <div class="s">source of intent >> creative brief grants the aperture >> image-production span >> curatorial selection + closure >> artifact governance >> governed asset + record</div>
+    </div>
+    <div class="spacer"></div>
+    <div class="diagram-cue">illustrative</div>
+    <div class="stamp">
+      <div><span class="k">source-v2</span> // <span class="k">render-v4</span></div>
+      <div>2026-11-25</div>
+    </div>
+  </div>
+
+  <div class="canvas-wrap" id="canvasWrap">
+    <div class="stage" id="stage">
+      <svg id="svg" xmlns="http://www.w3.org/2000/svg"></svg>
+    </div>
+
+    <div class="corner-tick tl"></div>
+    <div class="corner-tick tr"></div>
+    <div class="corner-tick bl"></div>
+    <div class="corner-tick br"></div>
+
+    <div class="diagram-info" data-diagram-chrome>
+      <div class="diagram-info-triggers">
+        <button class="diagram-info-trigger surface-disclosure-trigger glass" type="button" aria-controls="diagramCaption" aria-expanded="true"><span class="surface-disclosure-label">About</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></button>
+        <button class="diagram-info-trigger surface-disclosure-trigger glass" type="button" aria-controls="diagramLegend" aria-expanded="true"><span class="surface-disclosure-label">Legend</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></button>
+      </div>
+      <div class="caption glass" id="diagramCaption">
+        <b>bounded generativity >> commercial image production</b><br>
+        illustrative · creative-discretion doctrine is source truth.<br>
+        creative discretion is authorized judgment where present; the brief grants the aperture and selection closes it.
+      </div>
+      <div class="legend glass" id="diagramLegend">
+        <div class="h"><span>Three functions</span><span class="fig">one spine</span></div>
+        <div class="row">
+          <div class="sw"><div class="box-solid fn-leg surface-fill"></div></div>
+          <div><span class="lbl">legislative</span><span class="sub">source-of-intent role · creative brief</span></div>
+        </div>
+        <div class="row">
+          <div class="sw"><div class="box-solid fn-exe surface-fill"></div></div>
+          <div><span class="lbl">executive</span><span class="sub">variance production · fills the aperture · nonjudgmental</span></div>
+        </div>
+        <div class="row">
+          <div class="sw"><div class="box-solid fn-jud surface-fill"></div></div>
+          <div><span class="lbl">judicial</span><span class="sub">curatorial selection + closure · ratifies one candidate</span></div>
+        </div>
+        <hr class="fn-divider">
+        <div class="fn-down">downstream — not a fourth function</div>
+        <div class="row">
+          <div class="sw"><div class="box-solid"></div></div>
+          <div><span class="lbl">artifact governance</span><span class="sub">binds the accepted result</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hud glass">
+      <button id="zoomOut" title="Zoom out">−</button>
+      <div class="pct" id="zoomPct">100%</div>
+      <button id="zoomIn" title="Zoom in">+</button>
+      <button id="zoomFit" title="Fit">⤢</button>
+    </div>
+
+  </div>
+</div>
+
+<!-- DS-owned responsive chrome — after the chrome markup, before the fit contract. Re-vendor byte-identical. -->
+<script src="diagrams-chrome.js"></script>
+<!-- DS-owned gesture controller — must load BEFORE the fit contract and the figure builder. Re-vendor byte-identical. -->
+<script src="diagrams-pointer.js"></script>
+<script src="diagrams-fit.js"></script>
+<script src="asset-pipeline-ASK_bounded-generativity.figure.js"></script>
+<!-- DS embedded-font carrier — lets PNG export embed fonts with no server (file://).
+     Must load BEFORE export-png.js. Vendored from design-system-ASK; do not hand-edit. -->
+<script src="./_dsa-tokens/fonts-embedded.js"></script>
+<script src="export-png.js"></script>
+
+</body>
+</html>
