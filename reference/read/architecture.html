@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // architecture</title>
+<meta name="description" content="Architecture">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/architecture.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // architecture">
+<meta property="og:description" content="Architecture">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/architecture.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // architecture">
+<meta name="twitter:description" content="Architecture">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/architecture.md">
+<meta name="source-sha256" content="3800b675e46f55e6c05c75e990575b2c6ef1788a988e60b2ddc42c53a41900bb">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">architecture</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="architecture" class="doc-title">Architecture</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>architecture.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">45531 B &middot;</span> <span class="doc-meta-item">source sha256 3800b675e46f</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../architecture.md">raw .md</a></div>
+<p class="doc-lede">The goal of this repository is to define a structured information architecture for scalable visual asset production systems, with particular emphasis on how style guides, creative rules, and other governing constraints can become machine-usable normative structure for production workflows that include AI generation.</p>
+<div class="doc-prose">
+<p class="doc-body">At this stage, the correct architecture is the smallest honest architecture: enough structure to support disciplined design, but not so much structure that it hardens assumptions that have not yet earned permanence.</p>
+<p class="doc-body">The architecture is intentionally high-level and leaves major design questions open, including:</p>
+<ul class="read-list">
+<li class="doc-body">workflow taxonomy</li>
+<li class="doc-body">ontology for intent, inputs, constraints, orchestration, outputs, and governance</li>
+<li class="doc-body">where authorship-bearing discretion enters and where governance-bearing curation resolves</li>
+<li class="doc-body">where constraints bound that discretion</li>
+<li class="doc-body">where approvals and override points live</li>
+<li class="doc-body">whether the brand-system layer eventually carries first-class structural representation, terminal operator-mediated translation, or a hybrid</li>
+<li class="doc-body">how the system extends from still image to video</li>
+<li class="doc-body">how deterministic layers relate to agent-assisted layers</li>
+</ul>
+<p class="doc-body">The campaign-mode fork-resolver test (<code class="doc-code">PKT-CAMP-004</code>; Phase D bounded <code class="doc-code">refines</code> reading) and the visual identity system deepening have pressured several of these open questions at bounded depth; the architecture has absorbed the pressure into the current shape below but has not closed any of them.</p>
+<p class="doc-body">The repository is expected to support still-image workflows first. Video should be treated as an extension path, not as a reason to prematurely over-generalize the initial architecture.</p>
+</div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#purpose--current-posture">Purpose / Current Posture</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#operator-assisted-still-image-production">Operator-assisted still-image production</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#current-architecture-shape">Current Architecture Shape</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#evidence-depth">Evidence Depth</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#structured-form-and-consumers">Structured Form and Consumers</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#portability--extractability">Portability / Extractability</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#application-layer-outputs">Application-Layer Outputs</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#held-questions--parked-surfaces">Held Questions / Parked Surfaces</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#curation-premise-architectural-fork">Curation-Premise Architectural Fork</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#brand-system-layer-status-named-structural-decision">Brand-System Layer Status (Named Structural Decision)</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#scale-of-operation-held-question">Scale-of-Operation Held Question</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#inventory">Inventory</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#source-of-truth-routing">Source-of-Truth Routing</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-remains-out-of-scope">What Remains Out of Scope</a>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="purpose--current-posture" class="doc-section-title">Purpose / Current Posture</h3>
+<div class="doc-prose">
+<p class="doc-body">This file is the <strong>current-architecture front door</strong>: a concise statement of where the architecture currently sits, what it has earned, and where the substantive content lives. It routes to depth rather than reproducing detail. Two statuses, kept distinct: the <strong>latest evidence plateau</strong> is <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-16-postgresql-second-target-evidence-plateau.md" class="surface-text-link">milestone 16</a>; the <strong>governing architecture posture</strong> remains <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-14-portability-frontier-separation.md" class="surface-text-link">milestone 14</a>'s portability-frontier separation (package recovery / auditability / consumability — the consuming-artifact run found the current application grammar is the wrong consumer for a package instance, redirecting the frontier to the open question <em>what consumes a package, and is one needed</em>). Milestone 15 adds bounded resolution-calculus evidence (determinate at tested A1 depth) and one calibrated package-instantiation planning consumer (one known-achievable filesystem target); it explicitly earns no consuming grammar, general converter, repeatable consumer, schema, validator, or runtime. Milestone 16 then absorbs one bounded second-target result: the same proven package concretely instantiated in PostgreSQL — a materially different, typed relational target — with its tested semantics preserved and recoverable and no target incompatibility established. That run exercised <strong>target diversity, not consumer repetition</strong>: the calibrated package-instantiation consumer was not re-run on target two, so a repeatable package consumer and a consuming grammar both remain unearned. Read against all three for the architecture's full state.</p>
+<p class="doc-body">This file's claims are scoped to evidence depth, distinct from the project's target layer.</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Target layer</strong>: machine-usable normative structure / durable spec layer above changing tools and models (per <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/README.md" class="surface-text-link"><code class="doc-code">README.md</code></a>).</li>
+<li class="doc-body"><strong>Current state</strong>: structured IA model v2 (hybrid prose + YAML appendix) is a machine-<em>readable</em> enumeration. It is not a machine-<em>usable</em> runtime spec — no code path currently consumes the YAML appendix as orchestration input. The application-layer artifact grammar (see Application-Layer Outputs below) is the first concrete internal consumer; it consumes v2 conceptually, not structurally. The structured-consumer preflight (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-v2-consumer-preflight-v1.md" class="surface-text-link">structured-ia-v2-consumer-preflight-v1.md</a>) names what would justify v2 advancing to a structured-consumer-bearing form.</li>
+<li class="doc-body"><strong>Portability</strong>: the durable-layer-above-tools claim now carries the first bounded portability evidence outside Airtable shape — a data-shape extraction, one proven package instance re-expressed and walked to instantiation-plan depth, and that one package now <strong>held in a second substrate (a file-bundle worked package store) and recovered from it</strong> by a fresh-reader recovery test (see Portability / Extractability below). The earned claim stays narrow — one package, one second substrate, recovered from that store — and stops short of runtime machine-usability. One bounded package-instantiation planning consumer has been calibrated on one known-achievable filesystem target; that same package has since been concretely instantiated in a materially different relational target (PostgreSQL), with its tested semantics preserved and recoverable and no target incompatibility established — target diversity, not consumer repetition. No runtime consumer, repeatable package consumer, reusable consuming grammar, general converter, validator, or operational cross-substrate executor exists.</li>
+</ul>
+<p class="doc-body">For routing to specific depth artifacts, see Source-of-Truth Routing below. For full repo navigation, see <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/index.md" class="surface-text-link">docs/index.md</a>.</p>
+</div>
+<section class="doc-section">
+<h4 id="operator-assisted-still-image-production" class="doc-subsection-title">Operator-assisted still-image production</h4>
+<div class="doc-prose">
+<p class="doc-body">An operator used an agent to finish eight views of an apartment for review. A client chose a furnishing arrangement. That choice governed the views in which the furniture belonged and was visible. For each view, the brief identified the starting image, what could change and what had to survive. A choice recorded on one revision takes effect in later work when the operator carries it into the request that the next tool actually receives. An older prompt can still call for the earlier arrangement.</p>
+<p class="doc-body">For a local repair, the operator kept the chosen candidate as the starting image, recovered wall detail from the original photograph and used an image model to propose missing floor. The model returned a crop. A mask specified where the assembly code could take replacement pixels from each source. Comparing the result with the identified starting image checked whether protected pixels stayed exact. Inspecting the repaired edges and shadows at full size checked whether the repair looked convincing.</p>
+<p class="doc-body">For a change of camera angle, the target photograph supplied the viewpoint, room and light. The furnishing reference guided the appearance and placement of the seating. The model proposed newly visible surfaces, including the back of a sofa. Those details required interpretation. The operator placed the furniture on a prepared working image and checked protected pixels against that image on its own pixel grid. In a bedroom view, an existing furnished candidate and real garden detail from the original photograph supplied everything needed. That composite took no new model call.</p>
+<p class="doc-body">The review workspace held the instructions, versions, comparisons and feedback. The operator ran the image tools separately and retained the inputs, returned model material, mask and assembly code for the repair. Replaying that saved assembly on the same machine reproduced both the finished image and its comparison byte for byte. A fresh call to the model would be a new generation. Each finished view went back for its own review. The reviewer decides whether to accept that version for its intended use.</p>
+<p class="doc-body"><strong>Agent-assisted production</strong> names the broader work; <strong>agent-assisted finishing</strong> names work that develops an existing image into a revised version. The <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/deterministic-vs-agent-boundary.md" class="surface-text-link">deterministic and agent-assisted operations note</a> distinguishes repeatable execution from delegated production judgment and gives the working vocabulary. The <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/candidate-workspace-ux-contract.md" class="surface-text-link">candidate workspace contract</a> describes revision feedback, version-specific decisions and how the result’s target shot relates to the reference used to make it.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="current-architecture-shape" class="doc-section-title">Current Architecture Shape</h3>
+<div class="doc-prose">
+<p class="doc-body"><strong>Layers.</strong> Eight IA layers carry across the four worked-example modes. The layered IA is a normative hierarchy: each layer carries normative authority over downstream layers; the inheritance / override / combination / conflict behavior between layers is the normative-hierarchy mechanism the architecture implements (depth: <a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link">layered-reference-and-discretion-architecture-v1.md</a>). These eight span two different meanings of &quot;layer&quot; — five <strong>scope / inheritance layers</strong> (where content lives; how it inherits and overrides) and three <strong>runtime / process layers</strong> (stages in the generation-to-governance flow). The eight-layer count is preserved for continuity; the two meanings are labeled below and disambiguated in <a href="layer-disambiguation-note-v1.html" class="surface-text-link">layer-disambiguation-note-v1.md</a>.</p>
+<p class="doc-body"><em>Scope / inheritance layers (Axis B):</em></p>
+<ul class="read-list">
+<li class="doc-body"><strong>brand-system layer</strong> — currently unmodeled in IA; the brand platform and visual identity system deepenings concretize this as a real architectural gap; substantively narrowed by the brand-system carrier decision surface v2 (see Brand-System Layer Status below)</li>
+<li class="doc-body"><strong>category / product-class layer</strong> — signaled-only; not first-class; inheritance from brand-system is partial (lighting register plausibly inherits cross-category under shared brand-system aesthetic; environment composition and product-class proportions are category-local). A product classification can key a shot guide, the recurring set of images a product needs; that is deliverable shape, an output-obligation input, not this layer's held aesthetic carrier (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/shot-guides-fulfillment-and-asset-applications-v1.md" class="surface-text-link">shot guides, fulfillment and asset applications</a>)</li>
+<li class="doc-body"><strong>mode-specific layer</strong> — varies by mode</li>
+<li class="doc-body"><strong>packet layer</strong> — strongest current carrier</li>
+<li class="doc-body"><strong>slot layer</strong> — role-specific narrowing</li>
+</ul>
+<p class="doc-body"><em>Runtime / process layers (Axis D):</em></p>
+<ul class="read-list">
+<li class="doc-body"><strong>candidate generation layer</strong> — transient attachments</li>
+<li class="doc-body"><strong>curation seam</strong> — three acts, which may co-locate or separate:
+<ul class="read-list">
+<li class="doc-body"><strong>authorship-bearing discretion</strong> (where creative judgment actually happens; site varies by mode and packet; appears concentrated at the seam in SKU-mode evidence; surfaced upstream at prompt-authoring and prompt-remediation in campaign-mode evidence)</li>
+<li class="doc-body"><strong>selection</strong> (the adjudicative act: choosing the candidate judged truest to the intent under the governing standard — the decision)</li>
+<li class="doc-body"><strong>governance-bearing curation</strong> (artifact governance — the mechanism binding the accepted artifact to its claim, use, and answerability; output becomes governed asset; always at the seam. Its <strong>governance record</strong> — five-axis provenance + curator + <code class="doc-code">curation_pattern</code> — is the durable trace and stated basis, not the governance function itself)</li>
+<li class="doc-body">These may co-locate (SKU evidence appears to) or separate (campaign-mode evidence at PKT-CAMP-004 did)</li>
+</ul>
+</li>
+<li class="doc-body"><strong>governed asset layer</strong> — durable terminal output; carries <code class="doc-code">asset_attachment</code> self-contained writeback</li>
+</ul>
+<p class="doc-body"><strong>Definition-layer distinctions.</strong> <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/README.md" class="surface-text-link">asset-pipeline-ASK</a> is the commercial image-production instance of bounded generativity; the runtime layers above carry the tail of the function-order projection — a reading order across the bounded-generativity topology, not the topology itself — that the definition layer exists to keep distinct: <strong>creative intent</strong> (the aim) → the <strong>standards</strong> that envelope it (constraints, references, output role, decision owner) → <strong>creative discretion</strong> (the bounded, reviewable judgment exercised within the granted aperture and at selection to close it) → the <strong>aperture</strong> of permitted variance → <strong>generation / execution</strong> (fills the aperture with candidate variance) → <strong>selection</strong> (the adjudicative transition that chooses the candidate judged truest to the intent) → <strong>governance</strong> (artifact governance — the mechanism binding the accepted artifact; its <strong>governance record</strong> is the durable trace and stated basis). The correction this makes architectural: <strong>selection sits between generation and governance</strong> — selection is the adjudicative transition, distinct from both; the governance record is governance's durable trace, not the governance function itself, and not the selection. This names the distinctions the open questions above flag (&quot;where discretion enters,&quot; &quot;where approvals live&quot;); what remains open is which carrier holds each function, not whether the distinctions hold. Stated at doctrine altitude in <a href="creative-discretion-doctrine-v1.html" class="surface-text-link">creative-discretion-doctrine-v1.md</a>.</p>
+<p class="doc-body"><strong>Modes.</strong> Four worked-example modes, each with a mode-specific layer between category and packet (SKU-driven mode has none; brand campaign / editorial mode has two):</p>
+<ul class="read-list">
+<li class="doc-body">SKU-driven product imagery — no mode-specific layer; SKU is the anchor</li>
+<li class="doc-body">collection / merchandising — collection / grouping layer</li>
+<li class="doc-body">marketing / message-driven — message / offer / communication layer</li>
+<li class="doc-body">brand campaign / editorial — campaign concept layer + review-context / campaign-world coherence layer</li>
+</ul>
+<p class="doc-body"><strong>Carriers.</strong> Five carrier types observed: prose carriers; structural carriers; visual reference carriers; governance carriers; held candidates (paper-pressed but not earned). Carrier distribution varies by content category.</p>
+<p class="doc-body"><strong>Normative-force vocabulary.</strong> Six kinds of normative force articulate what kind of authority each piece of information carries: <strong>descriptive</strong> (what is true); <strong>directive</strong> (what should happen); <strong>constraint</strong> (what must not be violated); <strong>reference</strong> (what visually anchors interpretation); <strong>judgment</strong> (what was resolved by a human, operator, or agent); <strong>governance</strong> (what elevates output into governed asset identity). Depth: <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link">normative-force-and-durable-layer-pressure-v1.md</a>.</p>
+<p class="doc-body"><strong>Implementation entry surface.</strong> Brand discovery / digestion is the surface where brand-system input enters the layered IA before any tool implementation begins. All six brand-system input categories (photography / image style guide; asset library; brand platform; visual identity system; application guidelines; past campaigns) are at deepening depth. Modeled as a layered intake architecture and synthesized across the six categories. Depth: <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-layered-intake-architecture-v1.md" class="surface-text-link">brand-discovery-digestion-layered-intake-architecture-v1.md</a> + <a href="brand-system-input-cross-category-synthesis-v1.html" class="surface-text-link">brand-system-input-cross-category-synthesis-v1.md</a>.</p>
+<p class="doc-body"><strong>Fallback chain.</strong> When brand-system input is sparse, contradictory, or absent, the architecture falls back through an ordered six-layer chain: asset library → photography style guide → brand platform → intra-category recency / specificity → Phase 1 worked-example defaults → operator-marked inferred-not-stated. Operator judgment becomes load-bearing under stress; the architecture surfaces options at each conflict point but does not auto-resolve. For a shot guide, a worked-example default grid is a proposal and does not operate until adopted (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/shot-guides-fulfillment-and-asset-applications-v1.md" class="surface-text-link">shot guides, fulfillment and asset applications</a>).</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="evidence-depth" class="doc-section-title">Evidence Depth</h3>
+<div class="doc-prose">
+<p class="doc-body">What's been earned at the current plateau:</p>
+<p class="doc-body"><strong>Operationally grounded (full-flow generation → curation → governance).</strong> SKU-driven mode at PKT-SKU-007 / 009 / 010 (five-axis provenance + curator + <code class="doc-code">curation_pattern</code> + <code class="doc-code">asset_attachment</code> carry cleanly); collection / merchandising mode at PKT-COLL-001 (paper-strain composite-anchor mutation operationally deflated; prose discipline carried 1:N constituent enumeration cleanly); brand campaign / editorial mode at PKT-CAMP-004-KITCHEN_PREP at bounded depth (three slots; three <code class="doc-code">generated_assets</code> rows; all three curation events <code class="doc-code">confirmation-bearing</code>; upstream authorship-bearing work at LIFE_IN_USE prompt-authoring and OBJECT_VIGNETTE prompt-remediation; Phase D recommendation <code class="doc-code">refines</code> as bounded read, held for further pressure-testing); marketing / message-driven mode at PKT-MSG-HG-001 / SLOT-MSG-HG-001-HERO at bounded message-hero-slot depth in the integrated four-workflow base (in-base generation → candidate accumulation → authorship-bearing selection → governed <code class="doc-code">ASSET-MSG-HG-001-HERO-001</code>; no external import; the 2c proof — support slot held; full marketing mode not closed).</p>
+<p class="doc-body"><strong>Structurally proven; not full-flow operationally pressured.</strong> Marketing / message-driven mode's earlier PKT-MSG-001 probe (cycle 1, <code class="doc-code">findings-only</code>) — distinct from the PKT-MSG-HG-001 message-hero full-flow above; brand campaign / editorial mode at PKT-CAMP-001 (cycle 1 rerun) plus the Phase 1 Campaign-Driven D2C Home-Goods v1 base setup (95-field schema mirror in a separate base; cross-base + cross-brand evidence at bounded depth).</p>
+<p class="doc-body"><strong>Paper-pressed; not yet operationally tested.</strong> Cross-mode composite-anchor candidates; structured slot-message-element fields; selection-axis enum classification; reference-type tag; brand-platform first-class entity; brand-wide constants first-class entity (VIS-pressured); approval-state metadata; rejected-assets entity; articulation-state flag; derivation-basis field; fallback-chain-position annotation; worked-example-defaults carrier; contradiction-log entity; aspect-ratio-as-attribute; per-mode role-typical aesthetic constraints. None earned by operational pressure.</p>
+<p class="doc-body"><strong>Schema is mode-independent at structural level.</strong> The same packet-and-seam schema carried all four worked-example modes at first-pass depth, with full-flow operational depth varying per the rows above.</p>
+<p class="doc-body">The visual-as-fidelity-strategy claim from the apex aesthetic-layering pass holds operationally (SKU + collection) and is reciprocally established on paper by the Phase 2 visual-input pair (photography style guide articulates conventions; asset library demonstrates them; when they diverge, the library carries). The VIS deepening adds that brand-wide visual <em>constants</em> (logo, typography, color, grid) carry articulated structure of their own that the IA has no first-class carrier for.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="structured-form-and-consumers" class="doc-section-title">Structured Form and Consumers</h3>
+<div class="doc-prose">
+<p class="doc-body"><strong>Canonical structured form.</strong> The structured IA model v2 (<a href="structured-ia-model-v2.html" class="surface-text-link">structured-ia-model-v2.md</a>) carries the stable enumeration as a machine-readable YAML appendix (17 top-level keys) alongside prose for unresolved content. The YAML is bounded: held questions are encoded as markers, not as structural representations of question content; held schema candidates remain in prose. v2 supersedes v1 at the structured-form layer; <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v1.md" class="surface-text-link">v1</a> is preserved as predecessor structured form.</p>
+<p class="doc-body"><strong>Structured-consumer preflight.</strong> The preflight (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-v2-consumer-preflight-v1.md" class="surface-text-link">structured-ia-v2-consumer-preflight-v1.md</a>) reads v2 against seven candidate structured consumers (artifact grammar generator; validator / linting pass; Airtable base-plan generator; Python scaffold generator; DAM taxonomy generator; provenance / confidence checker; documentation / HTML map generator) at four depth bands (conceptual; semi-structured; structured; runtime / orchestration). v2 currently supports stable enumeration lookup, vocabulary lookup for translation surfaces, author-side reasoning support, documentation generation, weak linting against vocabulary, and held-question surfacing. v2 does not currently support runtime orchestration, field / entity placement, schema generation, validator rules with pass / fail semantics, carrier-shape instantiation, mode-complete implementation generation, cross-category dependency-graph traversal, or extraction-sequence behavior enforcement. v2 is sufficient for the artifact-grammar path at conceptual-consumer depth. Advancing v2 to a structured-consumer-bearing form (v3 absorption) is justified when an operational consumer demands a structural representation v2 currently leaves prose; no such consumer is currently live.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="portability--extractability" class="doc-section-title">Portability / Extractability</h3>
+<div class="doc-prose">
+<p class="doc-body">The headline target is a durable definition layer above changing tools and models. Two bounded legs now pressure whether that layer is expressible outside Airtable shape; they are complementary, not redos of each other.</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Data-shape extraction (SKU slice).</strong> <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/non-airtable-extraction-attempt-v1.md" class="surface-text-link">non-airtable-extraction-attempt-v1.md</a> extracted a representative SKU-driven slice into JSON Schema plus a minimal JSON instance. Finding: the relational data shape is portable; the interpretive / procedural layer (inheritance, override, the curation semantic split, held questions, the operator-judgment paths) is not yet portable. The extraction record classifies those paths as procedural, not data: further extraction could make their rules and procedures more portable, but the operator judgment they call for remains an act exercised in using them, not content that extraction can carry.</li>
+<li class="doc-body"><strong>Package extraction (proven 2c instance).</strong> <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/portable-package-extraction-2c-marketing-hero-v1.md" class="surface-text-link">portable-package-extraction-2c-marketing-hero-v1.md</a> re-expresses the proven 2c marketing-hero package — the one instance proven end to end in-base — outside Airtable as a hybrid prose walk + tool-agnostic YAML package-instance appendix, walked to instantiation-plan depth (a second substrate must <em>represent / preserve / support</em> named capabilities — conceptual, not entity design). The full creative intent → creative discretion → variance → selection → governance sequence reads without Airtable; the Airtable-shaped couplings (the attachment-id candidate→asset link, the candidate attachment-array, the Path-B capture copy) are surfaced and quarantined as substrate detail, not package content.</li>
+<li class="doc-body"><strong>Package instantiation (worked package store evidence).</strong> <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/tree/main/docs/worked-package-store-2c-marketing-hero" class="surface-text-link">docs/worked-package-store-2c-marketing-hero/</a> holds the proven 2c package as data in a file-bundle second substrate (no image bytes — references / filenames / empty hash slots), and a fresh-reader recovery test recovered the full creative intent → creative discretion → variance → selection → governance sequence from the store alone (8/8, PASS; evidence in the store's <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/worked-package-store-2c-marketing-hero/_recovery-test.md" class="surface-text-link"><code class="doc-code">_recovery-test.md</code></a>). This is the instantiation-evidence surface: the couplings the package extraction flagged are replaced by substrate-neutral keys (a synthetic phase-explicit candidate id; the selected-candidate → governed-asset link; generation settings held apart from prompt text), and the store's own mechanics are quarantined from package content. The claim stays narrow — one package, one second substrate, recovered from that store.</li>
+<li class="doc-body"><strong>Constructive instantiation in a materially different target (PostgreSQL).</strong> <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/postgresql-constructive-instantiation-and-recovery-evidence-boundary-v1.md" class="surface-text-link">postgresql-constructive-instantiation-and-recovery-evidence-boundary-v1.md</a> records one concrete relational representation of the same frozen package in PostgreSQL 17.11 — verified against the fixture, queried across twelve executed recovery surfaces, and recovered by one instruction-isolated assisted-reader pass. Earned: the tested source semantics were preserved and recoverable, and no target incompatibility was established. The representation carried package→slot containment and the AP lifecycle classification but <strong>not</strong> the inheritance rule that explains lawful slot-level narrowing — a representation-legibility limitation, not a package contradiction. This leg was an executor-authored prototype, <strong>not</strong> a repetition of the calibrated package-instantiation consumer on a second target.</li>
+</ul>
+<p class="doc-body"><strong>Claim boundary.</strong> Earned: the data shape is portable; one proven package instance is re-expressible outside Airtable and walkable to instantiation-plan depth; and that one package is now <strong>held in a second substrate</strong> (the file-bundle worked package store) and <strong>recovered from it</strong> by a fresh-reader recovery test — the first bounded portability evidence outside Airtable shape; and a <strong>materially different relational target</strong> has now also been exercised for that package, with tested semantics preserved and recoverable and no target incompatibility established. Not earned / not authorized: additional package stores by default; a repeatable package consumer or reusable package grammar (the relational run exercised target diversity, not consumer repetition); a runtime consumer that reads a package instance; a schema / validator / orchestrator / structured IA model v3; an all-mode system; image-byte storage; new generation proof.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="application-layer-outputs" class="doc-section-title">Application-Layer Outputs</h3>
+<div class="doc-prose">
+<p class="doc-body"><strong>One generated-output substrate currently has an artifact grammar.</strong> The implementation roadmap + system map hybrid grammar (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/implementation-roadmap-system-map-artifact-grammar-v1.md" class="surface-text-link">implementation-roadmap-system-map-artifact-grammar-v1.md</a>) fixes a ten-section skeleton, per-section content rules, source-to-section mapping from the brand-system input categories to artifact sections, repo-concept consumption map, translation rules from repo vocabulary to generated-artifact prose, provenance / confidence grammar (inline tag plus appendix table), system-map grammar, roadmap grammar, substrate-recommendation grammar, and application-consumer-distance guidance.</p>
+<p class="doc-body"><strong>One application-consumer pressure pass surfaces an architectural category.</strong> The pressure pass (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/artifact-grammar-consumer-pressure-v1.md" class="surface-text-link">artifact-grammar-consumer-pressure-v1.md</a>) reads the grammar back into the architecture at one-consumer depth and surfaces the <strong>conceptual-vs-vocabular split</strong> as a real architectural category: some repo content earns its keep as reasoning substrate but does not become consumer-facing vocabulary commitment. The pass sorts repo concepts into near-seam (cleanly consumed), conditional, downstream (post-generation), and indefinite-park (no foreseeable consumer at this grammar) buckets — observational guidance, not closure.</p>
+<p class="doc-body"><strong>Sibling substrates implied but not authored.</strong> Airtable base-plan grammar, Python scaffold grammar, DAM taxonomy grammar, operating-documentation grammar, hybrid grammars — each would be a separate application-layer artifact at the same depth as the implementation-roadmap-system-map grammar. None authorized.</p>
+<p class="doc-body"><strong>One intake output contract.</strong> The brand-intake artifact contract (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/brand-intake-artifact-contract-v1.md" class="surface-text-link">brand-intake-artifact-contract-v1.md</a>) names the authored outputs of brand intake (brand image system, image-production profile, production brief) as artifact roles mapped onto the existing architecture, not as layers, and keeps their content apart from evidence, authority and review presentation. It is a contract, not a generated-output grammar.</p>
+<p class="doc-body">Application sub-tree navigation: <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/README.md" class="surface-text-link">docs/application/README.md</a>.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="held-questions--parked-surfaces" class="doc-section-title">Held Questions / Parked Surfaces</h3>
+<div class="doc-prose">
+<p class="doc-body">Carried forward unresolved at this plateau. Three are treated as named structural concerns; the remaining held items are inventoried.</p>
+</div>
+<section class="doc-section">
+<h4 id="curation-premise-architectural-fork" class="doc-subsection-title">Curation-Premise Architectural Fork</h4>
+<div class="doc-prose">
+<p class="doc-body">The foundational premise that curation is the singular runtime creative-discretionary act and generation is mechanical was load-bearing across the architecture as previously stated. The PKT-CAMP-004 fork-resolver test bounded-pressured the premise (depth: <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md" class="surface-text-link">campaign-mode-fork-resolver-test-phase-d-findings-v1.md</a>): all three curation events were <code class="doc-code">confirmation-bearing</code>, and authorship-bearing work surfaced upstream at prompt-authoring and prompt-remediation. The bounded reading at PKT-CAMP-004 scope is <code class="doc-code">refines</code>: upstream authorship-bearing moments shape the candidate set; curation ratifies or rejects their output. <code class="doc-code">fragments</code> is preserved as a named falsification path.</p>
+<p class="doc-body">The substantive refinement is the <strong>curation semantic split</strong>: authorship-bearing discretion (variable site by mode and packet) is distinct from governance-bearing curation (always at the seam). The normative-force pass v1 articulates this as judgment-force-kind appearing at multiple sites of authorship-bearing form, with governance-force-kind always at the seam.</p>
+<p class="doc-body">Mode-weighted standing: SKU-driven and collection evidence continue to support curation as a strong authorship-bearing governance seam (authorship and governance appear to co-locate). Campaign-mode evidence (PKT-CAMP-004) showed the two senses separating. Marketing-mode and broader cross-brand / cross-category operational evidence remain unearned. The fork is not closed; the bounded <code class="doc-code">refines</code> read is held for further pressure-testing.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="brand-system-layer-status-named-structural-decision" class="doc-subsection-title">Brand-System Layer Status (Named Structural Decision)</h4>
+<div class="doc-prose">
+<p class="doc-body">The brand-system layer's unmodeled status is a named structural decision, not a deferred limitation. The brand platform and visual identity system deepenings pressured it from two angles: abstraction (positioning, voice, values, audience — almost entirely prose-carried with structural void) and concrete constants (logo, typography, color codes, grid — brand-wide articulated constants with no first-class IA home).</p>
+<p class="doc-body">The brand-system carrier decision surface v2 (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-carrier-decision-surface-v2.md" class="surface-text-link">brand-system-carrier-decision-surface-v2.md</a>) substantively narrows the decision. Of the surfaced zones:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Zone 1A</strong> (approved reference imagery) — structurally earned via the existing <code class="doc-code">reference_assets</code> + lookup chain + <code class="doc-code">asset_attachment</code> carriers (operationally tested across SKU + collection mode)</li>
+<li class="doc-body"><strong>Zone 1B</strong> (brand-wide constants beyond approved references: color codes, typeface assignments, logo files as URLs, grid systems) — structurally suggested but <strong>held</strong>; this is the residual brand-system-layer carrier question</li>
+<li class="doc-body"><strong>Zone 2</strong> (prose / operator-mediated translation for abstraction and articulated conventions) — deliberate prose at current depth, not a deferred decision</li>
+<li class="doc-body"><strong>Zones 3–6</strong> (per-touchpoint constraint representation; governed-output continuity reference elevation; temporal-state trace; intake-time judgment trace) — real held architectural questions but <strong>rerouted to adjacent architectural locations</strong> (packet/slot layer; governed-asset / reference-linkage layer; reference-asset lifecycle layer; intake / governance layer respectively) — not brand-system-layer carrier questions</li>
+</ul>
+<p class="doc-body">Hybrid is essentially already in operation at the brand-system layer (Zone 1A structural + Zone 2 prose). The residual structural decision has narrowed to whether to extend Zone 1's structural coverage to constants beyond approved references.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="scale-of-operation-held-question" class="doc-subsection-title">Scale-of-Operation Held Question</h4>
+<div class="doc-prose">
+<p class="doc-body">Scale beyond operator continuity is an architectural premise of the project per the grounding note's stated purpose (scalable production pipelines for commercial visual assets), not a strategic fork. The held question is what trace and layer structure makes that generalization legible — not whether scale matters. Scale legibility is a test criterion applied per layer and per discretion site.</p>
+<p class="doc-body">At current evidence depth, prose discipline carries the intake-time judgment trace under one-operator continuous-context scale: operator continuity provides the bridge that structural carriers would otherwise have to provide. The same operator-continuity-vs-structural-trace pattern may apply at curation seam, at packet authorship, and at any judgment site where operator continuity has been the load-bearing carrier.</p>
+<p class="doc-body">Post-milestone-10, operational pressure on this question accumulated through three architecturally-distinct seams — intake-time judgment trace; intake-time reference rationale; reuse-time governed-output governance. Each produced a design-surface → operational-pressure → high-reconstruction-success → carrier-shape <strong>sharpened-not-closed</strong> pattern at one-reader / one-substrate / mocked-shape depth. <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-11-zone-6-option-f-carrier-shape-plateau.md" class="surface-text-link">Milestone 11</a> absorbed the first axis; <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-12-post-milestone-11-multi-axis-carrier-pattern-plateau.md" class="surface-text-link">milestone 12</a> absorbed the multi-axis recurrence as the plateau finding. Specific carrier-shape constraint vocabularies, per-test sub-aggregate findings, and reader-judgment signals live in the milestone markers and the source artifacts each PR shipped.</p>
+<p class="doc-body">Posture: named, not resolved. No carrier shape, schema, structured IA v3, validator, or orchestration is earned by any axis. The conceptual learning (what kinds of trace, rationale, and governance carriers matter under various pressure shapes) is carried forward at conceptual depth; specific carrier-shape labels remain author-side.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="inventory" class="doc-subsection-title">Inventory</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Apex Named Limitations</strong> (three; depth: <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link">architecture-apex-definition-layer-v1.md</a>) — (#1) specific aesthetic-carrier schema for brand-system, mode / category, or product-class — sharpened by brand-system carrier decision surface v2's narrowing; (#2) precedence rule for inheritance and override — implicit-additive Model A holds where tested but no formal precedence rule earned; (#3) cross-base / cross-category / cross-brand pressure plus marketing-mode and campaign-mode operational evidence at full-flow depth — partially earned; remaining gaps named.</li>
+<li class="doc-body"><strong>Composite-anchor structure.</strong> Operationally deflated for collection mode; held for marketing and campaign modes; the unified <code class="doc-code">composite_anchor</code> polymorphic-entity question is unearned across the three non-SKU modes.</li>
+<li class="doc-body"><strong>Inferred-not-stated structural representation.</strong> Currently a prose discipline; paper-pressed structural-carrier candidates (<code class="doc-code">derivation_basis</code> field; <code class="doc-code">articulation_state</code> flag) not earned.</li>
+<li class="doc-body"><strong>Fallback-chain-position structural representation.</strong> Chain order encoded in structured IA model v2 YAML; chain semantics carried in prose; structural representation of operator-resolved chain position paper-pressed but not earned.</li>
+<li class="doc-body"><strong>Operator-judgment representation.</strong> Procedural content; not data; not modeled in the structured form. Carried in prose throughout Phase 1 + Phase 2 work.</li>
+<li class="doc-body"><strong>Validator integration.</strong> v2's YAML appendix could derive Pydantic models when an operational consumer surfaces the need; not earned by current pressure. The structured-consumer preflight names the threshold.</li>
+<li class="doc-body"><strong>Phase 3 demonstration.</strong> All-four-workflow Airtable demonstration after the IA model is understood; held per the redirection's three-phase plan.</li>
+</ul>
+<p class="doc-body">These boundaries are load-bearing. Any reading of the current architecture that elides them mis-reads it.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="source-of-truth-routing" class="doc-section-title">Source-of-Truth Routing</h3>
+<div class="doc-prose">
+<p class="doc-body">Entry points to depth. Full repo navigation lives in <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/index.md" class="surface-text-link">docs/index.md</a>; this list is the focused entry-point set.</p>
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/index.md" class="surface-text-link">docs/index.md</a> — full navigation across all repo artifacts</li>
+<li class="doc-body"><a href="../diagrams/index.html" class="surface-text-link">docs/diagrams/index.html</a> — <strong>diagram gallery</strong>: the orientation entrance to the repo's illustrative diagrams. asset-pipeline-ASK is represented through several <strong>orthogonal views of different objects</strong> — the <strong>governed visual-payload information architecture</strong> it develops (principal payload views: ontology / Axis A and the visual payload architecture; supporting orthogonal view: inheritance / Axis B; runtime / Axis D in prose + lifecycle artifacts, no dedicated axis diagram at present; Axis C, shared versus variable, historical / superseded, no live diagram), the <strong>generative-governance system model</strong> it instantiates (the bounded-generativity topology), the <strong>project / repository information architecture</strong> that carries the work (the architecture tree), and the current <strong>architecture state</strong> (the interactive IA state spine). No single diagram is the master picture; the gallery groups the figures by the object each represents, and each card says what its view shows. Orientation aid — not another architecture model; the prose docs it points to are authoritative</li>
+<li class="doc-body"><a href="../diagrams/asset-pipeline-ASK_architecture-tree.html" class="surface-text-link">docs/diagrams/asset-pipeline-ASK_architecture-tree.html</a> — visual architecture tree at orientation depth; refreshed through milestone-triggered diagram-surface passes and may lag a newly landed plateau marker; the prose docs are authoritative if the two diverge</li>
+<li class="doc-body"><a href="../diagrams/interactive/asset-pipeline-ASK_ia-state-spine.html" class="surface-text-link">docs/diagrams/interactive/asset-pipeline-ASK_ia-state-spine.html</a> — interactive maturity / evidence <strong>state</strong> surface (the static diagrams assert no state); orientation aid only, the prose docs (this Evidence Depth section especially) are authoritative if the two diverge</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-16-postgresql-second-target-evidence-plateau.md" class="surface-text-link">docs/milestones/milestone-16-...</a> — <strong>latest evidence plateau</strong>; a materially different relational target (PostgreSQL) has been exercised for one package — tested semantics preserved and recoverable, no target incompatibility established; target diversity, not consumer repetition; earns no repeatable package consumer, consuming grammar, converter, schema, validator, runtime, general PostgreSQL compatibility, or all-package portability</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/postgresql-constructive-instantiation-and-recovery-evidence-boundary-v1.md" class="surface-text-link">docs/postgresql-constructive-instantiation-and-recovery-evidence-boundary-v1.md</a> — the accepted evidence boundary milestone 16 absorbs; the exact earned claim, the nine durable findings, and the assisted-recovery context limitations</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-15-resolution-calculus-and-instantiation-consumer-evidence-plateau.md" class="surface-text-link">docs/milestones/milestone-15-...</a> — prior plateau marker; absorbs two bounded evidence boundaries — the slot-resolution calculus determinate at tested A1 depth, and one package-instantiation planning consumer calibrated on one known-achievable filesystem target; earns no consuming grammar, general converter, repeatable consumer, schema, validator, or runtime</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-14-portability-frontier-separation.md" class="surface-text-link">docs/milestones/milestone-14-...</a> — <strong>governing architecture posture</strong> (prior plateau marker); the portability frontier separates into recovery (earned) + auditability (carrier-class) + consumability (the current application grammar is the wrong consumer for a package instance, 10/10 category-mismatch); redirects to the open question <em>what consumes a package, and is one needed</em>; down-ranks visual-payload work as premature; package-shaped consumer design unauthorized</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-13-portability-evidence-plateau.md" class="surface-text-link">docs/milestones/milestone-13-...</a> — prior plateau marker; the 2c in-base transition event + the portability evidence arc (data-shape extraction, package extraction, worked package store + recovery) + Phase 3 translation / portability / instantiation as the active frontier</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-12-post-milestone-11-multi-axis-carrier-pattern-plateau.md" class="surface-text-link">docs/milestones/milestone-12-...</a> — prior plateau marker; absorbs the multi-axis recurrence finding and the post-milestone-9 carrier-shape arc at plateau depth</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-11-zone-6-option-f-carrier-shape-plateau.md" class="surface-text-link">docs/milestones/milestone-11-...</a> — prior plateau marker (Zone 6 / intake-time judgment trace carrier shape arc)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-10-phase-2-six-category-synthesis-plateau.md" class="surface-text-link">docs/milestones/milestone-10-...</a> — Phase 2 six-category brand-system input synthesis plateau</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md" class="surface-text-link">docs/milestones/milestone-9-...</a>, <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-8-phase-2-structured-model-plateau.md" class="surface-text-link">milestone-8</a>, <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-7-v1-sweep-closure-plateau.md" class="surface-text-link">milestone-7</a> — earlier plateau markers</li>
+<li class="doc-body"><a href="structured-ia-model-v2.html" class="surface-text-link">docs/structured-ia-model-v2.md</a> — canonical machine-readable structured enumeration (17-key YAML appendix)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-v2-consumer-preflight-v1.md" class="surface-text-link">docs/structured-ia-v2-consumer-preflight-v1.md</a> — structured-consumer preflight; what v2 supports, does not support, threshold for v3 absorption</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/non-airtable-extraction-attempt-v1.md" class="surface-text-link">docs/non-airtable-extraction-attempt-v1.md</a> — portability leg 1: SKU-slice / JSON-Schema data-shape extraction; data shape portable, interpretive layer not yet</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/portable-package-extraction-2c-marketing-hero-v1.md" class="surface-text-link">docs/portable-package-extraction-2c-marketing-hero-v1.md</a> — portability leg 2: proven 2c package instance re-expressed as prose walk + tool-agnostic YAML instance, walked to instantiation-plan depth</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/tree/main/docs/worked-package-store-2c-marketing-hero" class="surface-text-link">docs/worked-package-store-2c-marketing-hero/</a> — portability leg 3 (instantiation evidence): the proven 2c package held in a file-bundle second substrate and recovered from the store alone (fresh-reader recovery test in <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/worked-package-store-2c-marketing-hero/_recovery-test.md" class="surface-text-link"><code class="doc-code">_recovery-test.md</code></a>, 8/8 PASS)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-front-door-compression-brief-v1.md" class="surface-text-link">docs/architecture-front-door-compression-brief-v1.md</a> — the brief this file's compression executes</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link">docs/architecture-apex-definition-layer-v1.md</a> — v1 apex definition-layer artifact; three Named Limitations carried forward</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md" class="surface-text-link">docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md</a> — bounded <code class="doc-code">refines</code> reading at PKT-CAMP-004 scope; depth for the curation-premise fork and the curation semantic split</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link">docs/normative-force-and-durable-layer-pressure-v1.md</a> — six-kind normative-force vocabulary</li>
+<li class="doc-body"><a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link">docs/layered-reference-and-discretion-architecture-v1.md</a> — nine-fold reference-function taxonomy; normative-hierarchy framing; nine-site discretion decomposition</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-carrier-decision-surface-v2.md" class="surface-text-link">docs/brand-system-carrier-decision-surface-v2.md</a> — current brand-system carrier decision surface; zone-by-zone narrowing</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-layered-intake-architecture-v1.md" class="surface-text-link">docs/brand-discovery-digestion-layered-intake-architecture-v1.md</a> — layered intake architecture; seven-stage extraction sequence; operator-authored vs inferred-not-stated distinction</li>
+<li class="doc-body"><a href="brand-system-input-cross-category-synthesis-v1.html" class="surface-text-link">docs/brand-system-input-cross-category-synthesis-v1.md</a> — six-category synthesis; nine-relation cross-category vocabulary</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-intake-judgment-trace-dry-run-v1.md" class="surface-text-link">docs/brand-intake-judgment-trace-dry-run-v1.md</a> — sparse-articulation walk that surfaced the Scale-of-Operation Held Question</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/README.md" class="surface-text-link">docs/application/README.md</a> — application sub-tree map</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/implementation-roadmap-system-map-artifact-grammar-v1.md" class="surface-text-link">docs/application/implementation-roadmap-system-map-artifact-grammar-v1.md</a> — first generated-output artifact grammar</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/artifact-grammar-consumer-pressure-v1.md" class="surface-text-link">docs/application/artifact-grammar-consumer-pressure-v1.md</a> — application-consumer pressure pass; conceptual-vs-vocabular split</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/AGENTS.md" class="surface-text-link">AGENTS.md</a> — operating model and agent-agnostic workflow rules</li>
+</ul>
+<p class="doc-body">Predecessor artifacts at content depth (Phase 1 mode sketches, Phase 2 input-category deepenings, brand-system hybrid carrier decision surface v1, structured IA model v1, the post-milestone-9 carrier-shape arc source artifacts, the cross-mode probe series, the operational findings chain) are routed via <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/index.md" class="surface-text-link">docs/index.md</a> and the milestone markers above.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-remains-out-of-scope" class="doc-section-title">What Remains Out of Scope</h3>
+<div class="doc-prose">
+<p class="doc-body">This file does not do the following:</p>
+<ul class="read-list">
+<li class="doc-body">PR-by-PR chronology. The full chronological absorption of post-milestone-9 carrier-shape work lives in milestone 11, milestone 12, and the source artifacts each PR shipped — not here.</li>
+<li class="doc-body">Candidate-next-pressure-surface enumeration. Per the milestone-12 plateau marker's posture, subsequent pressure is a fresh strategic decision against the current state, not a pre-committed queue.</li>
+<li class="doc-body">Held-candidate adjudication. The held inventory above is at orientation depth; no adjudication map is authorized.</li>
+<li class="doc-body">Schema / validator / orchestration commitment. The structured-consumer preflight names the threshold; no commitment is made here.</li>
+<li class="doc-body">Application substrate implementation. Generated-output artifact grammars exist at planning depth; substrate builds are not authorized here.</li>
+<li class="doc-body">Additional package stores, package grammar, and runtime consumer. One second substrate (the file-bundle worked package store) has been instantiated and recovered; building <em>further</em> package stores by default, authoring a reusable package grammar, or wiring a runtime consumer that reads a package instance is not authorized here.</li>
+<li class="doc-body">Operator-side source-of-intent. Grounding-note content remains operator-side per the grounding-note's externality discipline; this file does not reproduce it.</li>
+<li class="doc-body">Mode-specific content per layer. Lives in the Phase 1 mode sketches; this file does not duplicate them.</li>
+<li class="doc-body">Per-input-category mapping. Lives in the Phase 2 deepenings; this file does not duplicate them.</li>
+<li class="doc-body">Per-packet operational findings. Live in the corresponding finding artifacts.</li>
+</ul>
+<p class="doc-body">This file is current as of <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-16-postgresql-second-target-evidence-plateau.md" class="surface-text-link">milestone 16</a> (latest evidence plateau); <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-14-portability-frontier-separation.md" class="surface-text-link">milestone 14</a>'s portability-frontier separation remains the governing architecture posture. It will need revision when the next architectural plateau is reached, when one of the held questions earns resolution beyond bounded scope, or when an authorized next-pressure surface lands content that materially shifts the current state.</p>
+</div>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../architecture.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li data-surface-nav-current></li>
+      <li><a href="method.html">method</a></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li><a href="structured-ia-model-v2.html">structured IA model v2</a></li>
+      <li><a href="layered-reference-and-discretion-architecture-v1.html">layered reference and discretion architecture</a></li>
+      <li><a href="brand-system-input-cross-category-synthesis-v1.html">brand-system input: cross-category synthesis</a></li>
+      <li><a href="ia-layered-content-sketch-sku-driven-mode-v1.html">IA layered content sketch: SKU-driven mode</a></li>
+      <li><a href="layer-disambiguation-note-v1.html">layer disambiguation note</a></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li><a href="visual-payload-architecture-v2.html">visual payload architecture v2</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../architecture.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

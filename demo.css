@@ -1,0 +1,76 @@
+/* Historical wrapper. The source edition, article styles and diagram exports remain pinned. */
+.edition-note {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  align-items: baseline;
+  margin-top: var(--space-4);
+  font: 400 var(--fs-caption)/1.45 var(--font-mono);
+  color: var(--fg-1);
+}
+.edition-note .surface-badge { margin: 0; }
+.edition-note a { color: inherit; text-underline-offset: .22em; }
+.edition-note a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.edition-note .surface-badge, .edition-note a, .edition-note time { white-space: nowrap; }
+.edition-viewer { display: flex; flex-direction: column; }
+.edition-viewer > .shell { position: relative; flex: 1 1 auto; min-height: 0; }
+.edition-viewer > .edition-note {
+  flex: none;
+  margin: 0;
+  padding: .45rem 1rem;
+  font-size: 12px;
+  border-bottom: 1px solid var(--line-soft, var(--fg-3));
+}
+/* The six viewers use tokens without loading the shell. Match its badge convention. */
+.edition-viewer .surface-badge {
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-wide);
+  color: var(--ask-emphasis-magenta, var(--fg-1));
+}
+.edition-viewer .surface-badge::before { content: "/// "; }
+@supports (content: "a" / "b") {
+  .edition-viewer .surface-badge::before { content: "/// " / ""; }
+}
+@media (max-width: 620px), (max-height: 450px) {
+  .edition-viewer > .edition-note {
+    justify-content: space-between;
+    gap: .15rem .4rem;
+    padding: .35rem .65rem;
+    font-size: 11px;
+  }
+  .edition-viewer .edition-caption { display: none; }
+}
+@media (max-width: 352px) {
+  .edition-viewer > .edition-note { font-size: 10px; padding-inline: .35rem; }
+}
+/* The spine's original single-row bar can force a 384px minimum. Keep its
+   mark, stamp and title within the archived view, outside the exported figure. */
+.edition-viewer > .shell {
+  min-width: 0;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (max-width: 960px) {
+  .spine-edition .shell > .bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas: "mark stamp" "title title";
+    align-items: start;
+    gap: 8px 12px;
+    padding: 12px 16px;
+  }
+  .spine-edition .bar .mark { grid-area: mark; min-width: 0; overflow-wrap: break-word; }
+  .spine-edition .bar .stamp { grid-area: stamp; }
+  .spine-edition .bar .title-block { grid-area: title; min-width: 0; }
+  .spine-edition .bar .spacer { display: none; }
+}
+@media (max-width: 960px) and (max-height: 520px) {
+  .spine-edition .shell > .bar { padding-block: 6px; row-gap: 4px; }
+  .spine-edition .bar .stamp { display: flex; gap: 12px; }
+}
+@media (max-width: 449px) {
+  .spine-edition .shell > .bar { padding-inline: 10px; column-gap: 8px; }
+  .spine-edition .bar .mark .sep { padding-right: 0; }
+  .spine-edition .bar .mark .sep::after { content: "\A"; white-space: pre; }
+}

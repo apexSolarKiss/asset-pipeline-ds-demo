@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // layered reference and discretion architecture</title>
+<meta name="description" content="Layered Reference and Discretion Architecture v1">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/layered-reference-and-discretion-architecture-v1.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // layered reference and discretion architecture">
+<meta property="og:description" content="Layered Reference and Discretion Architecture v1">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/layered-reference-and-discretion-architecture-v1.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // layered reference and discretion architecture">
+<meta name="twitter:description" content="Layered Reference and Discretion Architecture v1">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/layered-reference-and-discretion-architecture-v1.md">
+<meta name="source-sha256" content="4448a17193e4a08582ceefa79c44d54866d258241dc1099786e4ba16694f64c0">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">layered reference and discretion architecture</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="layered-reference-and-discretion-architecture-v1" class="doc-title">Layered Reference and Discretion Architecture v1</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>layered-reference-and-discretion-architecture-v1.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">69027 B &middot;</span> <span class="doc-meta-item">source sha256 4448a17193e4</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/layered-reference-and-discretion-architecture-v1.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../layered-reference-and-discretion-architecture-v1.md">raw .md</a></div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#posture">Posture</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-this-artifact-attempts">What This Artifact Attempts</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#scale-legibility-as-test-criterion">Scale Legibility as Test Criterion</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#reference-function-taxonomy">Reference-Function Taxonomy</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#brand-system-reference">Brand-system reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#category--product-class-reference">Category / product-class reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#collection--family-coherence-reference">Collection / family-coherence reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#campaign-world-reference">Campaign-world reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#marketingmessage-reference">Marketing/message reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#product-truth-image">Product-truth image</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#slot-level-composition--crop--role-reference">Slot-level composition / crop / role reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#negative--avoid-reference">Negative / avoid reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#governed-output-continuity-reference">Governed-output continuity reference</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#reference-function-matrix">Reference-function matrix</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#normative-hierarchy">Normative Hierarchy</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#layers-abbreviated">Layers, abbreviated</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#what-is-shared-upstream">What is shared upstream</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#what-is-specific-downstream">What is specific downstream</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#how-references-inherit-override-combine">How references inherit, override, combine</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#conflict-cases-the-architecture-handles-by-interpretation">Conflict cases the architecture handles by interpretation</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#what-this-implies-named">What this implies, named</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#four-mode-application">Four-Mode Application</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#creative-discretion-decomposition">Creative-Discretion Decomposition</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#sites">Sites</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#trace-gap-per-site">Trace gap per site</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#what-this-clarifies">What this clarifies</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#scale-legibility-tests-across-discretion-sites">Scale-legibility tests across discretion sites</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#carrier-grammar-after-the-creative-discretion-doctrine">Carrier grammar after the creative-discretion doctrine</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#cross-cuts-dining-vs-bedroom-conceptual-pressure">Cross-Cuts: Dining-vs-Bedroom Conceptual Pressure</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#earned-vs-held">Earned vs Held</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#self-superseding-clause">Self-Superseding Clause</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#anchor-documents">Anchor Documents</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#architectural-framing-this-artifact-reads-against">Architectural framing this artifact reads against</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#phase-1-mode-sketches--synthesis">Phase 1 mode sketches + synthesis</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#phase-2-deepenings--fallback-pressure">Phase 2 deepenings + fallback pressure</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#post-milestone-9-pressure-sequence">Post-milestone-9 pressure sequence</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#operational-evidence-the-model-pressures-against">Operational evidence the model pressures against</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#plateau-markers">Plateau markers</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#workflow-framing">Workflow framing</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="posture" class="doc-section-title">Posture</h3>
+<div class="doc-prose">
+<pre class="doc-pre">architecture attempt
+conceptual IA work
+not Airtable
+not schema mutation
+not validator integration
+not prompt engineering
+not milestone
+not final doctrine
+self-superseding when a later structured model or operational test absorbs it</pre>
+<p class="doc-body">This artifact attempts the layered architecture of references, normative constraints, and creative discretion across the four worked-example workflow modes — the project's articulation of scalable production pipelines for commercial visual assets. It is a model attempt, not a planning document, not a probe, and not an adjudication. Permission to be wrong is part of the method; the standard the artifact answers to is whether the model survives the concrete cases it is pressured against, where it labels cleanly, where it strains, and where it falls back to prose or procedure.</p>
+<p class="doc-body">The artifact does not re-derive the layered IA shape; that lives in <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-apex-definition-layer-v1.md</code></a>, the four Phase 1 mode sketches, the cross-mode synthesis (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-cross-mode-synthesis-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-cross-mode-synthesis-v1.md</code></a>), the structured IA model v1 (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v1.md" class="surface-text-link"><code class="doc-code">docs/structured-ia-model-v1.md</code></a>), and the normative-force pass v1 (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a>). It reads above those and applies them to the question the IA layered-content redirection (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-redirection-note-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-redirection-note-v1.md</code></a>) named as the project's center.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-this-artifact-attempts" class="doc-section-title">What This Artifact Attempts</h3>
+<div class="doc-prose">
+<p class="doc-body">Scale beyond operator continuity is treated here as an architectural premise of the project, not a strategic fork. The relevant question is not whether the architecture must generalize beyond the authoring operator; the question is what trace and layer structure makes that generalization legible. The reference-function taxonomy, the normative hierarchy, and the discretion-site decomposition below are the conceptual surfaces on which that legibility is built.</p>
+<p class="doc-body">Three convergent questions the architecture is currently circling rather than modeling head-on:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>References are talked about as one category, but they do not have one function.</strong> Brand-system reference, category reference, slot composition reference, product-truth image, and negative reference all carry different normative load and operate at different layers. The architecture currently distinguishes descriptive-reference from directive-reference (per the normative-force pass v1) and separates <code class="doc-code">product_image</code> from <code class="doc-code">reference_assets</code> by table and field name. Below that distinction, function is implicit.</li>
+<li class="doc-body"><strong>Creative discretion is currently articulated through one premise (curation as the singular runtime creative-discretionary act) that milestone 9 named as substantively refined.</strong> The curation semantic split — authorship-bearing discretion at variable sites, governance-bearing curation always at the seam — opens space for naming where discretion <em>actually</em> enters across the architecture. The post-milestone-9 framing names the split; it does not yet decompose the sites.</li>
+<li class="doc-body"><strong>Layered inheritance is talked about as if every brand carries the same kind of content downstream, but real brand systems carry stack — brand platform, visual identity system, photography style guide, asset library, application guidelines, past campaigns — at different layer specificities that map asymmetrically onto the IA.</strong> The architecture acknowledges this asymmetry (Phase 2 deepenings; the brand-system layer named as unresolved structural decision); it has not yet attempted the layered-content model the asymmetry implies.</li>
+</ul>
+<p class="doc-body">The artifact answers the question the project asked when it redirected: what kinds of information, constraints, references, and creative-discretion decisions go into each type of image; what is shared upstream at brand / category / product-class / collection / campaign / message levels; what is specific downstream at packet / slot levels; how visual references inherit, override, and combine; how brand-level aesthetic anchors differ from category environmental references, collection coherence references, campaign-world references, product-truth references, and slot-specific composition references; and how this differs across the four workflow modes.</p>
+<p class="doc-body">The artifact pressures the model against concrete cases from existing repo evidence (PKT-SKU-009; PKT-COLL-001; PKT-CAMP-004; PKT-MSG-001) plus a conceptual cross-category contrast (dining-room vs bedroom) chosen because it pressures category-layer reference inheritance the repo's same-category operational evidence has not pressured.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="scale-legibility-as-test-criterion" class="doc-section-title">Scale Legibility as Test Criterion</h3>
+<div class="doc-prose">
+<p class="doc-body">Throughout the sections below, one test runs alongside the model: <strong>could a non-author operator reconstruct why a given reference, constraint, or discretion point applies at the layer it does, from the architecture alone?</strong> Where the answer is yes, the architecture carries operator-independent legibility. Where the answer is no, the architecture currently carries operator-continuous legibility — the reasoning is reconstructable only if the operator who made it remains in context.</p>
+<p class="doc-body">This is not a separate scale-fork question. It is the basic legibility test any layered normative architecture must pass for the layering to be load-bearing. The criterion is applied per layer, per reference type, and per discretion site; missing trace is named where it surfaces; no schema is proposed.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="reference-function-taxonomy" class="doc-section-title">Reference-Function Taxonomy</h3>
+<div class="doc-prose">
+<p class="doc-body">References are not a single class. The architecture has at least nine reference functions, distinguished by what they carry, what they constrain, where they live in the layered model, whether they inherit or are local, and what they must not be confused with.</p>
+<p class="doc-body"><strong>A visual carrier does not bring its function with it.</strong> A reference's function is assigned under the source of intent — by scope and role — not read off the image: the same image can be product-truth evidence, a directional / scene anchor, a mood anchor, a prohibition example, a continuity reference, or non-governing inspiration depending on the package. Raw visual ingestion is therefore under-determined until role-bound; the architecture's job is to say what each carrier is <em>for</em> and what it does <strong>not</strong> govern. (This is the deeper-IA form of the assigned-reference-role point the discretion doctrine and VPA state compactly.)</p>
+<p class="doc-body">The taxonomy treats reference-function as a conceptual cut. Carrier representation (where each function currently lives in Airtable structure or prose; where structural carriers exist vs do not) belongs to the structured IA model v1 and the carrier-status matrix in the cross-mode synthesis. This artifact reads above carrier; it asks what each reference function <em>does</em> in the architecture.</p>
+</div>
+<section class="doc-section">
+<h4 id="brand-system-reference" class="doc-subsection-title">Brand-system reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> The brand-as-a-whole visual logic: lighting register, tonal register, material rendering posture, color and finish behavior, photography conventions, applied imagery from the brand's asset library, the visual identity system's stable constants (logo, typography, color codes, grid systems). Per the Phase 2 deepenings, brand-system reference content is hybrid in shape — articulated conventions plus demonstrated evidence plus brand-wide constants.</li>
+<li class="doc-body"><strong>Constrains.</strong> Every downstream layer's aesthetic interpretation. A category, collection, campaign-world, or slot reference that diverges from brand-system reference must justify its divergence; absent justification, brand-system reference is the default normative anchor.</li>
+<li class="doc-body"><strong>Where it lives.</strong> Currently <em>outside</em> the architecture as a first-class carrier. The brand-system layer is named as unresolved structural decision in milestone 9 and <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a>; three live shapes (first-class throughout / terminal operator-mediated / hybrid) remain unresolved. In current prototype work, brand-system reference content is supplied operator-side via the grounding-note prototype-aesthetic instances and the brand-system reference imagery linked through the existing <code class="doc-code">reference_assets</code> lookup chain.</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Inherited downstream by every category, collection, campaign, message, packet, and slot under the brand. Inheritance is implicit-additive (Apex Named Limitation #2); no formal precedence rule for overriding brand-system content is earned.</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> A specific prototype-aesthetic instance (LMCM; Warm Restraint). The instance is <em>one</em> brand-system reference set among many possible; the brand-system layer is the <em>position</em> in the architecture that holds whichever instance applies. Conflating instance with layer collapses the template's aesthetic-agnostic stance.</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator can identify <em>that</em> brand-system reference content shapes downstream interpretation by reading the lookup chain, but cannot reconstruct the brand-system aesthetic logic from the architecture alone — the logic lives in operator-side grounding-note instances or downstream prose. The legibility gap is real and is the Phase 2 deepenings' surface.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="category--product-class-reference" class="doc-subsection-title">Category / product-class reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> The category-as-class visual logic: what <em>furniture</em> looks like distinct from <em>apparel</em>; what a <em>dining environment</em> looks like distinct from a <em>bedroom environment</em>; what a <em>chair</em> looks like as a product class distinct from a <em>bench</em> or <em>lamp</em> — at the level of category-typical proportions, surface treatments, environmental conventions, and role-typical slot patterns (HERO / PROFILE / DETAIL appropriate to furniture vs different role patterns for apparel or food).</li>
+<li class="doc-body"><strong>Constrains.</strong> Slot-role conventions; category-typical composition expectations; what counts as supporting context for the category.</li>
+<li class="doc-body"><strong>Where it lives.</strong> Currently signaled-only across all four worked-example modes; no first-class carrier. Category is carried by worked-example naming convention and by per-SKU descriptive fields; product-class is carried per-SKU via <code class="doc-code">material_notes</code> / <code class="doc-code">finish_notes</code> / <code class="doc-code">identifying_details</code>. The Phase 1 base-setup change summary for the campaign-mode D2C Home-Goods base surfaced the first operational pressure point on category/product-class enum representation (held, not resolved).</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Partially inherited from brand-system; partially category-specific. The dining-vs-bedroom contrast clarifies the partial inheritance:
+<ul class="read-list">
+<li class="doc-body">A brand's <em>lighting register</em> (e.g., low-direct-sun warmth around 4500–5500K with soft diffuse shadows) plausibly inherits cross-category — the same lighting logic applies to a dining scene and a bedroom scene under the same brand-system reference.</li>
+<li class="doc-body">A brand's <em>environmental composition</em> does <em>not</em> inherit cross-category in the same way — a dining room is table-centric (subject is around the table, supporting context is wall art / pendant light / dining-chair arrangement) and a bedroom is bed-centric (subject is around the bed, supporting context is bedside table / lamp / textile layering). The supporting-context conventions are category-specific even when the brand-system aesthetic stays constant.</li>
+<li class="doc-body">A brand's <em>product-class proportions</em> are category-specific from the start (a sofa's silhouette has nothing to inherit from a duvet's silhouette).</li>
+</ul>
+</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Brand-system reference (which spans categories) or collection / campaign-world / packet-level reference (which are downstream of category). Category reference is the <em>intermediate</em> layer where some content inherits from brand-system and some content is category-local.</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator cannot currently reconstruct the partial-inheritance behavior from the architecture alone — the SKU-driven, collection-mode, and marketing-mode evidence all operate in furniture; the campaign-mode D2C Home-Goods base setup surfaced the enum mismatch but was not operationalized. The dining-vs-bedroom contrast is a paper pressure here, not earned evidence.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="collection--family-coherence-reference" class="doc-subsection-title">Collection / family-coherence reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> What makes a set of related SKUs hang together as one collection: shared studio world, shared tonal register, shared lighting direction, shared compositional logic across the constituents. In PKT-COLL-001's calm living-room grouping (chair + side table + lamp + bench), family coherence was carried by all three governed assets sharing studio world, chair fidelity, tonal register, and lighting direction even though spatial arrangement was independently generated per slot.</li>
+<li class="doc-body"><strong>Constrains.</strong> Cross-slot consistency within a collection packet; what &quot;the same family&quot; means for the set; what cross-axis tradeoffs at curation can compromise vs cannot (per PKT-COLL-001's lead-product lighting vs family coherence vs framing cleanliness vs exclusion fidelity).</li>
+<li class="doc-body"><strong>Where it lives.</strong> Currently prose-carried at the packet and slot layers (per the operational deflation of <code class="doc-code">grouping_archetype</code> + <code class="doc-code">relational_rules</code> paper-pressed mutations on PKT-COLL-001). The held composite-anchor candidate at collection scope is <em>less</em> earned by operational pressure than before the operational test.</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Inherited within a collection packet (all slots under the packet inherit the family-coherence intent); not inherited across packets unless explicit operator decision (REF-002's reuse across PKT-SKU-009 / PKT-SKU-010 / PKT-COLL-001 was operator practice, not structural inheritance).</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Brand-system reference (which is global across the brand, not local to a collection); category reference (which is class-level, not set-level); campaign-arc continuity (which is editorial, not merchandising).</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator can identify <em>that</em> family coherence applies (from the collection packet's <code class="doc-code">business_intent</code> / <code class="doc-code">creative_intent</code> / <code class="doc-code">bounded_creative_discretion</code> text and the <code class="doc-code">products</code> 1:N linkage). The reasoning for <em>why</em> a specific composition counts as carrying family coherence vs not lives in <code class="doc-code">capture_reason</code> / <code class="doc-code">capture_notes</code> after curation — which carries trace dimensions but reasoning content is prose-in-structure. Reconstructable with effort; not operator-independent in the strong sense.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="campaign-world-reference" class="doc-subsection-title">Campaign-world reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> The editorial atmosphere a campaign establishes: voice, world-coherence, arc continuity across moments, latitude bounds within which a campaign concept can be expressed. PKT-CAMP-004's Warm Restraint campaign-world reference imagery was the load-bearing carrier for the bounded mini-family proof on KITCHEN_PREP, alongside the per-product imagery. The cross-mode probe for brand campaign / editorial mode identified campaign-world reference as the heaviest coherence-verification load across the four modes (five coherence questions simultaneously per slot: per-asset role / arc advancement / voice consistency / family continuity / latitude-use).</li>
+<li class="doc-body"><strong>Constrains.</strong> Cross-slot voice consistency; arc-advancement legibility; campaign-concept-fit at curation; what counts as the campaign's expressive frame vs what falls outside it.</li>
+<li class="doc-body"><strong>Where it lives.</strong> Mode-specific to brand campaign / editorial mode; the load-bearing distinguishing layer above packet for campaign mode. Currently prose-carried at the packet level plus packet-level reference linkage; the <code class="doc-code">campaign_concept</code> held candidate is paper-pressed for first-class field/entity representation. The directional-reference shape (REF-CAMP-DIRECTION-001 at PKT-CAMP-001 cycle 1 rerun) is the only explicit directional reference across the four-mode evidence chain at structural-proof depth.</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Local to a campaign packet; not inherited cross-mode (a marketing-mode packet does not automatically inherit a campaign's world reference, though it may explicitly link to a campaign-mode governed asset as a brand-voice reference if that linkage is operator-authored).</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Marketing/message reference (which is communication-bound, not world-bound); brand-system reference (which spans campaigns); collection coherence reference (which is set-bound, not arc-bound).</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator can identify a campaign packet's world-reference from the packet's reference linkage. Reconstructing whether a candidate carries the campaign world coherently requires either operator-continuous interpretation or explicit campaign-world articulation that current architecture does not first-class.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="marketingmessage-reference" class="doc-subsection-title">Marketing/message reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> Communication-bearing visual conventions: what offer text presence looks like, what brand-identifier presence looks like, what callout emphasis looks like, what copy-overlay region tolerance looks like. The cross-mode probe for marketing / message-driven mode named the composite Layer 2 anchor as subject + message archetype. PKT-MSG-001 cycle 1 carried this implicitly via packet-level text plus rule-layer content; operationally untested.</li>
+<li class="doc-body"><strong>Constrains.</strong> Message-fit at curation; cross-touchpoint brand-value coherence; aspect-ratio + attention-duration + message-specificity per touchpoint.</li>
+<li class="doc-body"><strong>Where it lives.</strong> Mode-specific to marketing / message-driven mode. Currently structurally proven at cycle-1 depth without full-flow generation/curation/governance pressure. Three paper-pressed mutations are held: <code class="doc-code">messages</code> / <code class="doc-code">briefs</code> first-class entity; structured slot-message-element fields; <code class="doc-code">selection_axis</code> enum. All three remain operationally untested.</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Local to a marketing packet; not inherited across packets in the current architecture.</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Campaign-world reference (which is editorial, not transactional); product-truth image (which is descriptive, not communicational); slot composition reference (which is role-bound, not message-bound).</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> Operationally untested at marketing-mode evidence depth. The legibility claim is paper-supported.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="product-truth-image" class="doc-subsection-title">Product-truth image</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> What the specific product IS: material, finish, identifying details, form. The primary descriptive-reference per the normative-force pass v1's split. In SKU-driven mode, <code class="doc-code">product_image</code> is the architecture's primary fidelity strategy; the visual-as-fidelity-strategy / prose-as-fallback claim from the apex aesthetic-layering pass holds operationally (SKU + collection).</li>
+<li class="doc-body"><strong>Constrains.</strong> What must visually survive generation: the chair must remain that chair, not a generic chair-like form. Product-truth is binding-as-anchor — text-only steering tends to drift toward generation defaults without it.</li>
+<li class="doc-body"><strong>Where it lives.</strong> First-class at the product entity (<code class="doc-code">product_image</code> attachment); flows to packet via products relation and to slot via <code class="doc-code">product_image_lookup_lookup</code> lookup. Operational at SKU mode and collection mode (with one observed exception — PKT-COLL-001 had three constituents without <code class="doc-code">product_image</code> rendered credibly from descriptive prose, an incidental capability not the operational target).</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Local to the specific product; surfaces structurally into every slot that includes the product as subject via the lookup chain.</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Brand-system reference (which is global aesthetic, not product-specific); category reference (which is class, not instance); slot composition reference (which is framing, not subject identity); or governed-output continuity reference (which is downstream, not upstream).</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator can identify which products are in scope for a packet (via <code class="doc-code">products</code> relation) and which images anchor their identity (via the lookup chain). Operator-independent at this layer.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="slot-level-composition--crop--role-reference" class="doc-subsection-title">Slot-level composition / crop / role reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> Role-specific framing logic: HERO needs full-product framing with role-typical composition; PROFILE needs side-profile fidelity; DETAIL needs material/joinery emphasis at close crop; HERO_GROUP needs all constituents in frame; DETAIL_ADJACENCY needs subset framing with exclusion logic. In SKU-driven and collection-mode evidence, slot-role + slot_prompt + surfaced packet reference together carry slot-level composition without first-class slot-specific reference linkage.</li>
+<li class="doc-body"><strong>Constrains.</strong> What the slot's output must satisfy at the framing / crop / camera-distance / detail-emphasis level. Bounds the candidate composition space against role-typical expectations.</li>
+<li class="doc-body"><strong>Where it lives.</strong> Currently distributed: <code class="doc-code">slot_role</code> enum carries role identity; <code class="doc-code">slot_prompt</code> text carries role-specific composition instructions; packet-level reference imagery is surfaced via lookup. No slot-specific reference attachment is structurally first-class in the current architecture (slot can include packet-level references via lookup but cannot bind a slot-only reference image).</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Slot-role naming inherits category-typical role patterns (operator practice, not structure); composition instructions are local to the slot's prose.</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Product-truth image (which is subject identity, not framing); brand-system reference (which is global aesthetic, not slot-local); negative reference (which is exclusion, not composition direction).</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator can identify a slot's role and intended composition from <code class="doc-code">slot_role</code> + <code class="doc-code">slot_prompt</code>. Reconstructing whether the composition is the <em>right</em> composition for the role at this brand / category / collection / campaign / packet requires either operator-continuous interpretation or richer role-typical aesthetic constraint, which is not earned at first-class depth.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="negative--avoid-reference" class="doc-subsection-title">Negative / avoid reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> Boundary signal — what must not appear. Two observed shapes:
+<ul class="read-list">
+<li class="doc-body"><strong>Avoid-by-name at slot scope.</strong> PKT-COLL-001's DETAIL_ADJACENCY explicitly excluded the lamp and bench from frame; the agent honored the exclusion cleanly.</li>
+<li class="doc-body"><strong>Avoid-by-aesthetic at packet / campaign-world scope.</strong> Warm Restraint's avoid-list (no austerity drift; no rustic-craft drift; no saturated color; no metallic accents; no hand-thrown pottery cues) carries directive-as-bound via prose discipline; without it, generation drifts toward defaults that subvert the campaign concept.</li>
+</ul>
+</li>
+<li class="doc-body"><strong>Constrains.</strong> What the generation candidate space includes vs excludes. Negative reference is structurally distinct from positive reference: an aesthetic system that says only what <em>should</em> happen and never what <em>must not</em> tends to drift toward generation-model defaults.</li>
+<li class="doc-body"><strong>Where it lives.</strong> Currently prose-carried at packet <code class="doc-code">bounded_creative_discretion</code> (avoid-by-aesthetic) and at slot <code class="doc-code">slot_prompt</code> (avoid-by-name). No first-class <code class="doc-code">rejected_assets</code> or <code class="doc-code">avoid_list</code> entity. The held <code class="doc-code">rejected_assets</code> candidate is the paper-pressed structural-carrier analogue.</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Avoid-by-aesthetic inherits from brand-system reference and campaign-world reference downstream; avoid-by-name is slot-local.</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Constraint rules (which are positive-as-bound and structurally explicit via <code class="doc-code">constraint_rules</code>); product-truth (which is what <em>should</em> visually persist); category reference (which constrains positively, not by exclusion).</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator can read the avoid content from prose, but cannot currently <em>verify</em> whether the avoid was honored without operator-continuous interpretation. Negative reference's load-bearing role is hardest to verify after the fact; the architecture carries the directive force but not a reliable trace that the avoid was operationally respected.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="governed-output-continuity-reference" class="doc-subsection-title">Governed-output continuity reference</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Carries.</strong> A previously-approved governed asset reused as continuity anchor for derivative work: a campaign hero shot lifted as brand-voice reference for a later marketing packet; a governed SKU hero reused as a category reference; a campaign-world asset reused across campaign arc moments.</li>
+<li class="doc-body"><strong>Constrains.</strong> Cross-packet visual continuity for derivative work; what counts as a derivative vs a new asset family.</li>
+<li class="doc-body"><strong>Where it lives.</strong> Currently unmodeled at first-class depth. Reuse / derivative rules — when a governed asset becomes a reference for a later packet, what governance applies to the derivative — are named in the apex artifact as adjacent not-yet-hardenable concerns. The architecture treats <code class="doc-code">reference_assets</code> as independently linkable, so a governed output <em>can</em> be linked as a reference, but the derivative-governance question is held across all four modes.</li>
+<li class="doc-body"><strong>Inherited or local.</strong> Operator-mediated cross-packet inheritance; not enforced by structure.</li>
+<li class="doc-body"><strong>Must not be confused with.</strong> Brand-system reference (a governed output is one specific asset, not the brand-as-a-whole); product-truth image (a governed output is a downstream asset, not an upstream descriptive anchor).</li>
+<li class="doc-body"><strong>Scale-legibility test.</strong> A non-author operator can identify <em>that</em> an asset has been governed (via <code class="doc-code">governed_output_status</code> + <code class="doc-code">asset_attachment</code>) and <em>that</em> it can be linked as a reference, but cannot reconstruct from architecture whether a given derivative use respects the source's intent — that judgment is operator-continuous.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="reference-function-matrix" class="doc-subsection-title">Reference-function matrix</h4>
+<div class="doc-prose">
+<p class="doc-body">Compact at-a-glance view across the nine reference functions. The matrix does not propose schema; it summarizes the function-level distinctions the prose above articulates.</p>
+<div class="read-table-wrap">
+<table class="read-table">
+<thead>
+<tr>
+<th class="doc-label" scope="col">Reference function</th>
+<th class="doc-label" scope="col">Primary force</th>
+<th class="doc-label" scope="col">Typical layer</th>
+<th class="doc-label" scope="col">Inherited / local</th>
+<th class="doc-label" scope="col">Current carrier status</th>
+<th class="doc-label" scope="col">Main confusion to avoid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Brand-system reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (directive + descriptive composite)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Brand-system</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Inherited downstream across categories, modes, packets</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>No first-class carrier; structural decision named (three live shapes; hybrid most likely)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing the brand-system <em>layer</em> with a specific prototype-aesthetic <em>instance</em> (LMCM; Warm Restraint)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Category / product-class reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (directive + descriptive composite)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Category / product-class</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Partially inherited from brand-system; partially category-local (dining-vs-bedroom contrast)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>Signaled-only; per-SKU descriptive fields; held</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with brand-system reference (cross-category) or mode-specific reference (set-bound)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Collection / family-coherence reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (directive at collection scope)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Mode-specific (collection)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Inherited within collection packet; not across packets</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>Prose-carried; composite-anchor candidate operationally deflated</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with brand-system (global) or category (class-level)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Campaign-world reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (directive + constraint composite at campaign scope)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Mode-specific (campaign)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Local to campaign packet; cross-mode lifting is operator-mediated</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>Prose + packet-level reference linkage; <code class="doc-code">campaign_concept</code> held candidate paper-pressed</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with marketing reference (transactional) or brand-system reference (cross-campaign)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Marketing / message reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (directive at message scope)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Mode-specific (marketing)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Local to marketing packet</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>Paper-pressed; structurally proven at cycle-1 depth; held mutations operationally untested</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with campaign-world (editorial) or product-truth (descriptive)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Product-truth image</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (descriptive)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Product entity → packet → slot via lookup</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Local to product; surfaces structurally into every slot including the product as subject</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>First-class via <code class="doc-code">product_image</code> + lookup chain</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with brand-system aesthetic (global) or slot composition (framing)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Slot-level composition / crop / role reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (directive at slot scope)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Slot</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Slot-local; role-typical category inheritance via operator practice</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>Distributed: <code class="doc-code">slot_role</code> enum + <code class="doc-code">slot_prompt</code> + surfaced packet reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with product-truth (subject) or negative reference (exclusion)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Negative / avoid reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (constraint-as-bound, by exclusion)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Packet (avoid-by-aesthetic) or slot (avoid-by-name)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Avoid-by-aesthetic inherits from brand-system / campaign-world; avoid-by-name is slot-local</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>Prose-carried; <code class="doc-code">rejected_assets</code> held candidate paper-pressed</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with <code class="doc-code">constraint_rules</code> (positive-as-bound) or product-truth (positive identity)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference function</span>Governed-output continuity reference</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Primary force</span>Reference (descriptive + directive composite)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Typical layer</span>Governed asset acting as upstream input for derivative packet</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Inherited / local</span>Operator-mediated cross-packet</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Current carrier status</span>Unmodeled at first-class depth; reuse / derivative rules held</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Main confusion to avoid</span>Confusing with brand-system reference (global) or product-truth image (upstream descriptive)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="normative-hierarchy" class="doc-section-title">Normative Hierarchy</h3>
+<div class="doc-prose">
+<p class="doc-body">The layered IA is a normative hierarchy: each layer carries normative authority over downstream layers, and the inheritance / override / combination / conflict behavior between layers is the normative-hierarchy mechanism the architecture implements. The IA carries eight layers across the four worked-example modes (per <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> and the structured IA model v1). What follows is not re-derivation; it is the normative-hierarchy behavior the layers exhibit when pressed by the reference taxonomy above plus the discretion decomposition below.</p>
+</div>
+<section class="doc-section">
+<h4 id="layers-abbreviated" class="doc-subsection-title">Layers, abbreviated</h4>
+<div class="doc-prose">
+<pre class="doc-pre">brand-system          (currently unmodeled; structural decision named not resolved)
+category / product-class  (signaled-only)
+mode-specific         (varies by mode; absent in SKU mode; present in the other three)
+packet                (strongest current carrier)
+slot                  (role-specific narrowing)
+candidate generation  (transient)
+curation seam         (governance-bearing always at seam; authorship-bearing variable site)
+governed asset        (durable terminal)</pre>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="what-is-shared-upstream" class="doc-subsection-title">What is shared upstream</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Brand-system content is shared across all packets, all categories, all collections, all campaigns, all messages under the brand.</strong> It is the most-upstream normative anchor. The hybrid carrier decision surface (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-hybrid-carrier-decision-surface-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-hybrid-carrier-decision-surface-v1.md</code></a>) tested the three live shapes against the Phase 1 force-kind criterion set; no single shape carries the criterion set cleanly. The implication is a likely three-zone shape if hybrid is the surviving form: structural carriers for stable brand-wide constants + approved references; operator-mediated translation for prose-rich directive content; an unresolved third zone of intake-time judgment trace.</li>
+<li class="doc-body"><strong>Category / product-class content is shared across all packets / collections / campaigns / messages within the category.</strong> Partially inherits from brand-system (the lighting-register cross-category inheritance), partially category-specific (the environment-composition category-specificity). The dining-vs-bedroom contrast pressures this layer's partial-inheritance behavior in a way same-category operational evidence has not.</li>
+<li class="doc-body"><strong>Mode-specific content is shared across all packets within the mode.</strong> Each non-SKU mode adds at least one mode-specific layer between category and packet: collection / grouping; message / offer / communication; campaign concept (plus review-context / campaign-world coherence in campaign mode).</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="what-is-specific-downstream" class="doc-subsection-title">What is specific downstream</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Packet content is specific to the packet — the bounded production unit.</strong> Packet carries business_intent, creative_intent, bounded_creative_discretion, products relation, packet-level reference linkage, and the over-loaded aesthetic + intent + (mode-specific overlay) burden the architecture has not relieved.</li>
+<li class="doc-body"><strong>Slot content is specific to the slot — the role-specific narrowing.</strong> Slot adds role identity, role-specific composition direction, slot_prompt prose, and lookup-surfaced inputs. Across all four modes, slot does not currently override packet content; it adds and narrows.</li>
+<li class="doc-body"><strong>Candidate generation is transient by design.</strong> No first-class candidate entity; provenance flows forward into the seam when capture happens.</li>
+<li class="doc-body"><strong>Curation-seam content is bounded to one (or more) generated-asset row.</strong> Governance-bearing curation always lives here; authorship-bearing discretion may or may not, depending on mode and packet.</li>
+<li class="doc-body"><strong>Governed-asset content is durable terminal.</strong> <code class="doc-code">asset_attachment</code> carries the asset itself self-contained; downstream consumption surfaces are conceptual, not modeled.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="how-references-inherit-override-combine" class="doc-subsection-title">How references inherit, override, combine</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Implicit-additive accumulation (Model A) holds where operationally tested.</strong> SKU mode and collection mode operationally exercise the model where each layer's content is supplied as input and conflicts are resolved by the agent's interpretation. PKT-CAMP-004 at bounded depth did not contradict this. Marketing mode is paper-consistent. Apex Named Limitation #2 (no formal precedence rule earned) remains.</li>
+<li class="doc-body"><strong>Reference inheritance is currently lookup-chained at packet → slot.</strong> Packet-level reference linkage (<code class="doc-code">approved_reference_keys</code>) surfaces into slot inputs via lookup. Brand-system / category / mode-specific reference content has no structural inheritance into packet; it enters operator-side as instance content via the grounding-note prototype-aesthetic mechanism and downstream prose.</li>
+<li class="doc-body"><strong>Reference override is implicit and operator-mediated.</strong> No structural mechanism elevates a slot reference over a packet reference; no structural mechanism elevates a category reference over a brand-system reference. The agent resolves conflicts at interpretation time. The dining-vs-bedroom contrast surfaces the override question concretely: if a brand-system reference's lighting register is warm-daylit and a category-specific bedroom environment reference shows lower-light pre-sleep mood, which wins? Currently: agent interpretation. The architecture has no formal override surface.</li>
+<li class="doc-body"><strong>Reference combination is structurally additive at packet → slot.</strong> PKT-COLL-001 used REF-002 (studio-world reference) plus per-SKU <code class="doc-code">product_image</code> flows for chair (table / lamp / bench had no <code class="doc-code">product_image</code> and were rendered from descriptive prose). PKT-CAMP-004 used Warm Restraint campaign-world reference imagery plus per-product imagery. Combination is by addition; weighting is implicit.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="conflict-cases-the-architecture-handles-by-interpretation" class="doc-subsection-title">Conflict cases the architecture handles by interpretation</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Brand-system lighting register vs category-specific environmental light.</strong> A brand whose photography style guide specifies daylit warmth may have a bedroom category whose photographic conventions are evening / low-light. The architecture has no formal precedence; the agent (or the operator at packet-authoring time) decides which to honor.</li>
+<li class="doc-body"><strong>Packet-level voice direction vs slot-level voice instruction.</strong> A campaign packet's voice may say &quot;restrained, observational&quot; while a slot may say &quot;intimate proximity, in-use moment.&quot; Whether intimate-proximity is a refinement of observational restraint or a contradiction is resolved by interpretation.</li>
+<li class="doc-body"><strong>Brand-system avoid-list vs packet-level expressive frame.</strong> Warm Restraint's avoid-list rules out rustic-craft register; a packet within Warm Restraint that wants to feature a hand-thrown ceramic detail puts the avoid-list under direct pressure. The architecture has no formal mechanism for negotiating these conflicts; the bounded <code class="doc-code">refines</code> reading at PKT-CAMP-004 surfaced authorship-bearing prompt-remediation at OBJECT_VIGNETTE as where this judgment lives in practice.</li>
+<li class="doc-body"><strong>Slot-level exclusion vs packet-level constituent set.</strong> PKT-COLL-001's DETAIL_ADJACENCY excluded the lamp and bench from a packet that names all four as constituents. Slot's exclusion narrowed packet's set without overriding it. The architecture handled this by addition + narrowing, not by override.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="what-this-implies-named" class="doc-subsection-title">What this implies, named</h4>
+<div class="doc-prose">
+<p class="doc-body">The layered hierarchy carries reference / constraint inheritance via lookup-chain at packet → slot and via prose discipline above packet. Cross-layer conflicts are resolved by agent interpretation; no formal precedence rule is earned. The model survives the inheritance / override / combination cases the operational evidence has tested; conflict cases surface where the model relies on operator-continuous interpretation rather than operator-independent architecture. The brand-system layer's named decision and the inheritance / override precedence held question are the load-bearing places where the model would gain (or lose) legibility under operational pressure.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="four-mode-application" class="doc-section-title">Four-Mode Application</h3>
+<div class="doc-prose">
+<p class="doc-body">Evidence depth is unequal across the four modes; the architecture has carried full-flow operational pressure in two, bounded full-flow in one, and structural-only in one. The reference taxonomy and layered hierarchy above apply to all four, but the <em>strength</em> of each mode's claim varies. The honest depth table:</p>
+<div class="read-table-wrap">
+<table class="read-table">
+<thead>
+<tr>
+<th class="doc-label" scope="col">Mode</th>
+<th class="doc-label" scope="col">Reference behavior</th>
+<th class="doc-label" scope="col">Discretion behavior</th>
+<th class="doc-label" scope="col">Operational evidence depth</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Mode</span><strong>SKU-driven</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference behavior</span>Product-truth image is the primary fidelity anchor; packet-level reference (REF-002 studio-world) is operationally exercised; brand-system / category references implicit</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion behavior</span>Authorship-bearing discretion concentrates at the curation seam; co-locates with governance-bearing curation; PKT-SKU-009 cross-round authorship-bearing curation</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Operational evidence depth</span>Full-flow at PKT-SKU-007 / 009 / 010</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Mode</span><strong>Collection / merchandising</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference behavior</span>Product-truth image (where present) + packet-level reference; cross-axis selection criteria prose-carried; family-coherence reference prose-carried; deflated composite-anchor candidate</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion behavior</span>Authorship-bearing discretion at the curation seam (cross-round on PKT-COLL-001); cross-axis tradeoff carrying via <code class="doc-code">capture_reason</code> / <code class="doc-code">capture_notes</code> text</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Operational evidence depth</span>Full-flow at PKT-COLL-001</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Mode</span><strong>Brand campaign / editorial</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference behavior</span>Campaign-world reference is mode-specific load-bearing carrier; product-truth image present but conceptually peripheral in the probe scenario (PKT-CAMP-004 anchored on per-product imagery for kitchen prep cycle); directional-reference shape novel at PKT-CAMP-001 cycle 1 rerun</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion behavior</span>Authorship-bearing discretion <em>upstream</em> at prompt-authoring (LIFE_IN_USE) and prompt-remediation (OBJECT_VIGNETTE); governance-bearing curation at seam, with all three curation events <code class="doc-code">confirmation-bearing</code> per Phase D</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Operational evidence depth</span>Bounded full-flow at PKT-CAMP-004; structural-proof at PKT-CAMP-001; schema-mirror at the D2C Home-Goods base</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Mode</span><strong>Marketing / message-driven</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Reference behavior</span>Marketing/message reference paper-described; product-truth image structurally present but full-flow untested; family-coherence shifts to brand-value-fit across touchpoints (paper)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion behavior</span>Curation primarily judges message-fit per cross-mode probe; paper-described only</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Operational evidence depth</span>Structural shape proof at PKT-MSG-001 cycle 1; full-flow untested</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="doc-body">The artifact's claims are bounded by this distribution. Three observations the four-mode application surfaces:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Reference function does not split cleanly along mode lines.</strong> Brand-system reference, category reference, product-truth image, and negative reference apply across all four modes; collection / family-coherence reference is collection-specific in scope but not in form; campaign-world reference is campaign-specific; marketing/message reference is marketing-specific. The reference <em>function</em> taxonomy is mode-independent; the <em>content</em> each function carries is mode-shaped.</li>
+<li class="doc-body"><strong>Discretion sites distribute differently by mode.</strong> SKU and collection modes appear to concentrate authorship-bearing discretion at the curation seam (co-locating with governance-bearing curation). Campaign mode at PKT-CAMP-004 surfaced authorship-bearing discretion <em>upstream</em> at prompt-authoring and prompt-remediation, with curation reduced to confirmation. Marketing mode is paper-described. The curation semantic split is a mode-weighted finding, not a uniform architectural claim.</li>
+<li class="doc-body"><strong>The dining-vs-bedroom contrast applies cross-mode in different shapes.</strong> In SKU mode, dining-room SKUs and bedroom SKUs may share a brand-system lighting register but have different environment / supporting-context expectations, which surfaces as category-shaped slot-role conventions and category-specific reference imagery. In collection mode, a multi-category collection (e.g., a &quot;first apartment&quot; collection spanning dining and bedroom) pressures category-coherence cross-cutting collection-coherence — a multi-axis coherence question the architecture has not pressured. In campaign mode, a campaign whose arc moves through dining and bedroom scenes pressures campaign-world coherence under category-environment-difference; this is conceptual pressure the project has not yet operationalized. In marketing mode, message reference may be largely category-agnostic (a &quot;spring refresh&quot; message may apply to dining and bedroom touchpoints alike), but the visual carrier of the message becomes category-specific at slot. The contrast pressures the architecture's category-inheritance behavior at every layer above slot.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="creative-discretion-decomposition" class="doc-section-title">Creative-Discretion Decomposition</h3>
+<div class="doc-prose">
+<p class="doc-body">Curation is one creative-discretionary site, not the only one. The post-milestone-9 curation semantic split named authorship-bearing discretion (variable site) as distinct from governance-bearing curation (always at the seam). The decomposition below names at least nine discretion sites observed in current evidence, classifies each, and applies the scale-legibility test to its trace.</p>
+<p class="doc-body">The classification uses the curation semantic split plus the normative-force pass v1's force-kind vocabulary. Each site is labeled authorship-bearing (creative judgment shapes downstream content), confirmation-bearing (creative judgment ratifies pre-narrowed candidates), governance-bearing (judgment elevates output into governed asset identity), or procedural (judgment routes work through pre-defined steps without authoring content).</p>
+</div>
+<section class="doc-section">
+<h4 id="sites" class="doc-subsection-title">Sites</h4>
+<div class="doc-prose">
+<div class="read-table-wrap">
+<table class="read-table">
+<thead>
+<tr>
+<th class="doc-label" scope="col">Site</th>
+<th class="doc-label" scope="col">Decision type</th>
+<th class="doc-label" scope="col">Constraint source</th>
+<th class="doc-label" scope="col">Evidence required</th>
+<th class="doc-label" scope="col">Trace required</th>
+<th class="doc-label" scope="col">Discretion kind</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Brand digestion</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>What of a brand-system stack moves into IA layers at what specificity</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>Brand platform; visual identity system; photography style guide; asset library; application guidelines; past campaigns</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Brand-system intake artifacts; operator inference under sparse articulation</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Currently none load-bearing; held candidates (<code class="doc-code">articulation_state</code>; <code class="doc-code">derivation_basis</code>; <code class="doc-code">fallback_chain_position</code>) paper-pressed</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing (under sparse articulation); confirmation-bearing (under rich articulation)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Reference selection</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>Which images become normative anchors at which layer (brand-system, category, packet, slot)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>Brand-system asset library; category conventions; packet-level intent; slot-level role</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Approved references chosen; operator-stated reasoning</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Currently linkage in <code class="doc-code">reference_assets</code>; no trace of <em>why</em> the reference was chosen vs alternatives</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Layer translation</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>What moves from brand / category / mode-specific into packet and slot</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>Brand-system content; category conventions; mode-specific overlay (collection / message / campaign-concept); packet intent</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Packet-level intent fields; slot-level role and prose</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Currently prose in <code class="doc-code">business_intent</code> / <code class="doc-code">creative_intent</code> / <code class="doc-code">bounded_creative_discretion</code> / <code class="doc-code">slot_prompt</code>; no trace of the translation steps</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing (under sparse articulation); procedural (under rich articulation)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Packet authorship</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>Defining business_intent, creative_intent, bounded_creative_discretion, products relation, packet-level reference linkage, required output set</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>Brand-system + category + mode-specific content (upstream); operational scope (downstream)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Packet fields populated; constraint rules linked; reference assets linked</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Currently structural carriers exist for <em>what</em> the packet says; no carrier for <em>why</em> the packet was authored as it was</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Slot authorship</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>Defining slot_role, slot_prompt, lookup-surfaced inputs, expected output role</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>Packet content; role-typical conventions; per-slot operational requirements</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Slot fields populated; lookup chain wired</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Currently structural carriers exist; <code class="doc-code">slot_evaluation_notes</code> is partial; the LIFE_IN_USE prompt-authoring observation on PKT-CAMP-004 was captured in evaluation notes but <code class="doc-code">slot_evaluation_notes</code> is not a load-bearing trace carrier</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Prompt remediation</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>Mid-flow modification of slot_prompt after observing candidate drift</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>Observed drift in candidates; operator's interpretation of where drift came from</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Modified slot_prompt; the remediated content</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Currently none load-bearing; OBJECT_VIGNETTE remediation on PKT-CAMP-004 was noted but is not preserved structurally</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Candidate selection</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>Choosing among generated candidates (one or more per slot per round)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>Slot prompt; surfaced references; brand-value-fit / message-fit / campaign-concept-fit / role-fit / family-coherence-fit</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Source attachment chosen; reasoning content in <code class="doc-code">capture_notes</code>; <code class="doc-code">curation_pattern</code> chosen</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Five-axis provenance + curator + <code class="doc-code">curation_pattern</code> at the curation seam (clean structural carrier set)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing (cross-round) or confirmation-bearing (single-round; agent-vision-proposed) depending on judgment process</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Governance-bearing curation</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>Elevating chosen candidate into governed asset identity</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span><code class="doc-code">governed_output_status</code> enum transitions; <code class="doc-code">asset_attachment</code> populated</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Status transitioned; attachment populated; review artifact flag set where applicable</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span><code class="doc-code">governed_output_status</code> + <code class="doc-code">governed_output_flag</code> + <code class="doc-code">asset_attachment</code> + <code class="doc-code">slot_status</code> lifecycle transitions (clean structural carriers)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Governance-bearing (always at seam; co-locates with authorship-bearing in SKU + collection; separates in campaign at PKT-CAMP-004)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span><strong>Override / exception handling</strong></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Decision type</span>When downstream needs override upstream (slot-specific exception to packet's bound; packet-level exception to brand-system aesthetic; etc.)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Constraint source</span>The conflict surface that surfaces the override question</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Evidence required</span>Modified downstream content; the exception decision</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace required</span>Currently none load-bearing; resolved by agent interpretation under Model A; Apex Named Limitation #2 names this gap</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Discretion kind</span>Authorship-bearing or procedural (depending on whether the override invokes a structural rule or operator judgment)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="trace-gap-per-site" class="doc-subsection-title">Trace gap per site</h4>
+<div class="doc-prose">
+<p class="doc-body">Focused view across the same nine sites, applying the scale-legibility test directly: which trace dimensions are currently carried in structure, and which currently depend on operator-continuous context.</p>
+<div class="read-table-wrap">
+<table class="read-table">
+<thead>
+<tr>
+<th class="doc-label" scope="col">Site</th>
+<th class="doc-label" scope="col">Trace currently carried</th>
+<th class="doc-label" scope="col">Trace missing / operator-continuous</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Brand digestion</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>None load-bearing in repo; intake decisions live operator-side</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>Why this brand-system content moved into this IA layer at this specificity; what was articulated vs inferred-not-stated</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Reference selection</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>Linkage exists (<code class="doc-code">reference_assets</code>, <code class="doc-code">approved_reference_keys</code>)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>Why these references were selected vs alternatives; how candidates were narrowed</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Layer translation</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>Resulting prose in <code class="doc-code">business_intent</code> / <code class="doc-code">creative_intent</code> / <code class="doc-code">bounded_creative_discretion</code> / <code class="doc-code">slot_prompt</code></td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>The translation steps themselves; what came from which upstream layer; what was authored downstream</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Packet authorship</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>Packet fields populated; constraint rules linked; reference assets linked</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>Why the packet was authored as it was; what alternatives were considered; what was deferred</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Slot authorship</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>Slot fields populated; lookup chain wired; <code class="doc-code">slot_evaluation_notes</code> partial</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>Why the slot was authored as it was; remediation history; rejected drafts</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Prompt remediation</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>None load-bearing; only the final modified prompt is preserved</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>What changed, why it changed, in response to what observed drift; remediation sequence</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Candidate selection</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>Five-axis provenance + <code class="doc-code">curator</code> + <code class="doc-code">curation_pattern</code> (clean structural trace dimensions)</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>Reasoning content carried as prose in <code class="doc-code">capture_notes</code> (in-structure but reasoning is operator-continuous)</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Governance-bearing curation</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span><code class="doc-code">governed_output_status</code> + <code class="doc-code">governed_output_flag</code> + <code class="doc-code">asset_attachment</code> + <code class="doc-code">slot_status</code> lifecycle transitions</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>Reuse / derivative governance under cross-packet reference flow; downstream consumption rules</td>
+</tr>
+<tr>
+<td class="doc-body"><span class="doc-label read-cell-label">Site</span>Override / exception handling</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace currently carried</span>None load-bearing</td>
+<td class="doc-body"><span class="doc-label read-cell-label">Trace missing / operator-continuous</span>The override decision itself; whose authority resolved the conflict; what precedent was set; whether the exception is one-off or pattern</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="doc-body">This table is the scale-legibility lens applied directly. Where structural trace is present, the architecture carries operator-independent legibility at that site. Where structural trace is missing, the architecture currently carries operator-continuous legibility — reconstruction depends on the operator who made the decision remaining in context. The asymmetry is the load-bearing observation; the table does not propose schema to close it.</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="what-this-clarifies" class="doc-subsection-title">What this clarifies</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Discretion is not concentrated at one site across all modes.</strong> SKU and collection modes appear to concentrate it at candidate selection / governance-bearing curation (the seam). Campaign mode at PKT-CAMP-004 distributed it upstream (slot authorship, prompt remediation) while keeping governance at the seam. Marketing mode is paper-described.</li>
+<li class="doc-body"><strong>Trace requirements differ by site.</strong> Governance-bearing curation has clean structural carriers (status enum + formula + attachment + lifecycle); seam-level candidate selection has clean trace dimensions (five-axis provenance + curator + curation_pattern). Upstream authorship-bearing sites (brand digestion, layer translation, packet authorship, slot authorship, prompt remediation, override / exception handling) have no load-bearing trace carrier in the current architecture; <code class="doc-code">slot_evaluation_notes</code> is partial.</li>
+<li class="doc-body"><strong>Confirmation-bearing vs authorship-bearing is determined by the curator's actual judgment process.</strong> Per the Path A finding (PKT-SKU-009) confirmed at PKT-COLL-001 (curator override): <code class="doc-code">curation_pattern</code> is determined by the judgment process across the full candidate space, not by proposal cardinality. A single-candidate-per-slot proposal can still produce authorship-bearing curation if the curator weighs against alternative rounds independently.</li>
+<li class="doc-body"><strong>Governance-bearing curation is mode-independent in mechanism, mode-shaped in content.</strong> The carriers carry the same set across all modes; the <em>content</em> of what is being governed (fidelity in SKU; grouping-fit in collection; campaign-concept-fit in campaign; message-fit in marketing per paper) is mode-shaped.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="scale-legibility-tests-across-discretion-sites" class="doc-subsection-title">Scale-legibility tests across discretion sites</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Sites with clean operator-independent trace.</strong> Governance-bearing curation and candidate-selection-as-curation-event carry trace dimensions structurally; a non-author operator can reconstruct <em>who</em> decided, <em>when</em>, on <em>what basis</em> (<code class="doc-code">capture_reason</code>), against <em>what source</em> (<code class="doc-code">source_attachment_id</code>), in <em>what shape</em> (<code class="doc-code">curation_pattern</code>).</li>
+<li class="doc-body"><strong>Sites that currently rely on operator-continuous context.</strong> Brand digestion, reference selection, layer translation, packet authorship, slot authorship, prompt remediation, and override / exception handling rely on operator-continuous interpretation. The reasoning behind these decisions is reconstructable only if the operator who made them remains in context — and even then often only in part. The minimum-trace question is the load-bearing one for these sites; the normative-force pass v1 named it; this artifact echoes the naming without resolving it.</li>
+</ul>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="carrier-grammar-after-the-creative-discretion-doctrine" class="doc-section-title">Carrier grammar after the creative-discretion doctrine</h3>
+<div class="doc-prose">
+<p class="doc-body">The creative-discretion doctrine (<a href="creative-discretion-doctrine-v1.html" class="surface-text-link"><code class="doc-code">docs/creative-discretion-doctrine-v1.md</code></a>) and its IA propagation into <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> sharpened the definition-layer topology (read as a function-order projection) — creative intent → creative discretion → aperture → generation / execution → selection → governance. A read-only carrier audit across the four modes (SKU full-flow; collection; the campaign separation case at PKT-CAMP-004; marketing by paper) then tested whether the sharpened topology demands a new carrier. It does not: the topology survives contact with the live carriers as <strong>grammar</strong>, not schema. This section records that carrier grammar. It expands no doctrine and closes no schema.</p>
+<p class="doc-body"><strong>The aperture grant lives in <code class="doc-code">bounded_creative_discretion</code>.</strong> The field carries the grant by which the brief opens the aperture; the grammar it should answer is fivefold:</p>
+<ul class="read-list">
+<li class="doc-body">what latitude is granted;</li>
+<li class="doc-body">what may vary within it;</li>
+<li class="doc-body">who owns that latitude — the decision owner, currently the one element the upstream grant most often leaves unnamed (it is named only downstream, at <code class="doc-code">curator</code>);</li>
+<li class="doc-body">what standards bound it;</li>
+<li class="doc-body">where and how selection closes it.</li>
+</ul>
+<p class="doc-body">Constraints (<code class="doc-code">constraint_rules</code>) and references (<code class="doc-code">approved_reference_keys</code> / <code class="doc-code">reference_assets</code>) remain separate carriers — the discretion field states <em>what may vary</em>, not <em>what may not</em> (per foundational-premises #3). <strong>No separate aperture / permitted-variance field is currently earned:</strong> the aperture <em>is</em> the permitted variance the brief grants; creative discretion is the judgment exercised within it, and the field already carries that grant and its bounds.</p>
+<p class="doc-body"><strong>The selection rationale has a home, conditioned on whether selection and governance co-locate.</strong></p>
+<ul class="read-list">
+<li class="doc-body">When selection and governance <strong>co-locate</strong> at the seam (SKU and collection modes), <code class="doc-code">capture_notes</code> may carry both the selection rationale — <em>why this candidate is true to intent</em> — and the governance record — <em>what made it durable</em>. The two acts are one moment; one field carrying both is acceptable.</li>
+<li class="doc-body">When authorship-bearing selection work happens <strong>upstream</strong> (slot authorship, prompt remediation) and governance-bearing curation happens <strong>at the seam</strong> as confirmation — the campaign separation case at PKT-CAMP-004 — the selection rationale lives upstream in <code class="doc-code">prompt_composition_notes</code> / <code class="doc-code">slot_evaluation_notes</code>, and <code class="doc-code">capture_notes</code> should cross-reference that upstream rationale while recording the confirmation / governance. The separation case already does this: confirmation-bearing <code class="doc-code">capture_notes</code> that point upstream rather than pretending the seam authored the choice.</li>
+</ul>
+<p class="doc-body"><strong>No separate selection-rationale carrier is currently earned.</strong> The selection rationale is never homeless — it co-locates with governance when the two acts are one moment, and lives upstream with a downstream cross-reference when they separate. The residual is discipline, not schema: record the upstream selection rationale in <code class="doc-code">slot_evaluation_notes</code> / <code class="doc-code">prompt_composition_notes</code> even outside a fork-resolver test, and reference its location from <code class="doc-code">capture_notes</code> whenever <code class="doc-code">curation_pattern</code> is confirmation-bearing.</p>
+<p class="doc-body"><strong>Delegated realization (antecedent influence).</strong> AP treats delegated realization as an architectural problem: a locatable source of intent — carrying instructions, constraints, and references — can authorize downstream realization without the originator directly making the final image. <strong>Sol LeWitt</strong> is an antecedent influence for this delegated-realization shape (concept → instruction → interpreter → instance → closure); AP's domain-specific question is how that shape becomes visual-production infrastructure carrying product truth, reference roles, selection, and governance. Delegation does not transfer the source of intent, and an instruction is not the realization — the slot prompt is the instruction, the candidate is the realized instance, and the source of intent stays locatable across the delegation.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="cross-cuts-dining-vs-bedroom-conceptual-pressure" class="doc-section-title">Cross-Cuts: Dining-vs-Bedroom Conceptual Pressure</h3>
+<div class="doc-prose">
+<p class="doc-body">The dining-vs-bedroom contrast is conceptual pressure on the architecture's category-layer behavior. It is paper-only — the repo's operational evidence is in furniture, with collection mode's calm living-room grouping the cross-category-closest case. The contrast is named because it surfaces what same-category evidence does not pressure.</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Lighting register inheritance.</strong> A brand-system reference that specifies a lighting register (e.g., low-direct-sun warmth around 4500–5500K with soft diffuse shadows for the D2C home-goods Warm Restraint instance) plausibly inherits cross-category. A dining scene under this register and a bedroom scene under this register share the lighting logic. The architecture's inheritance behavior carries this case via brand-system reference imagery + packet-level inheritance.</li>
+<li class="doc-body"><strong>Environmental composition specificity.</strong> A dining-room scene is table-centric; a bedroom scene is bed-centric. Supporting-context conventions differ category-by-category even under shared brand-system aesthetic. The architecture has no first-class category-environmental-reference carrier; supporting-context content is currently distributed across packet-level reference imagery (which is packet-bound, not category-bound) and slot-prompt prose (which is slot-bound).</li>
+<li class="doc-body"><strong>Cross-category collection pressure.</strong> A multi-category collection (e.g., &quot;first apartment&quot; spanning dining and bedroom) would pressure category-coherence cross-cutting collection-coherence. Two coherence axes operate simultaneously: the collection must hang together as one family, <em>and</em> the dining slots must read as dining while the bedroom slots read as bedroom. The architecture's collection-coherence carrier (prose at packet + slot) carries one axis; the category-coherence axis has no structural carrier above the per-SKU level. This pressure is unprobed.</li>
+<li class="doc-body"><strong>Cross-category campaign-arc pressure.</strong> A campaign-arc that moves through dining and bedroom moments (e.g., a &quot;day-into-evening&quot; campaign) pressures campaign-world coherence under category-environment-difference. The campaign-world reference must carry through both environments while each environment's category specificity holds. PKT-CAMP-004 was anchored on KITCHEN_PREP within Warm Restraint; cross-category campaign-arc behavior is unprobed.</li>
+</ul>
+<p class="doc-body">The dining-vs-bedroom contrast does not resolve any held question. It clarifies that category-layer inheritance is partial (some content inherits from brand-system; some content is category-local) and that the partial-inheritance behavior is the architectural surface a multi-category brand-system deployment would press.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="earned-vs-held" class="doc-section-title">Earned vs Held</h3>
+<div class="doc-prose">
+<p class="doc-body">What the model clarifies at this evidence depth (named without promoting to schema or doctrine):</p>
+<ul class="read-list">
+<li class="doc-body"><strong>References must be typed by function before they can be modeled by carrier.</strong> Reference function is at least nine-fold, mode-independent in form while the content each function carries is mode-shaped. The reference-function taxonomy is a model attempt; it survives the four pressure cases (PKT-SKU-009; PKT-COLL-001; PKT-CAMP-004; PKT-MSG-001) and the dining-vs-bedroom conceptual contrast without breaking. It does not earn schema; it earns conceptual articulation upstream of carrier modeling.</li>
+<li class="doc-body"><strong>Creative discretion must be decomposed by site before curation / governance semantics can be generalized.</strong> Discretion has at least nine sites, distributed differently by mode. The curation semantic split is articulated as a mode-weighted distribution of authorship-bearing discretion across sites, with governance-bearing curation always at the seam. The decomposition does not resolve the curation-premise architectural fork (named as unresolved at milestone 9); it gives the fork a finer-grained vocabulary that future operational pressure can move against.</li>
+<li class="doc-body"><strong>Category-layer inheritance is partial.</strong> Lighting register plausibly inherits cross-category under shared brand-system aesthetic; environment composition does not. The dining-vs-bedroom contrast clarifies the partial-inheritance behavior the architecture currently handles by implicit-additive accumulation under Model A.</li>
+<li class="doc-body"><strong>Trace asymmetry is named explicitly.</strong> Governance-bearing curation and seam-level candidate selection carry clean structural trace. Upstream authorship-bearing sites (brand digestion, reference selection, layer translation, packet authorship, slot authorship, prompt remediation, override / exception handling) rely on operator-continuous interpretation. The minimum-trace question for upstream judgment force is open.</li>
+</ul>
+<p class="doc-body">What remains held — unchanged by this artifact:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Brand-system layer structural decision.</strong> Three live shapes (first-class throughout / terminal operator-mediated / hybrid; hybrid most likely on current evidence). Named at milestone 9. The reference-function taxonomy and the partial-inheritance observation pressure the decision; they do not resolve it.</li>
+<li class="doc-body"><strong>Curation-premise architectural fork.</strong> Bounded <code class="doc-code">refines</code> reading at PKT-CAMP-004 scope; held for further pressure-testing per Phase D §9. The discretion decomposition above clarifies what the fork is being judged against; does not move it.</li>
+<li class="doc-body"><strong>Apex Named Limitations.</strong> All three carried forward unchanged.</li>
+<li class="doc-body"><strong>Held composite-anchor / structural-carrier candidates.</strong> Collection-mode <code class="doc-code">grouping_archetype</code> operationally deflated; campaign-mode <code class="doc-code">campaign_concept</code> paper-pressed and operationally held; marketing-mode <code class="doc-code">messages</code> / <code class="doc-code">briefs</code> / structured slot-message-element fields paper-pressed and operationally held. The reference-function taxonomy does not promote any of these to schema; it articulates what each candidate is a paper-pressed structural carrier <em>for</em>.</li>
+<li class="doc-body"><strong>Upstream judgment trace.</strong> The minimum-trace question for brand digestion, reference selection, layer translation, packet authorship, slot authorship, prompt remediation, and override / exception handling. Paper-pressed structural-carrier candidates (<code class="doc-code">articulation_state</code>; <code class="doc-code">derivation_basis</code>; <code class="doc-code">fallback_chain_position</code>; <code class="doc-code">rejected_assets</code>; <code class="doc-code">worked_example_defaults</code>; <code class="doc-code">contradiction_log</code>) named in the normative-force pass v1 and the sparse-articulation fallback pressure note remain held. No held-candidate adjudication map is authored or authorized by this artifact.</li>
+<li class="doc-body"><strong>Cross-base, cross-category, cross-mode operational pressure.</strong> The dining-vs-bedroom contrast is paper; the cross-category cases the contrast surfaces (multi-category collection; cross-category campaign-arc) are unprobed.</li>
+</ul>
+<p class="doc-body">What this artifact explicitly does not do:</p>
+<ul class="read-list">
+<li class="doc-body">Propose schema mutations.</li>
+<li class="doc-body">Adjudicate any held candidate.</li>
+<li class="doc-body">Resolve the brand-system layer structural decision, the curation-premise fork, or any Apex Named Limitation.</li>
+<li class="doc-body">Author orchestration semantics for the durable layer; the gap between machine-readable enumeration plus drift detection (current state) and machine-usable orchestration spec (target) named in <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> is not closed by this artifact.</li>
+<li class="doc-body">Modify the structured IA model v1 or its YAML appendix.</li>
+<li class="doc-body">Authorize Airtable mutation, schema mutation, generation, validator integration, milestone 10, or reader-path cleanup.</li>
+<li class="doc-body">Operationalize the dining-vs-bedroom contrast.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="self-superseding-clause" class="doc-section-title">Self-Superseding Clause</h3>
+<div class="doc-prose">
+<p class="doc-body">This artifact is a v1 model attempt. It should be superseded by:</p>
+<ul class="read-list">
+<li class="doc-body">An operational test that pressures the reference-function taxonomy against cross-category or cross-brand evidence at full-flow depth (would extend or refine the partial-inheritance observation).</li>
+<li class="doc-body">An operational test that resolves the minimum-trace question for upstream authorship-bearing discretion at any of the sites named in the discretion decomposition (would move the relevant site between trace-carrier categories).</li>
+<li class="doc-body">A subsequent milestone marker that absorbs the reference-function taxonomy and the discretion decomposition into architecture front-door framing.</li>
+<li class="doc-body">The eventual rewrite of <code class="doc-code">docs/architecture.md</code> that consolidates the apex artifact, the Phase 1 mode sketches, the Phase 2 deepenings, the structured IA model v1, the normative-force pass v1, the brand-system hybrid carrier decision surface v1, the brand intake judgment-trace dry run v1, and this artifact into a single current-architecture document.</li>
+</ul>
+<p class="doc-body">It does not supersede the apex definition-layer artifact, the four Phase 1 mode sketches, the Phase 1 cross-mode synthesis, the Phase 2 deepenings, the structured IA model v1, the normative-force pass v1, the brand-system hybrid carrier decision surface v1, the brand intake judgment-trace dry run v1, the campaign-mode fork-resolver Phase D findings, milestone 8, or milestone 9. Those remain authoritative for their subject matter; this artifact reads them at reference-function and discretion-decomposition depth without re-deriving content.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="anchor-documents" class="doc-section-title">Anchor Documents</h3>
+<section class="doc-section">
+<h4 id="architectural-framing-this-artifact-reads-against" class="doc-subsection-title">Architectural framing this artifact reads against</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a>: current-architecture front door; <em>Layers</em>, <em>Carriers</em>, <em>Held Questions</em></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-apex-definition-layer-v1.md</code></a>: apex definition-layer artifact; three Named Limitations</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v1.md" class="surface-text-link"><code class="doc-code">docs/structured-ia-model-v1.md</code></a>: canonical structured form (prose + YAML appendix)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-redirection-note-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-redirection-note-v1.md</code></a>: the IA layered-content redirection that opened the trajectory this artifact extends</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="phase-1-mode-sketches--synthesis" class="doc-subsection-title">Phase 1 mode sketches + synthesis</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="ia-layered-content-sketch-sku-driven-mode-v1.html" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-sku-driven-mode-v1.md</code></a>: SKU-driven mode layered-content articulation</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-collection-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-collection-mode-v1.md</code></a>: collection / merchandising mode layered-content articulation</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-marketing-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-marketing-mode-v1.md</code></a>: marketing / message-driven mode layered-content articulation</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-campaign-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-campaign-mode-v1.md</code></a>: brand campaign / editorial mode layered-content articulation</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-cross-mode-synthesis-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-cross-mode-synthesis-v1.md</code></a>: Phase 1 cross-mode synthesis; carrier-status matrix</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="phase-2-deepenings--fallback-pressure" class="doc-subsection-title">Phase 2 deepenings + fallback pressure</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md</code></a>: photography style guide → IA mapping</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-asset-library-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-asset-library-to-ia-mapping-v1.md</code></a>: asset library → IA mapping</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-brand-platform-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-brand-platform-to-ia-mapping-v1.md</code></a>: brand platform → IA mapping (abstraction-angle pressure on brand-system layer)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md</code></a>: VIS → IA mapping (concrete-constants-angle pressure on brand-system layer)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-architecture-sketch-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-digestion-architecture-sketch-v1.md</code></a>: Phase 2 opening sketch</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-sparse-articulation-fallback-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-sparse-articulation-fallback-pressure-v1.md</code></a>: sparse-articulation fallback pressure; six-layer fallback chain; operator-judgment-load-bearing under stress</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="post-milestone-9-pressure-sequence" class="doc-subsection-title">Post-milestone-9 pressure sequence</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a>: six-kind normative-force model; force-kind criterion set</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-hybrid-carrier-decision-surface-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-hybrid-carrier-decision-surface-v1.md</code></a>: brand-system three-shape decision surface</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-intake-judgment-trace-dry-run-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-intake-judgment-trace-dry-run-v1.md</code></a>: brand intake judgment-trace dry run; sparse-articulation walk</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="operational-evidence-the-model-pressures-against" class="doc-subsection-title">Operational evidence the model pressures against</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-a-findings-pkt-sku-009.md" class="surface-text-link"><code class="doc-code">docs/full-flow-path-a-findings-pkt-sku-009.md</code></a>: PKT-SKU-009 full-flow operational evidence</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/full-flow-path-b-findings-pkt-sku-010.md" class="surface-text-link"><code class="doc-code">docs/full-flow-path-b-findings-pkt-sku-010.md</code></a>: PKT-SKU-010 full-flow operational evidence</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/collection-mode-operational-test-findings-v1.md" class="surface-text-link"><code class="doc-code">docs/collection-mode-operational-test-findings-v1.md</code></a>: PKT-COLL-001 operational deflation evidence</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md" class="surface-text-link"><code class="doc-code">docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md</code></a>: PKT-CAMP-004 bounded <code class="doc-code">refines</code> reading; curation semantic split</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/airtable-marketing-message-driven-cycle-1-findings-v1.md" class="surface-text-link"><code class="doc-code">docs/airtable-marketing-message-driven-cycle-1-findings-v1.md</code></a>: PKT-MSG-001 structural shape proof</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="plateau-markers" class="doc-subsection-title">Plateau markers</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md</code></a>: current plateau</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-8-phase-2-structured-model-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-8-phase-2-structured-model-plateau.md</code></a>: prior plateau</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="workflow-framing" class="doc-subsection-title">Workflow framing</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/AGENTS.md" class="surface-text-link"><code class="doc-code">AGENTS.md</code></a>: repo-local workflow rules</li>
+</ul>
+</div>
+</section>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/layered-reference-and-discretion-architecture-v1.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../layered-reference-and-discretion-architecture-v1.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li><a href="architecture.html">architecture</a></li>
+      <li><a href="method.html">method</a></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li><a href="structured-ia-model-v2.html">structured IA model v2</a></li>
+      <li data-surface-nav-current></li>
+      <li><a href="brand-system-input-cross-category-synthesis-v1.html">brand-system input: cross-category synthesis</a></li>
+      <li><a href="ia-layered-content-sketch-sku-driven-mode-v1.html">IA layered content sketch: SKU-driven mode</a></li>
+      <li><a href="layer-disambiguation-note-v1.html">layer disambiguation note</a></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li><a href="visual-payload-architecture-v2.html">visual payload architecture v2</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/layered-reference-and-discretion-architecture-v1.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../layered-reference-and-discretion-architecture-v1.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

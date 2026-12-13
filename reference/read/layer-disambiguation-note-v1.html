@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // layer disambiguation note</title>
+<meta name="description" content="Layer Disambiguation">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/layer-disambiguation-note-v1.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // layer disambiguation note">
+<meta property="og:description" content="Layer Disambiguation">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/layer-disambiguation-note-v1.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // layer disambiguation note">
+<meta name="twitter:description" content="Layer Disambiguation">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/layer-disambiguation-note-v1.md">
+<meta name="source-sha256" content="cfa28a2e8d01257dd80a57bc0081ee00e5577f03c6b78b57bd8a735f543dd5f0">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">layer disambiguation note</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="layer-disambiguation" class="doc-title">Layer Disambiguation</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>layer-disambiguation-note-v1.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">5806 B &middot;</span> <span class="doc-meta-item">source sha256 cfa28a2e8d01</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/layer-disambiguation-note-v1.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../layer-disambiguation-note-v1.md">raw .md</a></div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#reconciling-the-3--5--7--and-8-layer-models">Reconciling the 3-, 5-, 7-, and 8-layer models</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#why-this-note-exists">Why this note exists</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#the-four-meanings-of-layer">The four meanings of &quot;layer&quot;</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#how-the-historical-counts-reconcile">How the historical counts reconcile</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#current--historical--held">Current / historical / held</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#why-the-eight-ia-layers-list-is-a-mixed-list">Why the &quot;eight IA layers&quot; list is a mixed list</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#implication-for-diagrams">Implication for diagrams</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#status">Status</a>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h4 id="reconciling-the-3--5--7--and-8-layer-models" class="doc-subsection-title">Reconciling the 3-, 5-, 7-, and 8-layer models</h4>
+</section>
+<section class="doc-section">
+<h3 id="why-this-note-exists" class="doc-section-title">Why this note exists</h3>
+<div class="doc-prose">
+<p class="doc-body">The word &quot;layer&quot; has been used in this project to mean four different things. Because several of those meanings have similar counts, the various &quot;N-layer&quot; framings (3, 5, 6, 7, 8) have never lined up one-to-one — and the current architecture's &quot;eight IA layers&quot; list quietly spans two of the meanings. This note names the four meanings so the word stops carrying ambiguity into the architecture docs and into any diagram built from them.</p>
+<p class="doc-body">It is a deconfliction reference, not a new model. The architecture in <a href="architecture.html" class="surface-text-link">architecture.md</a> is unchanged; this note explains how to read its layer vocabulary.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="the-four-meanings-of-layer" class="doc-section-title">The four meanings of &quot;layer&quot;</h3>
+<div class="doc-prose">
+<p class="doc-body">&quot;Layer&quot; has been used for four orthogonal architectural dimensions:</p>
+<p class="doc-body"><strong>Axis A // Ontology — what <em>kinds</em> of information exist.</strong>
+intent (business / creative) · inputs · constraints · outputs · governance — and, in earlier framing, orchestration. This is the definition-layer grammar: the categories of information the system structures, independent of where they live or when they are produced. Counted as five, six, or seven depending on whether intent is split and whether orchestration and creative discretion are listed as their own items. Orientation aid: the ontology tree diagram (<a href="../diagrams/asset-pipeline-ASK_ontology-tree.html" class="surface-text-link"><code class="doc-code">docs/diagrams/asset-pipeline-ASK_ontology-tree.html</code></a>) draws this axis — illustrative only; this prose is authoritative.</p>
+<p class="doc-body"><strong>Axis B // Inheritance — <em>where</em> information lives, and how it inherits, overrides, and combines.</strong>
+brand-system → category / product-class → collection / mode-specific → packet → slot. This is the layered IA the current work foregrounds: what is shared upstream, what becomes specific downstream, and how downstream layers inherit from or override upstream ones across the four worked-example modes. Orientation aid: the inheritance spine diagram (<a href="../diagrams/asset-pipeline-ASK_inheritance-spine.html" class="surface-text-link"><code class="doc-code">docs/diagrams/asset-pipeline-ASK_inheritance-spine.html</code></a>) draws this axis — illustrative only; this prose is authoritative.</p>
+<p class="doc-body"><strong>Axis C // Variation — what is <em>shared versus what varies</em>.</strong>
+universal structure · workflow-stream variation · brand-specific overlay. An early three-part model. <strong>Historical, not current doctrine.</strong> The question it asked — what is mode-independent versus mode- or brand-specific — survives in the current position that the schema is mode-independent at the structural level, but the three-tier framing itself is superseded and is retained here only for continuity.</p>
+<p class="doc-body"><strong>Axis D // Runtime — <em>when</em> in the production flow.</strong>
+candidate generation → curation seam → governed asset — and, at the verification level, the ingest → transformation → output → release-readiness seams. These are stages in the generation-to-governance flow: not places where content lives, and not kinds of content.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="how-the-historical-counts-reconcile" class="doc-section-title">How the historical counts reconcile</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>3</strong> = Axis C (universal structure / workflow-stream variation / brand-specific overlay).</li>
+<li class="doc-body"><strong>5</strong> = either Axis A in a five-part ontology framing (inputs / constraints / creative discretion / required outputs / decision ownership — the framing used in the public write-up that foregrounds creative discretion; see the article series linked from <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/README.md" class="surface-text-link">README.md</a>), <strong>or</strong> Axis B counted as brand / category / collection / packet / slot. These two &quot;fives&quot; are different dimensions that happen to share a count — the most common single source of the confusion.</li>
+<li class="doc-body"><strong>6 / 7</strong> = Axis A, with intent as one bucket (six) or split into business and creative intent (seven).</li>
+<li class="doc-body"><strong>8</strong> = the current architecture's &quot;eight IA layers,&quot; which is <strong>Axis B and Axis D combined</strong> — five scope layers plus three runtime stages.</li>
+</ul>
+<p class="doc-body">The five-part ontology framing and the six/seven-part one are the <em>same</em> dimension (Axis A) counted differently: foreground creative discretion as its own item, fold the two intents upward, drop orchestration — and seven becomes five. They were never in conflict.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="current--historical--held" class="doc-section-title">Current / historical / held</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Axis A — current as a concept</strong>, in matured form (the normative-force kinds and the reference-function taxonomy carry it); the early six/seven-part &quot;universal schema&quot; enumeration is historical phrasing.</li>
+<li class="doc-body"><strong>Axis B — current and foregrounded</strong> (the layered IA; the headline architectural work). Note its own evolution: the early &quot;collection&quot; layer generalized into the mode-specific layer.</li>
+<li class="doc-body"><strong>Axis C — historical / superseded.</strong> Retained for continuity; not current doctrine.</li>
+<li class="doc-body"><strong>Axis D — current</strong>, but presented inside the eight-layer list rather than as a separate dimension.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="why-the-eight-ia-layers-list-is-a-mixed-list" class="doc-section-title">Why the &quot;eight IA layers&quot; list is a mixed list</h3>
+<div class="doc-prose">
+<p class="doc-body"><a href="architecture.html" class="surface-text-link">architecture.md</a> lists eight IA layers. Five of them — brand-system, category / product-class, mode-specific, packet, slot — are <strong>Axis B</strong> (scope / inheritance). Three — candidate generation, curation seam, governed asset — are <strong>Axis D</strong> (runtime / process). The eight-layer count is preserved there for continuity; architecture.md now labels the two groups, and this note records why the single list spans two meanings.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="implication-for-diagrams" class="doc-section-title">Implication for diagrams</h3>
+<div class="doc-prose">
+<p class="doc-body">A diagram of &quot;the layers&quot; should depict <strong>one axis at a time</strong>, and name which. Collapsing axes into a single figure reproduces exactly the ambiguity this note exists to remove. A scope / inheritance picture (Axis B) and an ontology picture (Axis A) are different diagrams; neither is &quot;the&quot; layer diagram.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="status" class="doc-section-title">Status</h3>
+<div class="doc-prose">
+<p class="doc-body">Deconfliction reference. It does not change the architecture, introduce a new model, or migrate other conceptual content. It records how to read the existing layer vocabulary so the word &quot;layer&quot; stops meaning four things at once.</p>
+</div>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/layer-disambiguation-note-v1.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../layer-disambiguation-note-v1.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li><a href="architecture.html">architecture</a></li>
+      <li><a href="method.html">method</a></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li><a href="structured-ia-model-v2.html">structured IA model v2</a></li>
+      <li><a href="layered-reference-and-discretion-architecture-v1.html">layered reference and discretion architecture</a></li>
+      <li><a href="brand-system-input-cross-category-synthesis-v1.html">brand-system input: cross-category synthesis</a></li>
+      <li><a href="ia-layered-content-sketch-sku-driven-mode-v1.html">IA layered content sketch: SKU-driven mode</a></li>
+      <li data-surface-nav-current></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li><a href="visual-payload-architecture-v2.html">visual payload architecture v2</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/layer-disambiguation-note-v1.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../layer-disambiguation-note-v1.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // structured IA model v2</title>
+<meta name="description" content="Structured IA Model v2">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/structured-ia-model-v2.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // structured IA model v2">
+<meta property="og:description" content="Structured IA Model v2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/structured-ia-model-v2.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // structured IA model v2">
+<meta name="twitter:description" content="Structured IA Model v2">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/structured-ia-model-v2.md">
+<meta name="source-sha256" content="18f2391eec020ba2079417f5649c410682c59df22a9e0a336cd1c4fe542f5c1f">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">structured IA model v2</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="structured-ia-model-v2" class="doc-title">Structured IA Model v2</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>structured-ia-model-v2.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">44680 B &middot;</span> <span class="doc-meta-item">source sha256 18f2391eec02</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v2.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../structured-ia-model-v2.md">raw .md</a></div>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#posture">Posture</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-v1-carried">What v1 Carried</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#v1-structured-appendix-scope">v1 structured appendix scope</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#v1-prose-explicitly-carried-and-v2-preserves">v1 prose explicitly carried (and v2 preserves)</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#why-v1-is-now-conceptually-behind-milestone-10">Why v1 is now conceptually behind milestone 10</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-milestone-10-may-have-made-structurally-stable">What Milestone 10 May Have Made Structurally Stable</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#stable-enough-to-enumerate-v2-adds">Stable enough to enumerate (v2 adds)</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#updated-v1-keys">Updated v1 keys</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#stable-but-explicitly-not-added">Stable but explicitly not added</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#what-should-remain-prose--held">What Should Remain Prose / Held</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#carried-forward-from-v1-unchanged">Carried forward from v1 (unchanged)</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#new-held-content-surfaced-through-milestone-10">New held content surfaced through milestone 10</a></li>
+</ul>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#candidate-structured-appendix-shape">Candidate Structured Appendix Shape</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#v2-vs-options-decision">v2 vs Options Decision</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#relationship-to-future-pressure-surfaces">Relationship to Future Pressure Surfaces</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#earned-vs-held">Earned vs Held</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#self-superseding-clause">Self-Superseding Clause</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#anchor-documents">Anchor Documents</a>
+<ul class="doc-toc-list doc-hierarchy">
+<li><a class="doc-toc-link surface-text-link" href="#direct-predecessor">Direct predecessor</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#milestone-10-absorption-surface">Milestone-10 absorption surface</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#earned-since-v1-architectural-framing">Earned-since-v1 architectural framing</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#the-six-phase-2-input-category-deepenings">The six Phase 2 input-category deepenings</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#phase-1--phase-2-framing">Phase 1 + Phase 2 framing</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#apex-and-architectural-pass-predecessors">Apex and architectural-pass predecessors</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#plateau-markers">Plateau markers</a></li>
+<li><a class="doc-toc-link surface-text-link" href="#workflow-framing">Workflow framing</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="posture" class="doc-section-title">Posture</h3>
+<div class="doc-prose">
+<pre class="doc-pre">hybrid prose + structured appendix artifact
+v2 of the canonical structured IA model
+prose primary, structured appendix secondary
+structured-form attempt at milestone 10 absorption depth
+not schema
+not JSON Schema
+not Pydantic
+not validator integration
+not Airtable
+not orchestration spec
+not architecture.md rewrite
+not brand-system carrier-decision resolution
+not held-candidate adjudication
+not milestone
+not final doctrine
+does not resolve held questions
+does not resolve apex Named Limitations
+self-superseding once a subsequent operational test, structured form, or front-door rewrite absorbs it</pre>
+<p class="doc-body">This artifact is v2 of the hybrid structured IA model. It supersedes <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v1.md" class="surface-text-link"><code class="doc-code">docs/structured-ia-model-v1.md</code></a> at the structured-form layer while preserving v1's posture and discipline (hybrid prose + small YAML appendix; structure earns its keep when operational pressure or substantively-earned conceptual claims accumulate; held content stays prose).</p>
+<p class="doc-body">Per ASK direction following milestone 10, the v2 question is not &quot;build schema?&quot; but <strong>what can the structured appendix now carry without lying?</strong> v1 predates the post-milestone-9 pressure sequence (PR #235–#238), the layered reference and discretion architecture (PR #239), the layered intake architecture (PR #241), the application-guidelines and past-campaigns deepenings (PR #242 + #243), the six-category cross-category synthesis (PR #244), and the milestone-10 absorption (PR #245). v2 absorbs the stable enumeration that work has earned without overcommitting on what remains held.</p>
+<p class="doc-body">It is not the architecture rewrite, not a Pydantic schema, not a validator integration, and not a resolution of any held question. It is the stable enumeration of what Phase 1 + Phase 2 work has earned through milestone 10, lifted into a compact structured form that future work can consume programmatically when consumption is needed — and a prose articulation of everything the structured form intentionally does not carry.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="what-v1-carried" class="doc-section-title">What v1 Carried</h3>
+<section class="doc-section">
+<h4 id="v1-structured-appendix-scope" class="doc-subsection-title">v1 structured appendix scope</h4>
+<div class="doc-prose">
+<p class="doc-body">v1's YAML appendix encoded:</p>
+<ul class="read-list">
+<li class="doc-body">The eight IA layer names (<code class="doc-code">ia_layers</code>)</li>
+<li class="doc-body">The four worked-example mode names (<code class="doc-code">worked_example_modes</code>)</li>
+<li class="doc-body">The mode-specific layer mapping (<code class="doc-code">mode_specific_layers</code>)</li>
+<li class="doc-body">The five carrier types (<code class="doc-code">carrier_types</code>)</li>
+<li class="doc-body">The six brand-system input categories (<code class="doc-code">brand_system_input_categories</code>)</li>
+<li class="doc-body">The three then-deepened input categories (<code class="doc-code">deepened_input_categories</code>)</li>
+<li class="doc-body">The six-layer fallback chain (<code class="doc-code">fallback_chain</code>)</li>
+<li class="doc-body">The five carrier-status values (<code class="doc-code">carrier_status_values</code>)</li>
+<li class="doc-body">Six held-question category markers (<code class="doc-code">held_questions</code>)</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="v1-prose-explicitly-carried-and-v2-preserves" class="doc-subsection-title">v1 prose explicitly carried (and v2 preserves)</h4>
+<div class="doc-prose">
+<p class="doc-body">v1's prose narrative carried what the appendix could not honestly encode at v1 evidence depth:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Operator-judgment paths.</strong> Procedural content not data; not modeled.</li>
+<li class="doc-body"><strong>Inferred-not-stated semantics.</strong> Discipline carried as prose convention; paper-pressed structural-carrier candidates not earned.</li>
+<li class="doc-body"><strong>Fallback-chain interpretation.</strong> The chain's <em>order</em> is in the appendix; the chain's <em>semantics</em> (when the operator escalates; what marking-as-derived requires) is in prose.</li>
+<li class="doc-body"><strong>Held / unearned schema candidates</strong> — fourteen-plus candidates (composite-anchor mutations; reference-type tag with two divergent proposals; structured slot-message-element fields; selection_axis enum; brand_platforms entity; approval-state metadata; rejected_assets entity; articulation_state flag; derivation_basis field; fallback_chain_position annotation; worked_example_defaults carrier; contradiction_log entity; aspect-ratio-as-attribute; per-mode role-typical aesthetic constraints).</li>
+<li class="doc-body"><strong>Curation-premise pressure question</strong> — held as a marker; substantive content in prose.</li>
+<li class="doc-body"><strong>Apex Named Limitations</strong> — held as a marker; substantive content in prose.</li>
+<li class="doc-body"><strong>Per-category carrier-status distribution</strong> — detail lives in the Phase 2 deepenings; only the categories themselves in the appendix.</li>
+<li class="doc-body"><strong>Mode-specific content per layer</strong> — detail lives in the Phase 1 sketches; only the layer names + mapping in the appendix.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="why-v1-is-now-conceptually-behind-milestone-10" class="doc-subsection-title">Why v1 is now conceptually behind milestone 10</h4>
+<div class="doc-prose">
+<p class="doc-body">Five things have changed since v1 in ways that affect what the structured form can honestly carry:</p>
+<ol class="read-list">
+<li class="doc-body"><strong>Six-kind normative-force vocabulary</strong> earned via the post-milestone-9 normative-force pass v1 (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a>). Pressured against PKT-SKU-009, PKT-COLL-001, PKT-CAMP-004; survived; absorbed into the architecture front door.</li>
+<li class="doc-body"><strong>Nine-fold reference-function taxonomy + nine-site discretion decomposition</strong> earned via PR #239 (<a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link"><code class="doc-code">docs/layered-reference-and-discretion-architecture-v1.md</code></a>). Pressured against PKT-SKU-009, PKT-COLL-001, PKT-CAMP-004, PKT-MSG-001; survived the four pressure cases plus a dining-vs-bedroom conceptual contrast; absorbed via PR #240.</li>
+<li class="doc-body"><strong>Seven-stage extraction sequence + operator-authored vs inferred-not-stated distinction</strong> earned via PR #241 (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-layered-intake-architecture-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-digestion-layered-intake-architecture-v1.md</code></a>). The sequence behaves as a default graph with conditional jump-points and back-feedback edges per the PR #244 refinement.</li>
+<li class="doc-body"><strong>Two further input-category deepenings</strong> earned via PR #242 + PR #243; all six brand-system input categories are now at deepening depth.</li>
+<li class="doc-body"><strong>Four-bucket category function classification + nine-relation cross-category vocabulary</strong> earned via PR #244 (<a href="brand-system-input-cross-category-synthesis-v1.html" class="surface-text-link"><code class="doc-code">docs/brand-system-input-cross-category-synthesis-v1.md</code></a>). The brand-system structural decision's hybrid implication sharpened from three zones to five or six zones; absorbed at milestone 10.</li>
+</ol>
+<p class="doc-body">v1's appendix omits all five additions. The omissions were honest at v1 time; they are no longer.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="what-milestone-10-may-have-made-structurally-stable" class="doc-section-title">What Milestone 10 May Have Made Structurally Stable</h3>
+<div class="doc-prose">
+<p class="doc-body">The v2 question for each candidate vocabulary: <em>is this stable enough to enumerate by name without further qualification?</em> The answer differs across the candidates.</p>
+</div>
+<section class="doc-section">
+<h4 id="stable-enough-to-enumerate-v2-adds" class="doc-subsection-title">Stable enough to enumerate (v2 adds)</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Six-kind normative-force vocabulary.</strong> Earned via the normative-force pass v1; pressured against three PKTs at current evidence depth and survived. The six kinds (descriptive / directive / constraint / reference / judgment / governance) are referenced by name across architecture.md and across PR #239 + PR #244 without disambiguation. Each kind is sufficiently distinct from the others that enumeration carries information beyond the names. <strong>Add to v2 as <code class="doc-code">normative_force_kinds</code>.</strong></p>
+<p class="doc-body"><strong>Nine-fold reference-function taxonomy.</strong> Earned via PR #239; pressured against four PKTs plus a cross-category conceptual contrast and survived. The nine functions (brand-system reference; category / product-class reference; collection / family-coherence reference; campaign-world reference; marketing / message reference; product-truth image; slot-level composition / crop / role reference; negative / avoid reference; governed-output continuity reference) are distinct in the carriers they currently use, the layers they live at, and the confusion patterns they avoid. The taxonomy is conceptual cut, not carrier modeling — encoding the names is honest; encoding their carrier shapes would be premature schema. <strong>Add to v2 as <code class="doc-code">reference_functions</code>.</strong></p>
+<p class="doc-body"><strong>Nine-site discretion decomposition.</strong> Earned via PR #239; per-site trace-gap analysis pressured against the same four PKTs. The nine sites (brand digestion; reference selection; layer translation; packet authorship; slot authorship; prompt remediation; candidate selection; governance-bearing curation; override / exception handling) are distinct in the kinds of decisions they involve and the trace they currently leave. The decomposition is conceptual cut, not procedure modeling — encoding the names is honest. <strong>Add to v2 as <code class="doc-code">discretion_sites</code>.</strong></p>
+<p class="doc-body"><strong>Discretion classification (four kinds).</strong> PR #239 classified each discretion site as authorship-bearing / confirmation-bearing / governance-bearing / procedural. The four-way split is the curation semantic split (per milestone 9 + Phase D fork-resolver test) generalized across the nine discretion sites. <strong>Add to v2 as <code class="doc-code">discretion_kinds</code></strong> — small enumeration that pairs with <code class="doc-code">discretion_sites</code>.</p>
+<p class="doc-body"><strong>Seven-stage extraction sequence.</strong> Earned via PR #241 with the seven stages (<code class="doc-code">evidence → articulated conventions → abstraction → application → validation → defaults → inference/authorship</code>). PR #244 refined the sequence's behavior to <em>default graph with conditional jump-points and back-feedback edges</em> (Stage 5 // Validation may move earlier under stale-articulation or more-operationally-credible cases; Stage 7 // Inference/Authorship operates as per-condition back-stop, not only final-stage fallback). <strong>Add to v2 as <code class="doc-code">extraction_sequence</code> with <code class="doc-code">default_order</code> (the seven stages) and <code class="doc-code">behavior</code> (the default-graph descriptor).</strong></p>
+<p class="doc-body"><strong>Four-bucket category function classification.</strong> Earned via PR #244. The six brand-system input categories map onto four buckets: evidence (asset library; past campaigns); articulation (brand platform; visual identity system; photography style guide); application (application guidelines); validation (past campaigns operates here too — past campaigns occupies both evidence AND validation buckets per its dual role). The classification is conceptual function cut, not content shape. <strong>Add to v2 as <code class="doc-code">category_function_buckets</code></strong> — the four bucket names — plus a per-category-bucket mapping that handles past campaigns' dual occupancy.</p>
+<p class="doc-body"><strong>Nine-relation cross-category vocabulary.</strong> Earned via PR #244. The relations (validates / contradicts / supersedes / operationalizes / demonstrates / abstracts / constrains / inherits / defers / fails-to-answer) describe how categories bear on one another in the intake architecture. The vocabulary is conceptual relation set, not pair modeling — encoding the relation names is honest; encoding the specific pairs (e.g., asset-library validates photography-style-guide) would be carrier modeling that the synthesis explicitly declined. <strong>Add to v2 as <code class="doc-code">cross_category_relations</code>.</strong></p>
+<p class="doc-body"><strong>Five trace dimensions (named at PR #241 dry run).</strong> Earned via the brand intake judgment-trace dry run v1 (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-intake-judgment-trace-dry-run-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-intake-judgment-trace-dry-run-v1.md</code></a>). The five dimensions (presence-of-inspection; articulation-state; chain-position; derivation-basis; contradiction-resolution) emerged from one walk on one synthetic stack and survived as named dimensions across PR #241 + PR #243 + PR #244. The dimension names are stable; carrier representations remain held. <strong>Add to v2 as <code class="doc-code">trace_dimensions.named_at_dry_run</code></strong> — names only.</p>
+<p class="doc-body"><strong>One trace-dimension candidate surfaced post-dry-run (temporal-state).</strong> Surfaced via PR #243 past-campaigns deepening as a candidate sixth trace dimension distinct from the five. Past-campaigns intake stresses scale-legibility at a dimension the dry run's five dimensions do not cleanly cover — current vs historical vs superseded classification per content piece. The candidate is paper-pressed across PR #243 + PR #244 trace requirements + milestone 10. <strong>Add to v2 as <code class="doc-code">trace_dimensions.candidates_surfaced_post_dry_run</code> — temporal_state</strong>, marked explicitly as candidate (held; not promoted to a primary trace dimension).</p>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="updated-v1-keys" class="doc-subsection-title">Updated v1 keys</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong><code class="doc-code">deepened_input_categories</code>.</strong> v1 listed three. With PRs #242 + #243 + the four prior deepenings, all six brand-system input categories are now at deepening depth. Update v1's three-entry list to all six.</p>
+<p class="doc-body"><strong><code class="doc-code">carrier_types</code>.</strong> v1's five carrier types (prose; structural; visual-reference; governance; held-candidate) carry forward. The Phase 2 work and the cross-category synthesis did not surface a new carrier type that warrants enumeration here; the five hold.</p>
+<p class="doc-body"><strong><code class="doc-code">held_questions</code>.</strong> Add new markers for milestone-10-era held architectural questions:</p>
+<ul class="read-list">
+<li class="doc-body"><code class="doc-code">brand_system_structural_decision</code> — sharpened from three-zone to five-or-six-zone hybrid implication; held.</li>
+<li class="doc-body"><code class="doc-code">extraction_sequence_jump_point_behavior_under_operational_pressure</code> — the default-graph behavior is articulated in <code class="doc-code">extraction_sequence.behavior</code> but its operational behavior under stress is unearned.</li>
+<li class="doc-body"><code class="doc-code">temporal_state_trace_carrier</code> — the candidate sixth trace dimension is enumerated under <code class="doc-code">trace_dimensions.candidates_surfaced_post_dry_run</code>; carrier shape held.</li>
+<li class="doc-body"><code class="doc-code">operator_authored_vs_inferred_not_stated_carrier_question</code> — PR #241 articulated the architectural distinction; whether and how to encode it as a derivation-basis sub-classification is held.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="stable-but-explicitly-not-added" class="doc-subsection-title">Stable but explicitly not added</h4>
+<div class="doc-prose">
+<p class="doc-body"><strong>Five-or-six-zone hybrid implication for the brand-system layer.</strong> This is the synthesis pressure-analysis OF the brand-system structural decision, not stable doctrine. The decision itself is held; the zones are descriptive analysis of what hybrid would imply IF hybrid is the surviving shape. The architecture has not chosen hybrid; encoding the zones structurally would imply more carrier-shape commitment than the architecture has earned. <strong>Stays in prose</strong> (per architecture.md's Brand-System Layer Status section + PR #244 + this artifact's Section 4).</p>
+<p class="doc-body"><strong>Specific cross-category relation pairs (e.g., asset-library validates photography-style-guide).</strong> The relation vocabulary (<code class="doc-code">cross_category_relations</code>) is enumerated; the specific pairs the synthesis named are paper claims at conceptual depth, not earned through operational pressure. Encoding pair-by-pair would imply an asserted dependency graph the architecture has not operationally validated. <strong>Stays in prose</strong> (in PR #244 Section 4).</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="what-should-remain-prose--held" class="doc-section-title">What Should Remain Prose / Held</h3>
+<div class="doc-prose">
+<p class="doc-body">Per the v1 doctrine (&quot;structure earns its keep over prose by observed operational pressure&quot;), v2 carries forward all of v1's omissions plus the new candidates surfaced through milestone 10.</p>
+</div>
+<section class="doc-section">
+<h4 id="carried-forward-from-v1-unchanged" class="doc-subsection-title">Carried forward from v1 (unchanged)</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Operator-judgment paths.</strong> Procedural content; not data.</li>
+<li class="doc-body"><strong>Inferred-not-stated semantics.</strong> Discipline carried as prose convention.</li>
+<li class="doc-body"><strong>Fallback-chain interpretation.</strong> Order in appendix; semantics in prose.</li>
+<li class="doc-body"><strong>All v1 held / unearned schema candidates.</strong> Composite-anchor mutations; reference-type tag (with two divergent proposals); structured slot-message-element fields; selection_axis enum; brand_platforms entity; approval-state metadata; rejected_assets entity; articulation_state flag; derivation_basis field; fallback_chain_position annotation; worked_example_defaults carrier; contradiction_log entity; aspect-ratio-as-attribute; per-mode role-typical aesthetic constraints.</li>
+<li class="doc-body"><strong>Curation-premise pressure question.</strong> Bounded <code class="doc-code">refines</code> reading at PKT-CAMP-004 scope per milestone 9; held.</li>
+<li class="doc-body"><strong>Apex Named Limitations.</strong> All three carried forward; status sharpened by Phase 2 deepenings + PR #244 cross-category angle.</li>
+<li class="doc-body"><strong>Per-category carrier-status distribution.</strong> Lives in deepenings.</li>
+<li class="doc-body"><strong>Mode-specific content per layer.</strong> Lives in Phase 1 sketches.</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="new-held-content-surfaced-through-milestone-10" class="doc-subsection-title">New held content surfaced through milestone 10</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><strong>Brand-system structural carrier decision.</strong> Three live shapes (first-class throughout / terminal operator-mediated / hybrid; hybrid most likely on current evidence). Hybrid implication sharpened from three zones (PR #241) to five or six zones (PR #244). Decision held.</li>
+<li class="doc-body"><strong>Specific carrier shapes for any of the five-or-six zones.</strong> Stable brand-wide constants + approved references; prose / operator-mediated translation for abstraction and articulated conventions; per-touchpoint and per-mode constraint structural representation; governed-output continuity reference elevation; temporal-state trace dimension; intake-time judgment trace zone. Each zone names a carrier-pressure region; carrier shape held in each.</li>
+<li class="doc-body"><strong>Temporal-state trace carrier.</strong> Candidate sixth trace dimension (current / historical / superseded classification) for past-campaigns content. Enumerated under <code class="doc-code">trace_dimensions.candidates_surfaced_post_dry_run</code>; carrier shape held.</li>
+<li class="doc-body"><strong>Derivation-basis sub-classification including operator-authored.</strong> PR #241 named operator-authored as architecturally distinct from inferred-not-stated. Whether to encode as a fifth derivation-basis value (lifted-verbatim / inferred-from-evidence / worked-example-default / unresolved-marked / operator-authored) is held; sub-classification not promoted in v2.</li>
+<li class="doc-body"><strong>Per-touchpoint schema</strong> for application-guidelines content. Aspect-ratio-as-attribute and per-touchpoint approval-rule candidates paper-pressed in PR #242; held.</li>
+<li class="doc-body"><strong>Governed-output continuity carrier.</strong> Past-campaigns content uniquely contributes structurally-recognizable content at the governed-asset layer via PR #239's ninth reference function. Whether to elevate <code class="doc-code">reference_assets</code> linkage with a continuity-reference-as-derivative-input carrier is held.</li>
+<li class="doc-body"><strong>Continuity-breaking intake trace.</strong> The architecture's scale-legibility frontier at the brand-digestion site relies on operator-continuous interpretation. PR #241's dry run named the conditional pressure path bound to a multi-operator or continuity-breaking scale condition untested. Carrier shape held.</li>
+<li class="doc-body"><strong>Held-candidate adjudication.</strong> With the v2 expansion, the held-candidate inventory now spans 16+ candidates. No adjudication map; each candidate remains paper-pressed.</li>
+<li class="doc-body"><strong>Operationally untested claims.</strong> The cross-category relation pairs PR #244 names are paper claims at conceptual depth. The seven-stage extraction sequence's default-graph behavior is paper claim at synthesis depth. Neither has been operationally pressured at full-flow depth across multiple modes.</li>
+</ul>
+<p class="doc-body">The omissions are not aspirational placeholders. They are content that current evidence treats more honestly in prose than in structure.</p>
+</div>
+</section>
+</section>
+<section class="doc-section">
+<h3 id="candidate-structured-appendix-shape" class="doc-section-title">Candidate Structured Appendix Shape</h3>
+<div class="doc-prose">
+<p class="doc-body">The YAML below is v2's proposed structured appendix. It preserves v1's nine top-level keys (with <code class="doc-code">deepened_input_categories</code> updated and <code class="doc-code">held_questions</code> extended) and adds eight new top-level keys for the milestone-10-stable enumerations.</p>
+<pre class="doc-pre"># Structured IA model v2 — appendix
+# Carries only stable / earned-enough enumeration extracted from
+# Phase 1 + Phase 2 work through milestone 10.
+#
+# Held questions and paper-pressed structural-carrier candidates remain
+# in the prose above; this YAML does not encode them.
+#
+# Growing this appendix requires the v51 doctrine criterion: observed
+# operational pressure surfaces a need OR substantively-earned conceptual
+# claims accumulate at synthesis depth.
+#
+# v2 changes from v1:
+#   - deepened_input_categories: now all six (PR #242 + PR #243)
+#   - held_questions: extended with milestone-10-era markers
+#   - new keys: normative_force_kinds; reference_functions; discretion_sites;
+#     discretion_kinds; extraction_sequence; category_function_buckets;
+#     category_function_assignments; cross_category_relations;
+#     trace_dimensions
+
+# === v1 keys (carried forward) ===
+
+ia_layers:
+  - brand_system
+  - category_product_class
+  - mode_specific
+  - packet
+  - slot
+  - candidate_generation
+  - curation_seam
+  - governed_asset
+
+worked_example_modes:
+  - sku_driven
+  - collection_merchandising
+  - marketing_message_driven
+  - brand_campaign_editorial
+
+mode_specific_layers:
+  sku_driven: []
+  collection_merchandising:
+    - collection_grouping
+  marketing_message_driven:
+    - message_offer_communication
+  brand_campaign_editorial:
+    - campaign_concept
+    - review_context_campaign_world_coherence
+
+carrier_types:
+  - prose_carrier
+  - structural_carrier
+  - visual_reference_carrier
+  - governance_carrier
+  - held_candidate
+
+brand_system_input_categories:
+  - brand_platform
+  - visual_identity_system
+  - photography_image_style_guide
+  - asset_library
+  - application_guidelines
+  - past_campaigns
+
+# v2 update: all six now deepened.
+deepened_input_categories:
+  - photography_image_style_guide
+  - asset_library
+  - brand_platform
+  - visual_identity_system
+  - application_guidelines
+  - past_campaigns
+
+# Ordered: most authoritative first; deepest fallback last.
+fallback_chain:
+  - asset_library
+  - photography_image_style_guide
+  - brand_platform
+  - intra_category_recency_specificity
+  - phase_1_worked_example_defaults
+  - inferred_not_stated
+
+carrier_status_values:
+  - prose_carried
+  - structurally_explicit
+  - structurally_suggested_not_earned
+  - operationally_deflated
+  - operationally_untested
+
+# === v2 additions ===
+
+# PR #239 / normative-force pass v1.
+# Each kind names a kind of authority a piece of information carries
+# across the architecture.
+normative_force_kinds:
+  - descriptive       # what is true
+  - directive         # what should happen
+  - constraint        # what must not be violated
+  - reference         # what visually anchors interpretation
+  - judgment          # what was resolved by a human, operator, or agent
+  - governance        # what elevates output into governed asset identity
+
+# PR #239 — nine-fold taxonomy. Each function names what the reference
+# carries, what it constrains, where it lives in the layered model,
+# and what it must not be confused with. Carrier shapes per function
+# are held in prose.
+reference_functions:
+  - brand_system
+  - category_product_class
+  - collection_family_coherence
+  - campaign_world
+  - marketing_message
+  - product_truth
+  - slot_level_composition_crop_role
+  - negative_avoid
+  - governed_output_continuity
+
+# PR #239 — nine-site decomposition. Each site names a place where
+# creative judgment enters the architecture. Per-site trace-gap analysis
+# in prose.
+discretion_sites:
+  - brand_digestion
+  - reference_selection
+  - layer_translation
+  - packet_authorship
+  - slot_authorship
+  - prompt_remediation
+  - candidate_selection
+  - governance_bearing_curation
+  - override_exception_handling
+
+# PR #239 — four-kind classification per discretion site.
+# Authorship-bearing / confirmation-bearing / governance-bearing /
+# procedural. Per-site classification (and how it varies by mode) lives
+# in prose.
+discretion_kinds:
+  - authorship_bearing
+  - confirmation_bearing
+  - governance_bearing
+  - procedural
+
+# PR #241 default order; PR #244 default-graph behavior refinement.
+# The sequence is the production-side on-ramp from a brand-system stack
+# into the layered IA. Conditional jump-points and back-feedback edges
+# are described in prose.
+extraction_sequence:
+  default_order:
+    - evidence
+    - articulated_conventions
+    - abstraction
+    - application
+    - validation
+    - defaults
+    - inference_authorship
+  behavior: default_graph_with_conditional_jump_points_and_back_feedback_edges
+
+# PR #244 — four-bucket function classification of the six brand-system
+# input categories.
+category_function_buckets:
+  - evidence
+  - articulation
+  - application
+  - validation
+
+# PR #244 — per-category bucket assignment. Past campaigns occupies
+# both evidence and validation per its dual role (campaign imagery
+# is evidence; campaign-as-execution-unit envelope validates the other
+# articulation-shaped categories).
+category_function_assignments:
+  brand_platform:                  [articulation]
+  visual_identity_system:          [articulation]
+  photography_image_style_guide:   [articulation]
+  asset_library:                   [evidence]
+  application_guidelines:          [application]
+  past_campaigns:                  [evidence, validation]
+
+# PR #244 — nine-relation vocabulary describing how categories bear
+# on one another in the intake architecture. Specific pair instances
+# (e.g., asset library validates photography style guide) live in
+# prose; encoding pair-by-pair would imply an asserted dependency graph
+# the architecture has not operationally validated.
+cross_category_relations:
+  - validates
+  - contradicts
+  - supersedes
+  - operationalizes
+  - demonstrates
+  - abstracts
+  - constrains
+  - inherits
+  - defers
+  - fails_to_answer
+
+# PR #241 dry run named five trace dimensions; PR #243 surfaced
+# temporal_state as a candidate sixth dimension distinct from the five.
+# Carrier representation for any dimension remains held.
+trace_dimensions:
+  named_at_dry_run:
+    - presence_of_inspection
+    - articulation_state
+    - chain_position
+    - derivation_basis
+    - contradiction_resolution
+  candidates_surfaced_post_dry_run:
+    - temporal_state
+
+# Each entry names a question category whose substantive content is held
+# in prose, not encoded structurally. The entry is a marker that the
+# question exists; it is not a structural representation of the
+# question&#x27;s content.
+held_questions:
+  # Carried forward from v1
+  - apex_named_limitations
+  - curation_premise_pressure
+  - composite_anchor_structure
+  - inferred_not_stated_structural_representation
+  - fallback_chain_position_structural_representation
+  - operator_judgment_representation
+  # New at v2 (milestone-10-era held architectural questions)
+  - brand_system_structural_decision
+  - extraction_sequence_jump_point_behavior_under_operational_pressure
+  - temporal_state_trace_carrier
+  - operator_authored_vs_inferred_not_stated_carrier_question
+  - reuse_derivative_governance
+  - five_or_six_zone_hybrid_implication</pre>
+<p class="doc-body">The appendix grew from nine top-level keys (v1) to seventeen (v2). Each addition was tested against the v1 doctrine: the conceptual claim is substantively earned through PR #239 + PR #241 + PR #244 + the milestone-10 absorption, and enumeration of the names carries information beyond the names. Held content (carrier shapes; per-pair relations; specific zone implications; sub-classifications) remains prose.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="v2-vs-options-decision" class="doc-section-title">v2 vs Options Decision</h3>
+<div class="doc-prose">
+<p class="doc-body">Per ASK direction: the artifact may be <code class="doc-code">structured-ia-model-v2.md</code> directly, or it may need to compare possible v2 shapes in an options note before committing. v1 was preceded by <code class="doc-code">docs/structured-ia-model-options-note-v1.md</code> (per v1's Posture); the precedent for an options pass exists.</p>
+<p class="doc-body">This artifact is published as <strong>v2 directly</strong> rather than as a v2 options note. Three reasons:</p>
+<ol class="read-list">
+<li class="doc-body">
+<p class="doc-body"><strong>Shape is settled.</strong> v1 chose hybrid prose + small YAML appendix per the options note's recommendation. v2 inherits that shape. The decision an options note would re-pose is not in flight.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>Content scope is the substantive question, and the answer is articulable.</strong> The newly-earned vocabularies (six-kind force; nine-fold reference-function taxonomy; nine-site discretion decomposition; four-kind discretion classification; seven-stage extraction sequence with default-graph behavior; four-bucket category function classification; nine-relation cross-category vocabulary; five trace dimensions plus temporal-state candidate) are well-articulated in their source artifacts (PR #239, PR #241, PR #244, the dry run, and the milestone-10 marker). For each, the question <em>should this be in the appendix?</em> has a defensible answer at this evidence depth, and Section 3 of this artifact answers it inline. An options note would re-pose the same question with less concrete commitment.</p>
+</li>
+<li class="doc-body">
+<p class="doc-body"><strong>The held / not-promoted boundary is the harder analytical work, and v2 does it inline.</strong> Section 4 (What Should Remain Prose / Held) carries the boundary explicitly. An options note would surface the boundary as an open question; v2 surfaces the boundary as a held position with reasoning. The latter is more useful at this evidence depth because the architecture's stance on what stays prose is itself substantively held (not under live deliberation).</p>
+</li>
+</ol>
+<p class="doc-body">What blocks a v2 directly <em>would</em> look like: a substantive disagreement about whether one of the additions is genuinely stable enough to enumerate. None of the additions are operationally pressured at full-flow depth across multiple modes; if ASK reads any of them as paper-only conceptual claims that should not yet be structured, v2 should be reverted to a v2 options note that surfaces the disagreement explicitly. The exact-scoped-diff gate is the surface where that disagreement would land. Pre-empting it with an options note for inclusion-decisions that have defensible answers would be ceremony.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="relationship-to-future-pressure-surfaces" class="doc-section-title">Relationship to Future Pressure Surfaces</h3>
+<div class="doc-prose">
+<p class="doc-body">v2 may clarify the surfaces PR #244 named as candidate next pressure. Implications only; <strong>no authorization</strong>.</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Brand-system carrier-decision successor.</strong> v2's <code class="doc-code">held_questions</code> list explicitly names <code class="doc-code">brand_system_structural_decision</code>, <code class="doc-code">five_or_six_zone_hybrid_implication</code>, and several adjacent held-candidate questions (<code class="doc-code">temporal_state_trace_carrier</code>; <code class="doc-code">operator_authored_vs_inferred_not_stated_carrier_question</code>; <code class="doc-code">reuse_derivative_governance</code>). A successor artifact pressuring the structural decision would have a sharper substrate to work from — the held inventory is more complete, the conceptual hierarchy among the held items is articulated. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Continuity-breaking intake test.</strong> v2's <code class="doc-code">trace_dimensions</code> enumeration (five named dimensions plus the temporal-state candidate) names what a continuity-break test would need to instrument. The test design becomes cleaner because the dimension vocabulary is structured rather than scattered across PR #241 + PR #243 + milestone-10 prose. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Application-guidelines cross-touchpoint operational test.</strong> v2 does not directly clarify this surface beyond what milestone-10 already absorbed; the test would pressure Zone 3 of the five-or-six-zone hybrid implication, which v2 leaves in prose under <code class="doc-code">held_questions</code> as <code class="doc-code">five_or_six_zone_hybrid_implication</code>. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Past-campaigns temporal-state operational test.</strong> Same pattern as application-guidelines; v2 enumerates the temporal-state candidate trace dimension under <code class="doc-code">trace_dimensions.candidates_surfaced_post_dry_run</code>, which sharpens what an operational test would test. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Validator integration.</strong> v2's structured appendix is a more substantive substrate for a Pydantic / JSON Schema derivation than v1 was, because the appendix now encodes cross-category vocabulary that downstream code paths could consume. Whether validator integration is still premature is a strategic decision. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Orchestration spec.</strong> v2's <code class="doc-code">extraction_sequence</code> key encodes a default-order seven-stage sequence with a named graph-behavior descriptor. An orchestration consumer could read this as an intake-graph specification. Whether the architecture is ready to author orchestration semantics for the durable layer (the gap between machine-readable enumeration plus drift detection — current state — and machine-usable orchestration spec — target — named in <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a>) is a strategic decision. Candidate; not authorized.</li>
+<li class="doc-body"><strong>Architecture front-door wholesale rewrite.</strong> v2 is a structured-form companion to the current front door, not a successor to it. A wholesale rewrite is held for a future plateau. Candidate; not authorized.</li>
+</ul>
+<p class="doc-body">The architecture's seven candidate next-pressure surfaces from PR #244 + milestone 10 are not flattened or ranked by v2. v2 is itself one of those seven (Structured IA v2). Its landing does not authorize the others.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="earned-vs-held" class="doc-section-title">Earned vs Held</h3>
+<div class="doc-prose">
+<p class="doc-body">What v2 clarifies at this evidence depth:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>The structured form has substantively grown.</strong> v1's nine top-level appendix keys become seventeen at v2 by absorbing the post-milestone-9 normative-force vocabulary, the PR #239 reference-function and discretion decomposition, the PR #241 extraction sequence and default-graph behavior, the PR #244 cross-category function classification and relation vocabulary, and the PR #241 dry run plus PR #243 trace dimension enumeration.</li>
+<li class="doc-body"><strong>The held / not-promoted boundary is sharper.</strong> v2's <code class="doc-code">held_questions</code> list grows from six markers to twelve. Each addition names an architectural question at substantively earned depth without resolving it.</li>
+<li class="doc-body"><strong>The five-or-six-zone hybrid implication is a held question, not stable doctrine.</strong> v2 declines to encode the zones structurally even though they are useful prose analysis. The brand-system structural decision remains held; the zone analysis is preserved in <code class="doc-code">architecture.md</code> and PR #244 + this artifact's Section 4.</li>
+<li class="doc-body"><strong>The cross-category relation vocabulary is encoded as a list, not a graph.</strong> v2 enumerates the nine relations without encoding specific pair instances. The pair-by-pair claims PR #244 names are paper claims at conceptual depth; encoding them would imply an asserted dependency graph the architecture has not operationally validated.</li>
+<li class="doc-body"><strong>The trace-dimension vocabulary is encoded with explicit candidate distinction.</strong> v2 separates <code class="doc-code">named_at_dry_run</code> (five operationally-walked dimensions) from <code class="doc-code">candidates_surfaced_post_dry_run</code> (one paper-pressed candidate). The distinction preserves the difference between dimensions that emerged from a walk and dimensions that emerged from subsequent pressure.</li>
+<li class="doc-body"><strong>The category function classification handles past-campaigns' dual occupancy honestly.</strong> Past campaigns occupies both evidence and validation buckets per its dual role; v2 encodes the dual occupancy in <code class="doc-code">category_function_assignments</code> rather than forcing a single-bucket choice that would lose information.</li>
+</ul>
+<p class="doc-body">What remains held — unchanged by v2:</p>
+<ul class="read-list">
+<li class="doc-body"><strong>Brand-system layer structural decision.</strong> Three live shapes (first-class throughout / terminal operator-mediated / hybrid). Five-or-six-zone hybrid implication if hybrid is the surviving shape. Held.</li>
+<li class="doc-body"><strong>Apex Named Limitations.</strong> All three carried forward.</li>
+<li class="doc-body"><strong>All paper-pressed structural-carrier candidates.</strong> Sixteen-plus candidates aggregated across Phase 1 + Phase 2 + the milestone-10 absorption. None promoted by v2.</li>
+<li class="doc-body"><strong>Operator-judgment representation.</strong> Procedural content; not data; carried in prose.</li>
+<li class="doc-body"><strong>Specific carrier shapes for any of the five-or-six zones.</strong> Held.</li>
+<li class="doc-body"><strong>Cross-category relation pair instances.</strong> Conceptual claims at synthesis depth; no operational validation; encoding pair-by-pair would imply asserted dependency.</li>
+<li class="doc-body"><strong>Default-graph behavior of the extraction sequence under operational stress.</strong> v2 encodes the descriptor; the operational behavior is unearned and held.</li>
+<li class="doc-body"><strong>Temporal-state trace carrier.</strong> Candidate dimension enumerated; carrier shape held.</li>
+<li class="doc-body"><strong>Operator-authored vs inferred-not-stated carrier question.</strong> Distinction articulated in PR #241; sub-classification not promoted in v2.</li>
+<li class="doc-body"><strong>Reuse / derivative governance.</strong> Held across all four modes per the apex artifact.</li>
+<li class="doc-body"><strong>Validator integration.</strong> Held until an operational consumer surfaces the need.</li>
+<li class="doc-body"><strong>Orchestration spec.</strong> Held.</li>
+</ul>
+<p class="doc-body">What v2 explicitly does not do:</p>
+<ul class="read-list">
+<li class="doc-body">Resolve the brand-system layer structural decision, the curation-premise architectural fork, the reuse / derivative governance question, or any Apex Named Limitation</li>
+<li class="doc-body">Promote any held candidate to a structural carrier</li>
+<li class="doc-body">Adjudicate the held-candidate inventory</li>
+<li class="doc-body">Modify <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a>, <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/index.md" class="surface-text-link"><code class="doc-code">docs/index.md</code></a>, <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/README.md" class="surface-text-link"><code class="doc-code">README.md</code></a>, <a href="method.html" class="surface-text-link"><code class="doc-code">docs/method.md</code></a>, <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/AGENTS.md" class="surface-text-link"><code class="doc-code">AGENTS.md</code></a>, any milestone marker, or any prior artifact</li>
+<li class="doc-body">Modify the grounding note</li>
+<li class="doc-body">Author orchestration semantics for the durable layer</li>
+<li class="doc-body">Author validator integration (Pydantic / JSON Schema derivation)</li>
+<li class="doc-body">Author intake-form / UI design</li>
+<li class="doc-body">Authorize Airtable mutation, schema mutation, or any operational test</li>
+<li class="doc-body">Author milestone 11 or any subsequent plateau marker</li>
+<li class="doc-body">Authorize a brand-system carrier-decision successor or any other next-pressure surface PR #244 named</li>
+<li class="doc-body">Encode the five-or-six-zone hybrid implication structurally</li>
+<li class="doc-body">Encode specific cross-category relation pair instances structurally</li>
+<li class="doc-body">Encode the extraction sequence's conditional jump-points or back-feedback edges as a graph data structure (the <code class="doc-code">behavior</code> descriptor names the behavior in prose-shape; the graph data is held)</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="self-superseding-clause" class="doc-section-title">Self-Superseding Clause</h3>
+<div class="doc-prose">
+<p class="doc-body">This artifact is v2 of the structured form. It should be superseded by:</p>
+<ul class="read-list">
+<li class="doc-body">A subsequent operational test that earns one of the held candidates (which would migrate from the prose held-list into the structured appendix as a new carrier in v3)</li>
+<li class="doc-body">A subsequent operational test that resolves one of the held questions (<code class="doc-code">curation_premise_pressure</code>; <code class="doc-code">brand_system_structural_decision</code>; any of the apex Named Limitations; any of the milestone-10 held questions) — resolution would reshape the appendix accordingly</li>
+<li class="doc-body">A brand-system carrier-decision successor that resolves the structural decision (would reshape the appendix's brand-system-related held entries and potentially elevate one of the five-or-six zones)</li>
+<li class="doc-body">A continuity-breaking intake test that operationally pressures the temporal-state trace candidate or the named trace dimensions (would migrate dimensions between <code class="doc-code">named_at_dry_run</code> and <code class="doc-code">candidates_surfaced_post_dry_run</code> or earn a carrier)</li>
+<li class="doc-body">A validator integration that derives Pydantic models from this appendix (would shift the appendix from machine-readable to machine-consumable; v3 would update accordingly)</li>
+<li class="doc-body">An orchestration consumer that reads the <code class="doc-code">extraction_sequence</code> key as an intake-graph specification (would shift the appendix from machine-readable enumeration to machine-usable orchestration substrate)</li>
+<li class="doc-body">A subsequent milestone marker that absorbs operational evidence and authorizes a v3</li>
+<li class="doc-body">The eventual rewrite of <a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a> that consolidates the apex artifact, the Phase 1 sketches, the Phase 2 deepenings, the structured IA model, the post-milestone-9 pressure sequence, the Phase 2 six-category completion arc, and any operational evidence into a single current-architecture document — the rewrite may absorb v2's structured appendix as its canonical model</li>
+</ul>
+<p class="doc-body">It does not supersede v1's content scope (v2 preserves all v1 keys), the apex definition-layer artifact, the predecessor architectural passes, the Phase 1 sketches, the cross-mode synthesis, the six Phase 2 deepenings, the layered intake architecture v1, the cross-category synthesis v1, the layered reference and discretion architecture v1, the normative-force pass v1, the brand-system hybrid carrier decision surface v1, the brand intake judgment-trace dry run v1, the operator-judgment protocol sketch v1, milestone 8, milestone 9, or milestone 10. Those remain authoritative for their content depth; v2 extracts their stable enumeration into structured form while preserving prose for the substantive content they carry.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="anchor-documents" class="doc-section-title">Anchor Documents</h3>
+<section class="doc-section">
+<h4 id="direct-predecessor" class="doc-subsection-title">Direct predecessor</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v1.md" class="surface-text-link"><code class="doc-code">docs/structured-ia-model-v1.md</code></a>: v1 of the structured IA model; v2 preserves v1's posture and v1's nine top-level appendix keys (with <code class="doc-code">deepened_input_categories</code> and <code class="doc-code">held_questions</code> updated)</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="milestone-10-absorption-surface" class="doc-subsection-title">Milestone-10 absorption surface</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-10-phase-2-six-category-synthesis-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-10-phase-2-six-category-synthesis-plateau.md</code></a>: the milestone-10 plateau marker that this artifact reads against</li>
+<li class="doc-body"><a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a>: the architecture front door at milestone-10 currency</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/index.md" class="surface-text-link"><code class="doc-code">docs/index.md</code></a>: the docs navigation at milestone-10 currency</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="earned-since-v1-architectural-framing" class="doc-subsection-title">Earned-since-v1 architectural framing</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/normative-force-and-durable-layer-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/normative-force-and-durable-layer-pressure-v1.md</code></a>: six-kind force-kind vocabulary that v2 encodes as <code class="doc-code">normative_force_kinds</code></li>
+<li class="doc-body"><a href="layered-reference-and-discretion-architecture-v1.html" class="surface-text-link"><code class="doc-code">docs/layered-reference-and-discretion-architecture-v1.md</code></a>: nine-fold reference-function taxonomy that v2 encodes as <code class="doc-code">reference_functions</code>; nine-site discretion decomposition that v2 encodes as <code class="doc-code">discretion_sites</code>; four-kind discretion classification that v2 encodes as <code class="doc-code">discretion_kinds</code></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-layered-intake-architecture-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-digestion-layered-intake-architecture-v1.md</code></a>: seven-stage extraction sequence that v2 encodes as <code class="doc-code">extraction_sequence.default_order</code>; operator-authored vs inferred-not-stated distinction (held; not encoded)</li>
+<li class="doc-body"><a href="brand-system-input-cross-category-synthesis-v1.html" class="surface-text-link"><code class="doc-code">docs/brand-system-input-cross-category-synthesis-v1.md</code></a>: four-bucket category function classification that v2 encodes as <code class="doc-code">category_function_buckets</code> + <code class="doc-code">category_function_assignments</code>; nine-relation cross-category vocabulary that v2 encodes as <code class="doc-code">cross_category_relations</code>; default-graph behavior descriptor that v2 encodes as <code class="doc-code">extraction_sequence.behavior</code></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-intake-judgment-trace-dry-run-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-intake-judgment-trace-dry-run-v1.md</code></a>: five trace dimensions that v2 encodes as <code class="doc-code">trace_dimensions.named_at_dry_run</code></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md</code></a>: temporal-state trace candidate that v2 encodes as <code class="doc-code">trace_dimensions.candidates_surfaced_post_dry_run</code></li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="the-six-phase-2-input-category-deepenings" class="doc-subsection-title">The six Phase 2 input-category deepenings</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-photography-style-guide-to-ia-mapping-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-asset-library-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-asset-library-to-ia-mapping-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-brand-platform-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-brand-platform-to-ia-mapping-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-visual-identity-system-to-ia-mapping-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-application-guidelines-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-application-guidelines-to-ia-mapping-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-input-past-campaigns-to-ia-mapping-v1.md</code></a></li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="phase-1--phase-2-framing" class="doc-subsection-title">Phase 1 + Phase 2 framing</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-digestion-architecture-sketch-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-digestion-architecture-sketch-v1.md</code></a>: Phase 2 opening sketch</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-discovery-sparse-articulation-fallback-pressure-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-discovery-sparse-articulation-fallback-pressure-v1.md</code></a>: six-layer fallback chain (carried in v1; v2 preserves)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/operator-judgment-protocol-sketch-v1.md" class="surface-text-link"><code class="doc-code">docs/operator-judgment-protocol-sketch-v1.md</code></a>: operator-judgment protocol sketch (held; not encoded in v2)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/brand-system-hybrid-carrier-decision-surface-v1.md" class="surface-text-link"><code class="doc-code">docs/brand-system-hybrid-carrier-decision-surface-v1.md</code></a>: three-shape brand-system structural decision (held; v2's <code class="doc-code">held_questions</code> includes <code class="doc-code">brand_system_structural_decision</code>)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-redirection-note-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-redirection-note-v1.md</code></a>: the redirection that opened the Phase 1 + Phase 2 trajectory</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-cross-mode-synthesis-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-cross-mode-synthesis-v1.md</code></a>: Phase 1 cross-mode synthesis</li>
+<li class="doc-body"><a href="ia-layered-content-sketch-sku-driven-mode-v1.html" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-sku-driven-mode-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-collection-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-collection-mode-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-marketing-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-marketing-mode-v1.md</code></a></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/ia-layered-content-sketch-campaign-mode-v1.md" class="surface-text-link"><code class="doc-code">docs/ia-layered-content-sketch-campaign-mode-v1.md</code></a></li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="apex-and-architectural-pass-predecessors" class="doc-subsection-title">Apex and architectural-pass predecessors</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-apex-definition-layer-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-apex-definition-layer-v1.md</code></a>: apex definition-layer artifact; three Named Limitations carried forward in <code class="doc-code">held_questions</code> as <code class="doc-code">apex_named_limitations</code></li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-aesthetic-layering-pass-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-aesthetic-layering-pass-v1.md</code></a>: aesthetic layer-shape sketch; visual-as-fidelity-strategy claim that grounds the fallback chain's first three positions</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/architecture-vocabulary-pass-v1.md" class="surface-text-link"><code class="doc-code">docs/architecture-vocabulary-pass-v1.md</code></a>: vocabulary precision pass; &quot;structure earns its keep when operational pressure surfaces a need&quot; doctrine that bounds appendix growth</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md" class="surface-text-link"><code class="doc-code">docs/campaign-mode-fork-resolver-test-phase-d-findings-v1.md</code></a>: bounded <code class="doc-code">refines</code> reading at PKT-CAMP-004 scope; carried in <code class="doc-code">held_questions</code> as <code class="doc-code">curation_premise_pressure</code></li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="plateau-markers" class="doc-subsection-title">Plateau markers</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-10-phase-2-six-category-synthesis-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-10-phase-2-six-category-synthesis-plateau.md</code></a>: current plateau (this artifact reads against)</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-9-curation-semantic-split-brand-system-decision-surface-plateau.md</code></a>: prior plateau</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/milestones/milestone-8-phase-2-structured-model-plateau.md" class="surface-text-link"><code class="doc-code">docs/milestones/milestone-8-phase-2-structured-model-plateau.md</code></a>: milestone-8 plateau (v1's plateau context)</li>
+</ul>
+</div>
+</section>
+<section class="doc-section">
+<h4 id="workflow-framing" class="doc-subsection-title">Workflow framing</h4>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/AGENTS.md" class="surface-text-link"><code class="doc-code">AGENTS.md</code></a>: repo-local workflow rules</li>
+</ul>
+</div>
+</section>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v2.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../structured-ia-model-v2.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li><a href="architecture.html">architecture</a></li>
+      <li><a href="method.html">method</a></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li data-surface-nav-current></li>
+      <li><a href="layered-reference-and-discretion-architecture-v1.html">layered reference and discretion architecture</a></li>
+      <li><a href="brand-system-input-cross-category-synthesis-v1.html">brand-system input: cross-category synthesis</a></li>
+      <li><a href="ia-layered-content-sketch-sku-driven-mode-v1.html">IA layered content sketch: SKU-driven mode</a></li>
+      <li><a href="layer-disambiguation-note-v1.html">layer disambiguation note</a></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li><a href="visual-payload-architecture-v2.html">visual payload architecture v2</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/structured-ia-model-v2.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../structured-ia-model-v2.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AP-ASK // method</title>
+<meta name="description" content="Method">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://asset-pipeline.a-s-k.studio/read/method.html">
+<meta property="og:site_name" content="AP-ASK">
+<meta property="og:title" content="AP-ASK // method">
+<meta property="og:description" content="Method">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://asset-pipeline.a-s-k.studio/read/method.html">
+<meta property="og:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AP-ASK // method">
+<meta name="twitter:description" content="Method">
+<meta name="twitter:image" content="https://asset-pipeline.a-s-k.studio/og-image.png">
+<meta name="twitter:image:alt" content="AP-ASK wordmark on lavender background">
+<meta name="generator" content="tools/read/read_gen.py read-page-v2">
+<meta name="source-path" content="docs/method.md">
+<meta name="source-sha256" content="365ea10d66baf86ba46d6b5515e27e4970b7af8c1489513c9ce4bce5c765c3ca">
+<!-- GENERATED at build time from tools/read/declared.json by tools/read/read_gen.py.
+     Build output: never committed; the Markdown is the source. -->
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../diagrams/_dsa-tokens/colors_and_type.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-panel.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-action.css">
+<link rel="stylesheet" href="_dsa/surface-text-link.css">
+<link rel="stylesheet" href="_dsa/surface-document.css">
+<link rel="stylesheet" href="_dsa/surface-treatments.css">
+<link rel="stylesheet" href="../diagrams/_dsa-surface/surface-shell.css">
+<style>
+  /* Consumer-owned composition only: no type metric, foreground or rail here.
+     Every value resolves through the foundation or the shell; the register
+     supplies the text roles and the passage rails. */
+  body { min-height: 100vh; }
+  /* Reading measure on text; preformatted blocks, tables and figures keep the
+     full column. 760px is a local literal: no measure token exists. */
+  .doc-flow { --doc-measure: 760px; }
+  /* Zero specificity, so an owner rule that sets its own width wins: the
+     emphasis chip keeps the register's calc(100% - 2px). */
+  :where(.doc-flow) :where(p, ul, ol, blockquote, h2, h3, h4, h5, h6, details, .doc-group) { max-width: var(--doc-measure); }
+  /* Fragment clearance. A heading reached by #fragment clears the seated
+     desktop mark, using the shell's own resting depth. */
+  .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: var(--space-5); }
+  /* A word too long for its line, such as a path or a long flag, breaks rather
+     than widen the page at narrow widths. Preformatted blocks keep their lines
+     and scroll in their own box. */
+  :where(.doc-flow) { overflow-wrap: break-word; }
+  :root[data-surface-nav-mode="desktop"] .doc-flow :where(h2, h3, h4, h5, h6)[id] { scroll-margin-top: calc(var(--surface-nav-top-depth) + var(--space-5)); }
+  /* Lists: the register owns the item's text role, the consumer its geometry. */
+  :where(.read-list) { margin: 0; padding-left: var(--space-5); display: flex; flex-direction: column; gap: var(--space-2); }
+  :where(.read-list > li)::marker { color: var(--fg-3); }
+  :where(.read-list .read-list) { margin-top: var(--space-2); }
+  :where(.read-rule) { border: 0; border-top: 1px solid var(--line-1); margin: var(--space-2) 0; }
+  /* Tables scroll inside their own box. The register sets the header's label
+     role and the cells' body role; the geometry is this surface's, because it
+     stacks rows at narrow widths, which the register's document table does
+     not do. */
+  :where(.read-table-wrap) { overflow-x: auto; }
+  :where(.read-table) { border-collapse: collapse; }
+  :where(.read-table) :where(th, td) { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--line-1); }
+  :where(.read-table) :where(td a, th a, .doc-code) { overflow-wrap: break-word; }
+  :where(.read-cell-label) { display: none; }
+  /* Narrow widths: each row stacks, and each cell opens on its column header,
+     repeated as rendered markup so code in a header stays code. The full
+     table returns at 840px: every table in the declared set fits its column
+     from a 830px viewport, measured when this rule was set (839px is a local
+     literal: media queries take no tokens). */
+  @media (max-width: 839px) {
+    :where(.read-table-wrap) { overflow-x: visible; }
+    :where(.read-table), :where(.read-table) :where(tbody, tr, th, td) { display: block; }
+    :where(.read-table thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    :where(.read-table tr) { padding: var(--space-2) 0; border-bottom: 1px solid var(--line-1); }
+    :where(.read-table) :where(th, td) { padding: var(--space-1) 0; border-bottom: 0; }
+    :where(.read-cell-label) { display: block; }
+  }
+  /* Images never widen the page: contained, aspect ratio kept, linked to the
+     full-resolution file. */
+  :where(.doc-image-link) { display: block; border-bottom: 0; }
+  :where(.doc-flow img) { display: block; max-width: 100%; height: auto; }
+
+  /* Chrome text breaks between items, never inside one: a provenance item
+     keeps its label, value, unit and separator together, and the repository
+     name keeps its hyphen. A path item still breaks anywhere when it alone is
+     wider than the column; its separator stays bound to its last character. */
+  .doc-meta-item, .doc-nowrap { white-space: nowrap; }
+  .doc-meta-item.doc-meta-path { white-space: normal; }
+</style>
+</head>
+<body>
+<div class="surface">
+  <header class="surface-head">
+    <div class="surface-head-main">
+      <a class="surface-mark" href="../index.html" aria-label="AP-ASK home">
+        <img class="surface-mark-light" src="../diagrams/_dsa-surface/assets/logo-ASK-white.png" alt="" aria-hidden="true" width="2160" height="974">
+        <img class="surface-mark-dark" src="../diagrams/_dsa-surface/assets/logo-ASK-lavender-ASK.png" alt="" aria-hidden="true" width="2160" height="974">
+      </a>
+      <nav class="surface-breadcrumb" aria-label="Breadcrumb">
+        <h1 class="surface-title"><a class="org" href="https://a-s-k.studio/">ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="https://a-s-k.studio/apex-solar-kiss">apex solar kiss</a> <span class="sep" aria-hidden="true">//</span> <a class="doc-nowrap" href="../index.html">AP-ASK</a> <span class="sep" aria-hidden="true">//</span> <a href="index.html">documents</a> <span class="sep" aria-hidden="true">//</span> <span class="page" aria-current="page">method</span></h1>
+      </nav>
+    </div>
+  </header>
+
+  <hr class="surface-rule">
+
+  <main class="surface-payload">
+<article class="doc-flow">
+<header class="doc-titled">
+<h2 id="method" class="doc-title">Method</h2>
+<p class="doc-meta"><span class="doc-meta-item doc-meta-path">docs/<wbr>method.<wbr>m<span class="doc-nowrap">d&nbsp;&middot;</span></span> <span class="doc-meta-item">3402 B &middot;</span> <span class="doc-meta-item">source sha256 365ea10d66ba</span></p>
+<div class="doc-actions"><a class="surface-action" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/method.md" target="_blank" rel="noopener">GitHub // main</a> <a class="surface-action surface-action--secondary" href="../method.md">raw .md</a></div>
+<p class="doc-lede">This repository develops a working method for structuring visual asset workflows in a way that stays legible across different workflow modes.</p>
+</header>
+<details class="surface-disclosure surface-material-panel surface-attach-free surface-elevation-flush">
+<summary><span class="surface-disclosure-label">on this page</span><span class="surface-disclosure-indicator" aria-hidden="true">&#9660;</span></summary>
+<nav class="surface-disclosure-body" aria-label="On this page">
+<ul class="doc-toc-list">
+<li><a class="doc-toc-link surface-text-link" href="#two-layers">Two Layers</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#domain-facing-vocabulary">Domain-Facing Vocabulary</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#working-sequence">Working Sequence</a>
+</li>
+<li><a class="doc-toc-link surface-text-link" href="#how-to-read-this-repo">How To Read This Repo</a>
+</li>
+</ul>
+</nav>
+</details>
+<section class="doc-section">
+<h3 id="two-layers" class="doc-section-title">Two Layers</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><code class="doc-code">Ontology</code>: the conceptual structure used to describe workflows in shared terms</li>
+<li class="doc-body"><code class="doc-code">Application</code>: the use of that structure in templates, examples, and applied documents</li>
+</ul>
+<p class="doc-body">The ontology defines the shared categories used across workflows, while the application layer is where the model is exercised and pressure-tested.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="domain-facing-vocabulary" class="doc-section-title">Domain-Facing Vocabulary</h3>
+<div class="doc-prose">
+<p class="doc-body">The ontology's vocabulary defines shared concepts; it does not prescribe the labels every user sees. An application expresses those concepts in the established working language of its intended users, and keeps their meaning, relationships and decision boundaries intact.</p>
+<p class="doc-body">In a photography-facing workflow, an output slot is presented as a <strong>shot</strong>, and the planned set as a <strong>shot list</strong>. Here a shot is the requested image, not a particular capture or generation attempt. Several candidates may answer the same shot, and selecting or accepting one of them does not change what the shot is.</p>
+<p class="doc-body">This is a domain-facing alias, not a new architectural entity or a change to the ontology. The implementation's documentation states the mapping, so users do not have to learn both vocabularies. Implementation names may differ from the canonical term on the same condition: a table of shots can implement output slots, and a changed visible label does not by itself call for renaming an existing table.</p>
+<p class="doc-body">The alias holds where each output slot is made for itself. Where one image fills several required positions, such as the same detail on the pages of several sizes, the slots and the shot separate: the shot is still the requested image, one target specification that candidates answer, and the slots are where it goes. Neither is a new entity; the shot is no longer one-to-one with a slot. The relations between them are set out in <a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/shot-guides-fulfillment-and-asset-applications-v1.md" class="surface-text-link">shot guides, fulfillment and asset applications</a>.</p>
+<p class="doc-body">Other applications may use other terms suited to their audience. A familiar label must not hide a material distinction: a requested output, a candidate and an accepted asset (the result accepted for a specified use) remain different things, even when one user action performs several workflow steps.</p>
+<p class="doc-body">The implementation roadmap / system map grammar already requires this of generated documents: it translates repository vocabulary into terms its audience can read, as a content rule rather than a style preference (<a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/implementation-roadmap-system-map-artifact-grammar-v1.md#translation-rules" class="surface-text-link">Translation Rules</a>). This section extends the same discipline to operational interfaces.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="working-sequence" class="doc-section-title">Working Sequence</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><code class="doc-code">Discovery</code>: maps the current state</li>
+<li class="doc-body"><code class="doc-code">Diagnosis</code>: interprets the current state</li>
+<li class="doc-body"><code class="doc-code">Redesign</code>: proposes a better target-state shape</li>
+</ul>
+<p class="doc-body">This sequence is directional and structural, not an implementation plan.</p>
+</div>
+</section>
+<section class="doc-section">
+<h3 id="how-to-read-this-repo" class="doc-section-title">How To Read This Repo</h3>
+<div class="doc-prose">
+<ul class="read-list">
+<li class="doc-body"><a href="architecture.html" class="surface-text-link"><code class="doc-code">docs/architecture.md</code></a>: conceptual structure and current ontology</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/workflow-mode-comparison.md" class="surface-text-link"><code class="doc-code">docs/workflow-mode-comparison.md</code></a>: what held constant and what varied across abstract workflow modes</li>
+<li class="doc-body"><a href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/application/README.md" class="surface-text-link"><code class="doc-code">docs/application/README.md</code></a>: templates and example sets that exercise the method</li>
+</ul>
+<p class="doc-body">The method remains provisional and is expected to sharpen through use.</p>
+</div>
+</section>
+</article>
+  </main>
+
+  <footer class="surface-footer">
+    <a class="surface-action surface-action--secondary" href="index.html">documents</a>
+    <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/method.md" target="_blank" rel="noopener">GitHub</a>
+    <a class="surface-action surface-action--secondary" href="../method.md">raw .md</a>
+    <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+  </footer>
+
+  <template class="surface-nav-source">
+    <ul class="surface-nav-local">
+      <li><a href="problem-and-approach.html">problem and approach</a></li>
+      <li><a href="asset-definition-package-map-2c-marketing-hero-v1.html">asset definition package map: 2c marketing hero</a></li>
+      <li><a href="package-lifecycle-partition-v1.html">package lifecycle partition</a></li>
+      <li><a href="architecture.html">architecture</a></li>
+      <li data-surface-nav-current></li>
+      <li><a href="foundational-premises-v1.html">foundational premises</a></li>
+      <li><a href="structured-ia-model-v2.html">structured IA model v2</a></li>
+      <li><a href="layered-reference-and-discretion-architecture-v1.html">layered reference and discretion architecture</a></li>
+      <li><a href="brand-system-input-cross-category-synthesis-v1.html">brand-system input: cross-category synthesis</a></li>
+      <li><a href="ia-layered-content-sketch-sku-driven-mode-v1.html">IA layered content sketch: SKU-driven mode</a></li>
+      <li><a href="layer-disambiguation-note-v1.html">layer disambiguation note</a></li>
+      <li><a href="creative-discretion-doctrine-v1.html">creative discretion doctrine</a></li>
+      <li><a href="visual-payload-architecture-v2.html">visual payload architecture v2</a></li>
+    </ul>
+    <p class="surface-nav-utilities">
+      <a class="surface-action surface-action--secondary" href="../diagrams/index.html">diagrams</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK/blob/main/docs/method.md" target="_blank" rel="noopener">source on GitHub</a>
+      <a class="surface-action surface-action--secondary" href="../method.md">raw .md</a>
+      <a class="surface-action surface-action--secondary" href="https://design-system.a-s-k.studio/">design-system-ASK</a>
+      <a class="surface-action surface-action--secondary" href="https://a-s-k.studio/apex-solar-kiss/design">design</a>
+      <a class="surface-action surface-action--secondary" href="https://github.com/apexSolarKiss/asset-pipeline-ASK" target="_blank" rel="noopener">repository</a>
+    </p>
+  </template>
+
+</div>
+<script src="../diagrams/_dsa-surface/surface-shell.js"></script>
+<script src="_dsa/surface-document-overflow.js"></script>
+</body>
+</html>
