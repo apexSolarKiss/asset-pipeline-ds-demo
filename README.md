@@ -1,3 +1,5 @@
+![AP-ASK wordmark on lavender](reference/og-image.png)
+
 # asset-pipeline-ASK // design demo
 
 This repository preserves the 12 December 2026 public edition of asset-pipeline-ASK, published by Andrew S Klug // ASK. The design-system gallery pairs the original ASK identity with the successor, *Ceci n’est pas une pipeline*. Reference material and project descriptions reflect their capture date. External services, including Airtable demos and links to other projects, remain live.
