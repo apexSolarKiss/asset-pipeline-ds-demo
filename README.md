@@ -1,3 +1,5 @@
+![AP-ASK wordmark on lavender](reference/og-image.png)
+
 # asset-pipeline-ASK // design demo
 
 This repository preserves the 12 December 2026 public edition of asset-pipeline-ASK, published by Andrew S Klug // ASK. The design-system gallery pairs the original ASK identity with the successor, *Ceci n’est pas une pipeline*. Reference material and project descriptions reflect their capture date. External services, including Airtable demos and links to other projects, remain live.
@@ -8,7 +10,7 @@ Use Python 3.10 or later from this directory.
 
 ```sh
 python3 verify.py
-python3 build.py
+python3 build.py --stage release
 python3 -m http.server 8080 --bind 127.0.0.1 --directory dist
 ```
 
@@ -22,7 +24,9 @@ The build adds an edition note and current-project link outside the diagrams, da
 
 ## Deployment stages
 
-The checked-in default is a local pre-rename preview. Its source links name the old repository and the homepage link says “Preview pipeline.” Once the GitHub rename is verified, build with `python3 build.py --stage renamed`. This pins the same revision through the new repository and retains the preview label. Only once the new public project works should `python3 build.py --stage release` become the production build command. The default origin for the exhibit is the proposed `https://asset-pipeline-demo.a-s-k.studio/`. Reconfirm it before deployment.
+The [published snapshot](https://asset-pipeline-demo.a-s-k.studio/) uses `python3 build.py --stage release`. The header links to the [live project](https://pipeline.a-s-k.studio/). Tag [`edition-2026-12-12`](https://github.com/apexSolarKiss/asset-pipeline-ds-demo/tree/edition-2026-12-12) preserves the release that introduced this header.
+
+Two earlier configurations remain available for recovery. Running `python3 build.py` without a stage selects the pre-rename preview. Use `--stage renamed` for the same preview caption with source links under the new repository name.
 
 Run `python3 verify.py` to test all three configurations. Browser checks and hosted response checks are separate from this static verification.
 
