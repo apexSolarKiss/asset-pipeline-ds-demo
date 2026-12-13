@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "installCommand": "",
-  "buildCommand": "python3 build.py --stage renamed",
+  "buildCommand": "python3 build.py --stage release",
   "outputDirectory": "dist",
   "redirects": [
     {

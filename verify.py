@@ -44,6 +44,10 @@ def check(files,stage):
         assert page.meta['og:image']==page.meta['twitter:image']==ORIGIN+'/og-image.png'
         assert page.meta['og:title']==page.meta['twitter:title'] and page.meta['og:title'].endswith(' // design demo')
         assert ('Preview pipeline' in text)==(stage!='release')
+        if stage=='release':
+            note=text.split('<aside class="edition-note"',1)[1].split('</aside>',1)[0]
+            assert 'frozen snapshot // <time datetime="2026-12-12">2026-12-12</time>' in note,n
+            assert note.count('<a ')==1 and f'// view live project <span style="white-space: nowrap">&gt;&gt; <a href="{CURRENT}">pipeline</a>' in note,n
         assert ('a',CURRENT) in page.targets
         if '<div class="shell">' in text:
             count['viewer']+=1
